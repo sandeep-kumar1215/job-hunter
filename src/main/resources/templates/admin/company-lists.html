@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--/* Admin -> Company lists: the lists job seekers see as tabs on their Companies page, in this order. The admin makes,
+     renames, describes, orders, shows or hides and deletes lists, sets each list's keywords (what counts as a matching
+     job), uploads a sheet into a list (.xlsx or .csv) and adds, edits or removes companies by hand.
+     js/pages/admin-company-lists.js does the work through /api/admin/company-lists (ADMIN only, research/CompanyListController). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Company lists')}"></head>
+<body th:replace="~{layout :: page('admin-company-lists', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Company lists</h1>
+      <p class="muted ad-intro">The lists job seekers see on their Companies page, as tabs in this order. Make a list for any kind of role
+        (for example "Blockchain developer"), fill it by uploading a sheet or typing companies, and give it keywords:
+        a job counts as matching when its title has one of them. Hidden lists are kept but job seekers do not see them.</p>
+    </div>
+  </div>
+
+  <section class="panel ad-block">
+    <h2 class="ad-h2">Lists</h2>
+    <div class="table-wrap"><table class="grid ad-table" id="listsTable">
+      <thead><tr><th>Order</th><th>Name</th><th class="num">Companies</th><th>Keywords</th><th>Job seekers see it</th><th></th></tr></thead>
+      <tbody><tr><td colspan="6" class="muted">Loading…</td></tr></tbody>
+    </table></div>
+    <h3>New list</h3>
+    <form id="newListForm" class="inline-form" autocomplete="off">
+      <input name="name" maxlength="80" required placeholder="Name, e.g. Blockchain developer" aria-label="Name of the new list">
+      <input name="keywords" maxlength="1000" placeholder="Keywords, e.g. blockchain, solidity, web3" aria-label="Keywords of the new list">
+      <input name="description" maxlength="1000" placeholder="Short description for job seekers" aria-label="Description of the new list">
+      <label class="check"><input type="checkbox" name="visible" checked> Job seekers see it</label>
+      <button class="btn primary" type="submit">Create list</button>
+    </form>
+  </section>
+
+  <section class="panel ad-block hidden" id="listPanel" aria-live="polite">
+    <h2 class="ad-h2" id="listTitle">List</h2>
+    <form id="listForm" class="stack" autocomplete="off">
+      <label>Name <input name="name" maxlength="80" required></label>
+      <label>Description (job seekers read it above the list) <textarea name="description" rows="2" maxlength="1000"></textarea></label>
+      <label>Keywords, separated by commas (a job whose title has one of them counts as matching; none: the job seeker's skills decide)
+        <input name="keywords" maxlength="1000" placeholder="blockchain, solidity, web3"></label>
+      <label class="check"><input type="checkbox" name="visible"> Job seekers see this list</label>
+      <div class="ad-acts"><button class="btn primary" type="submit">Save list</button>
+        <button class="btn" type="button" id="deleteListBtn">Delete list…</button></div>
+    </form>
+
+    <h3>Upload a sheet into this list</h3>
+    <p class="muted">An Excel workbook (.xlsx: its first sheet with a "Company" column) or a .csv file. Columns are found by
+      their header: Company (or Company name, Organisation), Rank (or #, Sr No), Careers page, LinkedIn, Notes (or Remarks),
+      Category, pay (Est. CTC min / max), My status; every other column is kept as a text column of this list.
+      A company already in the list is updated and keeps every job seeker's status.</p>
+    <form id="uploadForm" class="inline-form">
+      <input type="file" name="file" accept=".xlsx,.csv" required aria-label="Sheet to upload">
+      <label class="check"><input type="checkbox" name="removeMissing"> Also remove the companies that are not in the file (and their statuses)</label>
+      <button class="btn primary" type="submit">Upload</button>
+    </form>
+
+    <h3>Companies</h3>
+    <div class="filters"><input type="search" id="rowFilter" placeholder="Search the companies of this list…" aria-label="Search the companies of this list"></div>
+    <div class="table-wrap"><table class="grid ad-table" id="rowsTable"><thead></thead><tbody></tbody></table></div>
+
+    <h3 id="rowFormTitle">Add a company</h3>
+    <form id="rowForm" class="stack" autocomplete="off">
+      <div class="inline-form">
+        <input name="company" maxlength="200" required placeholder="Company" aria-label="Company">
+        <input name="rank" type="number" min="0" max="1000000" placeholder="Rank (empty: last)" aria-label="Rank">
+        <input name="careersUrl" type="url" maxlength="1000" placeholder="Careers page https://…" aria-label="Careers page">
+        <input name="linkedinUrl" type="url" maxlength="1000" placeholder="LinkedIn page https://…" aria-label="LinkedIn page">
+      </div>
+      <textarea name="notes" rows="2" maxlength="2000" placeholder="Notes" aria-label="Notes"></textarea>
+      <div class="inline-form" id="extraFields"></div>
+      <div class="ad-acts"><button class="btn primary" type="submit" id="rowSubmit">Add company</button>
+        <button class="btn hidden" type="button" id="rowCancel">Cancel editing</button></div>
+    </form>
+  </section>
+</main>
+<script src="/js/pages/admin-company-lists.js"></script>
+</body>
+</html>

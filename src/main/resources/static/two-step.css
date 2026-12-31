@@ -1,0 +1,12 @@
+/* The 2-step page (two-step.html): extras on top of auth.css, which styles the card, fields and buttons. */
+.steps { margin: 0 0 18px; padding-left: 20px; color: var(--muted); display: flex; flex-direction: column; gap: 10px; }
+.qr { display: block; margin: 12px 0 8px; border-radius: var(--radius-s); background: #fff; padding: 6px; }
+.key-line { display: block; font-size: 13px; }
+.key { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 14px; color: var(--ink); word-break: break-all; }
+.codes { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.codes li {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 15px; text-align: center;
+  border: 1px dashed var(--line); border-radius: var(--radius-s); padding: 8px; color: var(--ink);
+}
+.btn.ghost { border: 1px solid var(--line); color: var(--ink); margin-bottom: 10px; }
+.btn.ghost:hover { background: var(--brand-soft); }

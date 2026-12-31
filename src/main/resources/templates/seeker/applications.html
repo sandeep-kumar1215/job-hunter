@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!--/* The application pipeline (js/pages/applications.js): Applied -> Assessment -> Interview -> Offer / Rejected. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Applications')}"></head>
+<body th:replace="~{layout :: page('applications', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1 th:text="${viewAsId != null} ? 'Applications of ' + ${viewAsName} : 'Applications'">Applications</h1>
+      <p class="muted">Your applications and their steps: what you mark yourself, and what a connected mailbox says (confirmations, tests, interviews, rejections, offers).</p>
+    </div>
+    <a class="btn own-only" href="/api/export/applications.csv">Export CSV</a>
+  </div>
+  <div class="kpis" id="appKpis"></div>
+  <div id="apps" class="cards"></div>
+  <!--/* Shown only when a mailbox brought e-mails that match no application */-->
+  <div id="unlinkedBox" class="hidden">
+    <h2 class="sub">Other application e-mails</h2>
+    <p class="muted">E-mails about applications that could not be matched to a job, for example "your application was viewed", or an offer from a company you never tracked (check those carefully: fake offers are common).</p>
+    <div id="unlinked" class="list"></div>
+  </div>
+</main>
+<script src="/js/parts/contacts.js"></script>
+<script src="/js/parts/job-cards.js"></script>
+<script src="/js/pages/applications.js"></script>
+</body>
+</html>

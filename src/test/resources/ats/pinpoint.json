@@ -1,0 +1,88 @@
+{
+ "data": [
+  {
+   "id": "610925",
+   "benefits": "<div><!--block-->We want Pinpoint to be the best place you've ever worked, somewhere you feel valued, supported and excited to grow. Here's what you get:</div><ul><li><!--block--><strong>Comprehensive",
+   "benefits_header": "What we offer",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block-->We build and sell software that helps in house recruitment teams attract, hire and onboard the right people. We're a ",
+   "employment_type": "full_time",
+   "employment_type_text": "Full Time",
+   "key_responsibilities": "<ul><li><!--block-->Build AI workflows, scripts and automations that take apart the repetitive work in careers site changes, bulk data jobs and onboarding, so the queue shrinks instead of grows</li><l",
+   "key_responsibilities_header": "What you'll do",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Hands on technical work for customers across integrations, data, configuration and debugging, ideally at a B2B SaaS company</li><li><!--block-->Something you've built with AI and s",
+   "skills_knowledge_expertise_header": "What you'll bring",
+   "title": "Senior Technical Success Engineer",
+   "url": "https://workwithus.pinpointhq.com/en/postings/6fc547ee-7139-41eb-92c8-add28d89e8c5",
+   "path": "/en/postings/6fc547ee-7139-41eb-92c8-add28d89e8c5",
+   "workplace_type": "remote",
+   "workplace_type_text": "Fully remote",
+   "job": {
+    "id": "609522",
+    "requisition_id": "PIN-0415",
+    "department": {
+     "id": "79208",
+     "name": "Technical Success"
+    },
+    "division": null,
+    "structure_custom_group_one": null
+   },
+   "location": {
+    "id": "283",
+    "city": "London",
+    "name": "Remote",
+    "postal_code": null,
+    "province": "London",
+    "street_address": null
+   }
+  },
+  {
+   "id": "642185",
+   "benefits": "<div><!--block-->We want Pinpoint to be the best place you've ever worked, somewhere you feel valued, supported and excited to grow. Here's what you get:</div><ul><li><!--block--><strong>Comprehensive",
+   "benefits_header": "What you get",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block-->We build and sell software that helps in house recruitment teams attract, hire and onboard the right people. We're a team of abou",
+   "employment_type": "full_time",
+   "employment_type_text": "Full Time",
+   "key_responsibilities": "<ul><li><!--block-->Own customer conversations in Intercom from first reply to resolution, across live chat and email</li><li><!--block-->Investigate issues yourself first, checking guidance, settings",
+   "key_responsibilities_header": "What you'll do",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Second line support for a technical B2B SaaS product, with full ownership of tickets through to resolution</li><li><!--block-->Startup or scale up background, comfortable with freq",
+   "skills_knowledge_expertise_header": "What you'll bring",
+   "title": "Customer Support Specialist",
+   "url": "https://workwithus.pinpointhq.com/en/postings/72a4d698-b0dc-4976-ab4a-ba1e0e63db2e",
+   "path": "/en/postings/72a4d698-b0dc-4976-ab4a-ba1e0e63db2e",
+   "workplace_type": "remote",
+   "workplace_type_text": "Fully remote",
+   "job": {
+    "id": "638733",
+    "requisition_id": "PIN-0420",
+    "department": {
+     "id": "64867",
+     "name": "Customer Support"
+    },
+    "division": null,
+    "structure_custom_group_one": null
+   },
+   "location": {
+    "id": "2548",
+    "city": "Washington, DC",
+    "name": "United States",
+    "postal_code": "",
+    "province": "Maryland",
+    "street_address": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+/* HR contacts (contacts.js). Uses the variables and classes of app.css, so light and dark themes follow. */
+#navContacts:empty { display: none; }
+#navContacts.due { background: var(--mid-soft); color: var(--mid); }
+.nav button.active #navContacts.due { background: var(--mid); color: var(--on-brand); }
+#view-contacts .view-head { flex-wrap: wrap; }
+#view-contacts .filters select { max-width: 220px; }
+.ct-head-acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.ct-add { margin-bottom: 14px; }
+.ct-summary { font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
+.ct-summary b { color: var(--ink); }
+.ct-empty { text-align: left; max-width: 760px; margin: 0 auto; }
+.ct-empty b { text-align: center; }
+.ct-empty ul { margin: 6px 0; padding-left: 20px; }
+
+/* ---------------- My contacts | HR directory */
+.ct-tabs { margin-bottom: 14px; }
+.ct-tabs button { padding: 6px 14px; font-size: 13px; }
+.ct-dir-intro { max-width: 760px; margin-top: 0; }
+.ct-review-note { background: var(--mid-soft); color: var(--mid); font-weight: 600; }
+.ct-share { font-size: 11px; font-weight: 650; background: var(--mid-soft); color: var(--mid); }
+.ct-share.public { background: var(--good-soft); color: var(--good); }
+
+/* ---------------- a contact */
+.ct-card { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 12px; background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); }
+.ct-card.due { box-shadow: inset 3px 0 0 var(--mid), var(--shadow); border-color: color-mix(in srgb, var(--mid) 40%, var(--line)); }
+.ct-avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px;
+  background: var(--brand-soft); color: var(--brand); }
+.ct-body { min-width: 0; }
+.ct-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.ct-title b { font-size: 15px; overflow-wrap: anywhere; }
+.ct-role { color: var(--muted); font-size: 13px; }
+.ct-who { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.ct-who b { color: var(--ink); font-weight: 600; }
+.ct-jobst { margin-left: 6px; font-size: 11px; padding: 1px 8px; }
+.ct-jobst.NEW, .ct-jobst.SAVED, .ct-jobst.HIDDEN { background: var(--soft); color: var(--muted); }
+.ct-reach { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; margin-top: 4px; }
+.ct-sel { user-select: all; overflow-wrap: anywhere; }
+.ct-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 6px; }
+.ct-src { font-size: 11px; font-weight: 650; }
+.ct-src.manual { background: var(--brand-soft); color: var(--brand); }
+.ct-src.post { background: var(--info-soft); color: var(--info); }
+.ct-src.email { background: var(--good-soft); color: var(--good); }
+.ct-src.directory { background: var(--soft); color: var(--ink); }
+.ct-detail { max-width: 340px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ct-acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.ct-acts a.btn { color: var(--ink); }
+.chip.ct-bad { background: var(--bad-soft); color: var(--bad); font-weight: 600; }
+.ct-side { display: flex; flex-direction: column; gap: 6px; min-width: 160px; align-items: stretch; }
+.ct-side select, .ct-side input { font-size: 12.5px; padding: 5px 8px; }
+.ct-side .chip { align-self: flex-start; }
+.ct-date { display: flex; flex-direction: column; gap: 2px; font-size: 11.5px; color: var(--muted); }
+.ct-status { border-left-width: 4px; }
+.ct-status[data-s="To contact"] { border-left-color: var(--mid); }
+.ct-status[data-s="Contacted"] { border-left-color: var(--info); }
+.ct-status[data-s="Replied"] { border-left-color: var(--brand); }
+.ct-status[data-s="Referral asked"] { border-left-color: var(--brand-2); }
+.ct-status[data-s="Referred"] { border-left-color: var(--good); }
+.ct-status[data-s="Not useful"] { border-left-color: var(--low); }
+.ct-notes { margin-top: 8px; font-size: 13px; }
+.ct-notes summary { cursor: pointer; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ct-notes-label { font-weight: 600; margin-right: 8px; }
+.ct-notes[open] .ct-notes-preview { display: none; }
+.ct-notes textarea { margin-top: 6px; font-size: 13px; }
+.ct-card > .ct-form { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 12px; }
+
+/* ---------------- add / edit form */
+.ct-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.ct-form.compact .ct-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.ct-field { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--muted); min-width: 0; }
+.ct-field.full { grid-column: 1 / -1; }
+.ct-field input, .ct-field select { width: 100%; min-width: 0; }
+.ct-form.compact .ct-field input { padding: 5px 8px; font-size: 13px; }
+.ct-form-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.ct-form-hint { font-size: 12px; color: var(--muted); }
+/* The server's message when a contact cannot be saved, next to the form (contacts.js) */
+.ct-form-error { margin: 10px 0 0; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+
+/* ---------------- panel under a job or an application */
+.ct-toggle.has { background: var(--brand-soft); color: var(--brand); border-color: transparent; }
+.ct-app-side { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.job > .ct-panel { grid-column: 1 / -1; }
+.ct-panel { margin-top: 10px; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--soft); padding: 10px 12px; }
+.ct-panel-head { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 8px; }
+.ct-pnote { font-size: 12.5px; margin: 0 0 8px; }
+.ct-plist { display: flex; flex-direction: column; gap: 8px; }
+.ct-plist:not(:empty) { margin-bottom: 10px; }
+.ct-card.compact { grid-template-columns: 32px minmax(0, 1fr) auto; padding: 10px 12px; box-shadow: none; }
+.ct-card.compact.due { box-shadow: inset 3px 0 0 var(--mid); }
+.ct-card.compact .ct-avatar { width: 32px; height: 32px; font-size: 12px; }
+.ct-panel .ct-form.compact { margin: 0; }
+
+@media (max-width: 700px) {
+  .ct-card, .ct-card.compact { grid-template-columns: 34px minmax(0, 1fr); }
+  .ct-avatar, .ct-card.compact .ct-avatar { width: 34px; height: 34px; font-size: 12px; }
+  .ct-side { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: flex-end; min-width: 0; }
+  .ct-detail { max-width: 220px; }
+}

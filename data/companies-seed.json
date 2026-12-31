@@ -1,0 +1,5265 @@
+[
+ {
+  "name": "ABB",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.abb/",
+   "https://careers.abb/global/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Abbott",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.jobs.abbott/",
+   "https://www.jobs.abbott/us/en"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "abbott",
+   "dc": "wd5",
+   "site": "abbottcareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Absyz",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://absyz.com/careers/",
+   "https://www.absyz.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Accenture",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.accenture.com/in-en/careers"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Hyderabad, Pune, Mumbai, Chennai, Gurugram, Noida, Kolkata, Ahmedabad, Jaipur, Coimbatore",
+  "ats": {
+   "type": "workday",
+   "tenant": "accenture",
+   "dc": "wd103",
+   "site": "AccentureCareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Acko",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.acko.com/careers/"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 38,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Adobe",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.adobe.com/",
+   "https://careers.adobe.com/us/en"
+  ],
+  "sdeMinLPA": 26,
+  "sdeMaxLPA": 50,
+  "javaSpringFit": "Medium",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Noida, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Airbnb",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.airbnb.com/"
+  ],
+  "sdeMinLPA": 38,
+  "sdeMaxLPA": 88,
+  "javaSpringFit": "Medium",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Airtel Digital",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.airtel.com/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Akamai",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.akamai.com/careers"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru; some roles remote within India",
+  "ats": null
+ },
+ {
+  "name": "Algoworks",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.algoworks.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Allianz",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.allianz.com/",
+   "https://careers.allianz.com/global/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "AlphaGrep",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://job-boards.greenhouse.io/alphagrepsecurities"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 75,
+  "javaSpringFit": "Low",
+  "category": "Trading / quant / HFT",
+  "indiaHubs": "Bengaluru, Mumbai",
+  "ats": {
+   "type": "greenhouse",
+   "token": "alphagrepsecurities",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Amagi",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.amagi.com/careers"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Amazon",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.amazon.jobs/",
+   "https://atoz.amazon/en-us/jobs/",
+   "https://www.amazon.jobs/en/"
+  ],
+  "sdeMinLPA": 26,
+  "sdeMaxLPA": 62,
+  "javaSpringFit": "High",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru, Hyderabad, Chennai, Pune, Delhi NCR",
+  "ats": {
+   "type": "amazon",
+   "token": "amazon",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "AMD",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.amd.com/en/corporate/careers.html"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 48,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "American Express",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.americanexpress.com/en-us/careers/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "eightfold",
+   "token": "aexp",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Ameriprise Financial",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.ameriprise.com/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "ameriprise",
+   "dc": "wd5",
+   "site": "Ameriprise",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "ANZ",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.anz.com/"
+  ],
+  "ats": {
+   "type": "successfactors",
+   "dc": "10",
+   "token": "anzbanking",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Aon",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.aon.com/careers/",
+   "https://www.aon.com/en/about/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Apple",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.apple.com/en-in/search",
+   "https://jobs.apple.com/en-in/search?location=india-INDC"
+  ],
+  "sdeMinLPA": 35,
+  "sdeMaxLPA": 72,
+  "javaSpringFit": "High",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Hyderabad, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Arcesium",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://job-boards.greenhouse.io/arcesiumllc"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Hyderabad, Bengaluru, Gurugram",
+  "ats": {
+   "type": "greenhouse",
+   "token": "arcesiumllc",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Arista Networks",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.arista.com/en/careers"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Pune",
+  "ats": null
+ },
+ {
+  "name": "Astound Digital",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://astounddigital.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "AstraZeneca",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.astrazeneca.com/"
+  ],
+  "ats": {
+   "type": "eightfold",
+   "token": "astrazeneca",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "AT&T",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.att.jobs/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Ather Energy",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.atherenergy.com/careers"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Atlan",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://atlan.com/careers/"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 38,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Remote-first across India",
+  "ats": null
+ },
+ {
+  "name": "Atlassian",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.atlassian.com/company/careers"
+  ],
+  "sdeMinLPA": 40,
+  "sdeMaxLPA": 70,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru (remote-first 'Team Anywhere')",
+  "ats": null
+ },
+ {
+  "name": "Autodesk",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.autodesk.com/careers",
+   "https://www.autodesk.com/careers/overview",
+   "https://autodesk.wd1.myworkdayjobs.com/Ext"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "autodesk",
+   "dc": "wd1",
+   "site": "Ext",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "AutoRABIT",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.autorabit.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Avaya",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.avaya.com/en/about-avaya/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "AXA (Global Business Services)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.axa.com/en/careers",
+   "https://www.axa.com/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Axis Bank",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.axisbank.com/careers",
+   "https://www.axis.bank.in/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Bain & Company",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.bain.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Bajaj Finserv",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.bajajfinserv.in/careers",
+   "https://www.bajajfinserv.in/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Bank of America",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.bankofamerica.com/",
+   "https://careers.bankofamerica.com/en-us"
+  ],
+  "sdeMinLPA": 11,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad, Chennai, Mumbai, Gurugram",
+  "ats": {
+   "type": "workday",
+   "tenant": "ghr",
+   "dc": "wd1",
+   "site": "en-us",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Barclays",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://search.jobs.barclays/"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Chennai",
+  "ats": {
+   "type": "workday",
+   "tenant": "barclays",
+   "dc": "wd3",
+   "site": "External_Career_Site_Barclays",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "BCG X",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.bcg.com/global/en"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Low",
+  "category": "IT services / consulting",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "eightfold",
+   "token": "bcg",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "BharatPe",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://bharatpe.com/career"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 27,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Delhi NCR",
+  "ats": {
+   "type": "darwinbox",
+   "token": "bharatpe",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "BigBasket",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.bigbasket.com/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": {
+   "type": "darwinbox",
+   "token": "bigbasket",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Birlasoft",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.birlasoft.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "Medium",
+  "category": "IT services / consulting",
+  "indiaHubs": "Pune, Noida, Bengaluru, Chennai, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "BlackRock",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.blackrock.com/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Gurugram, Mumbai",
+  "ats": null
+ },
+ {
+  "name": "Blinkit (Eternal)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://blinkit.com/careers"
+  ],
+  "sdeMinLPA": 26,
+  "sdeMaxLPA": 44,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram (HQ)",
+  "ats": null
+ },
+ {
+  "name": "BNP Paribas",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://group.bnpparibas/en/careers",
+   "https://group.bnpparibas/en/careers/explore-our-career-space",
+   "https://group.bnpparibas/en/careers/all-job-offers"
+  ],
+  "sdeMinLPA": 7,
+  "sdeMaxLPA": 14,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Mumbai, Chennai, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "BNY",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.bny.com/corporate/global/en/careers.html",
+   "https://www.bny.com/corporate/global/en/about-us/careers/work-with-us.html",
+   "https://www.bny.com/corporate/global/en/careers/experienced-professionals.html",
+   "https://www.bny.com/corporate/global/en/about-us/careers/experienced-professionals.html"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Chennai",
+  "ats": {
+   "type": "oracle",
+   "host": "eofe.fa.us2.oraclecloud.com",
+   "site": "BNY-Careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Bosch",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.bosch.in/careers/"
+  ],
+  "sdeMinLPA": 6,
+  "sdeMaxLPA": 12,
+  "javaSpringFit": "Medium",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Bengaluru, Coimbatore, Hyderabad, Pune",
+  "ats": null
+ },
+ {
+  "name": "Boston Consulting Group",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.bcg.com/",
+   "https://careers.bcg.com/global/en/"
+  ],
+  "ats": {
+   "type": "eightfold",
+   "token": "bcg",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "BP",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.bp.com/en/global/corporate/careers.html",
+   "https://careers.bp.com/"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "bpinternational",
+   "dc": "wd3",
+   "site": "bpCareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Broadcom (incl. VMware)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.broadcom.com/company/careers"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 55,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Pune, Hyderabad, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Broadridge",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.broadridge.com/careers/",
+   "https://broadridge.wd5.myworkdayjobs.com/Careers"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "broadridge",
+   "dc": "wd5",
+   "site": "Careers",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "BrowserStack",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.browserstack.com/careers"
+  ],
+  "sdeMinLPA": 17,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Mumbai",
+  "ats": {
+   "type": "workday",
+   "tenant": "browserstack",
+   "dc": "wd3",
+   "site": "External",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Cadence Design Systems",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.cadence.com/en_US/home/company/life-at-cadence/careers.html"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 26,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Noida (largest), Bengaluru, Pune, Ahmedabad",
+  "ats": null
+ },
+ {
+  "name": "Capgemini",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.capgemini.com/in-en/careers/"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 8.5,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Mumbai, Pune, Bengaluru, Chennai, Hyderabad, Noida, Gurugram, Kolkata, Gandhinagar, Coimbatore",
+  "ats": null
+ },
+ {
+  "name": "Carrier",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.carrier.com/us/en/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Cars24",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.cars24.com/careers/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 31,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Cashfree Payments",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.cashfree.com/careers/"
+  ],
+  "sdeMinLPA": 17,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Caterpillar",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.caterpillar.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Chargebee",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.chargebee.com/careers/",
+   "https://www.chargebee.com/company/careers/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Chennai, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Chevron",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.chevron.com/"
+  ],
+  "ats": {
+   "type": "eightfold",
+   "token": "chevron",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Chubb",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.chubb.com/",
+   "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001"
+  ],
+  "ats": {
+   "type": "oracle",
+   "host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_2001",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Cisco",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.cisco.com/",
+   "https://careers.cisco.com/global/en"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru (main R&D), Hyderabad, Pune",
+  "ats": null
+ },
+ {
+  "name": "Citi",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.citi.com/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Chennai, Mumbai, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "citi",
+   "dc": "wd5",
+   "site": "2",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "CitiusTech",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.citiustech.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "CleverTap",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://clevertap.com/careers/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 27,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Mumbai, Bengaluru",
+  "ats": {
+   "type": "darwinbox",
+   "token": "clevertap",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Cloud Certitude",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://cloudcertitude.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "CloudAnalogy",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.cloudanalogy.com/career/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Coforge",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.coforge.com/careers",
+   "https://careers.coforge.com/coforge/"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 11,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Noida, Greater Noida, Bengaluru, Hyderabad, Pune, Chennai, Mumbai",
+  "ats": null
+ },
+ {
+  "name": "Cognizant",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.cognizant.com/india-en/",
+   "https://careers.cognizant.com/"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Chennai, Bengaluru, Hyderabad, Pune, Kolkata, Kochi, Coimbatore, Mumbai, Gurugram, Noida",
+  "ats": null
+ },
+ {
+  "name": "Coinbase",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.coinbase.com/careers"
+  ],
+  "sdeMinLPA": 42,
+  "sdeMaxLPA": 74,
+  "javaSpringFit": "Low",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Remote-first; staff in Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Concentrix",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.concentrix.com/"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "cnx",
+   "dc": "wd1",
+   "site": "external_global",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Concret.io",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.concret.io/careers",
+   "https://concret.io/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Confluent",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.ibm.com/careers/search?q=confluent"
+  ],
+  "sdeMinLPA": 40,
+  "sdeMaxLPA": 60,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Conga",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://conga.com/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "apttus",
+   "dc": "wd5",
+   "site": "External",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Copado",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.copado.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Couchbase",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://job-boards.greenhouse.io/couchbaseinc"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 34,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "greenhouse",
+   "token": "couchbaseinc",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "CRED",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.cred.club/"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Cyient",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.cyient.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "Low",
+  "category": "Engineering services (ER&D)",
+  "indiaHubs": "Hyderabad, Bengaluru, Noida, Pune",
+  "ats": null
+ },
+ {
+  "name": "Cynoteck",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.cynoteck.com/career"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Cyntexa",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://cyntexa.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "D. E. Shaw India",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.deshawindia.com/careers"
+  ],
+  "sdeMinLPA": 35,
+  "sdeMaxLPA": 60,
+  "javaSpringFit": "Medium",
+  "category": "Trading / quant / HFT",
+  "indiaHubs": "Hyderabad, Bengaluru, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Damco Solutions",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.damcogroup.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Darwinbox",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://darwinbox.com/careers"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 21,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Hyderabad, Bengaluru, Mumbai",
+  "ats": {
+   "type": "darwinbox",
+   "token": "dbx",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Databricks",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.databricks.com/company/careers"
+  ],
+  "sdeMinLPA": 65,
+  "sdeMaxLPA": 105,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Delhivery",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.delhivery.com/careers"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Dell Technologies",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.dell.com/",
+   "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Deloitte",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://southasiacareers.deloitte.com/",
+   "https://www.deloitte.com/in/en/careers.html"
+  ],
+  "sdeMinLPA": 7,
+  "sdeMaxLPA": 14,
+  "javaSpringFit": "Medium",
+  "category": "IT services / consulting",
+  "indiaHubs": "Hyderabad, Bengaluru, Mumbai, Pune, Gurugram, Chennai, Kolkata",
+  "ats": null
+ },
+ {
+  "name": "Deutsche Bank",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.db.com/"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 26,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Bengaluru, Mumbai",
+  "ats": null
+ },
+ {
+  "name": "Deutsche Telekom Digital Labs",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://dtdl.in/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 26,
+  "javaSpringFit": "High",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Diageo",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.diageo.com/en/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "diageo",
+   "dc": "wd3",
+   "site": "Diageo_Careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Dream11",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.dreamsports.group/careers/"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Mumbai (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Druva",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.druva.com/why-druva/explore/careers"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune",
+  "ats": {
+   "type": "greenhouse",
+   "token": "druva",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "DXC Technology",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://dxc.com/us/en/careers",
+   "https://careers.dxc.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Elevance Health",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.elevancehealth.com/"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "elevancehealth",
+   "dc": "wd1",
+   "site": "ANT",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Eli Lilly",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.lilly.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Emerson",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.emerson.com/en-us/careers",
+   "https://www.emerson.com/en/corporate/careers"
+  ],
+  "ats": {
+   "type": "oracle",
+   "host": "hdjq.fa.us2.oraclecloud.com",
+   "site": "CX_1",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "EPAM Systems",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.epam.com/careers"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Hyderabad, Bengaluru, Pune, Chennai, Gurugram, Noida",
+  "ats": null
+ },
+ {
+  "name": "Ericsson",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.ericsson.com/en/careers"
+  ],
+  "sdeMinLPA": 7,
+  "sdeMaxLPA": 14,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Chennai, Bengaluru, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Evernorth (Cigna)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.thecignagroup.com/",
+   "https://jobs.thecignagroup.com/us/en"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "cigna",
+   "dc": "wd5",
+   "site": "cignacareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Eviden (Atos)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://eviden.com/careers/",
+   "https://eviden.com/en/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Exotel",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://exotel.com/careers/",
+   "https://exotel.com/about-us/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Expedia Group",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.expediagroup.com/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 36,
+  "javaSpringFit": "High",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "expedia",
+   "dc": "wd108",
+   "site": "search",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Experian",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.experian.com/",
+   "https://jobs.experian.com/jobs"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad (tech centre), Mumbai (credit bureau)",
+  "ats": null
+ },
+ {
+  "name": "EY",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.ey.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "FedEx",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.fedex.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Fidelity International",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.fidelityinternational.com/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "fil",
+   "dc": "wd3",
+   "site": "001",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Fidelity Investments (FMR)",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.fidelity.com/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "FIS",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.fisglobal.com/",
+   "https://careers.fisglobal.com/us/en"
+  ],
+  "sdeMinLPA": 7,
+  "sdeMaxLPA": 14,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Bengaluru, Chennai, Noida, Mohali",
+  "ats": null
+ },
+ {
+  "name": "Fiserv",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.fiserv.com/",
+   "https://careers.fiserv.com/us/en"
+  ],
+  "sdeMinLPA": 8,
+  "sdeMaxLPA": 15,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Noida, Bengaluru, Chennai, Thane",
+  "ats": null
+ },
+ {
+  "name": "Five9",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.five9.com/about/careers",
+   "https://www.five9.com/company/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Flipkart",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.flipkartcareers.com/"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 35,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Ford (Global Business Services)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://corporate.ford.com/careers.html",
+   "https://www.careers.ford.com/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Fractal Analytics",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://fractal.wd1.myworkdayjobs.com/Careers"
+  ],
+  "sdeMinLPA": 9,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Low",
+  "category": "IT services / consulting",
+  "indiaHubs": "Mumbai, Bengaluru, Gurugram, Pune, Chennai, Hyderabad, Noida",
+  "ats": {
+   "type": "workday",
+   "tenant": "fractal",
+   "dc": "wd1",
+   "site": "Careers",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Franklin Templeton",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.franklintempletoncareers.com/",
+   "https://careers.franklintempleton.com/us/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Freshworks",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.freshworks.com/company/careers/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Chennai, Bengaluru, Hyderabad",
+  "ats": {
+   "type": "smartrecruiters",
+   "token": "Freshworks",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Fujitsu",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.fujitsu.com/global/about/careers/",
+   "https://global.fujitsu/en-global/about"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Games24x7",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.games24x7.com/life"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 38,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Mumbai (HQ), Bengaluru",
+  "ats": {
+   "type": "darwinbox",
+   "token": "games24x7",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Gartner",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.gartner.com/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "High",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "GE HealthCare",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.gehealthcare.com/",
+   "https://careers.gehealthcare.com/global/en"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 23,
+  "javaSpringFit": "Medium",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Bengaluru (JFWTC)",
+  "ats": null
+ },
+ {
+  "name": "GE Vernova",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.gevernova.com/"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "gevernova",
+   "dc": "wd5",
+   "site": "Vernova_ExternalSite",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "General Motors",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://search-careers.gm.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Genesys",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.genesys.com/careers",
+   "https://www.genesys.com/company/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "genesys",
+   "dc": "wd1",
+   "site": "Genesys",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Genpact",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.genpact.com/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "genpact",
+   "dc": "wd108",
+   "site": "External_Careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Girikon",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.girikon.com/career/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Glance",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://glance.com/careers"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 36,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "greenhouse",
+   "token": "glance",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "GlobalLogic",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.globallogic.com/careers/"
+  ],
+  "sdeMinLPA": 7,
+  "sdeMaxLPA": 15,
+  "javaSpringFit": "Medium",
+  "category": "IT services / consulting",
+  "indiaHubs": "Noida, Bengaluru, Hyderabad, Chennai, Gurugram, Pune, Nagpur, Mumbai, New Delhi",
+  "ats": null
+ },
+ {
+  "name": "Gojek",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.lever.co/GoToGroup"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "Medium",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru, Gurugram",
+  "ats": {
+   "type": "lever",
+   "token": "GoToGroup",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Goldman Sachs",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.goldmansachs.com/careers/"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Google",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.google.com/about/careers/applications/"
+  ],
+  "sdeMinLPA": 40,
+  "sdeMaxLPA": 75,
+  "javaSpringFit": "Medium",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru, Hyderabad, Gurugram, Pune",
+  "ats": null
+ },
+ {
+  "name": "Grab",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.grab.careers/en/"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 44,
+  "javaSpringFit": "Low",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Graviton Research Capital",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://job-boards.greenhouse.io/gravitonresearchcapital"
+  ],
+  "sdeMinLPA": 55,
+  "sdeMaxLPA": 120,
+  "javaSpringFit": "Low",
+  "category": "Trading / quant / HFT",
+  "indiaHubs": "Gurugram",
+  "ats": {
+   "type": "greenhouse",
+   "token": "gravitonresearchcapital",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Grazitti Interactive",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.grazitti.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Groww",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://groww.in/careers"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 36,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": {
+   "type": "greenhouse",
+   "token": "groww",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "GSK",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.gsk.com/en-gb/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Gupshup",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.gupshup.ai/careers"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Mumbai, Bengaluru, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Happiest Minds",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.happiestminds.com/careers/",
+   "https://www.happiestminds.com/"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "Medium",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Pune, Hyderabad, Noida",
+  "ats": null
+ },
+ {
+  "name": "Harness",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.harness.io/company/careers"
+  ],
+  "sdeMinLPA": 28,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "HCLTech",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.hcltech.com/",
+   "https://www.hcltech.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Noida, Chennai, Bengaluru, Hyderabad, Pune, Lucknow, Madurai, Nagpur, Gurugram, Vijayawada",
+  "ats": null
+ },
+ {
+  "name": "HDFC Bank",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.hdfcbank.com/personal/about-us/careers",
+   "https://www.hdfc.bank.in/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Hewlett Packard Enterprise",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.hpe.com/",
+   "https://careers.hpe.com/us/en"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 26,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Hexaware",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://hexaware.com/careers/",
+   "https://jobs.hexaware.com/"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 11,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Chennai, Navi Mumbai, Pune, Bengaluru, Noida, Coimbatore",
+  "ats": null
+ },
+ {
+  "name": "HighRadius",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.highradius.com/about/career/"
+  ],
+  "sdeMinLPA": 9,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Hyderabad, Bhubaneswar",
+  "ats": {
+   "type": "greenhouse",
+   "token": "highradius",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Hitachi Digital Services",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.hitachids.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Honeywell",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.honeywell.com/",
+   "https://careers.honeywell.com/en/sites/Honeywell"
+  ],
+  "sdeMinLPA": 8,
+  "sdeMaxLPA": 17,
+  "javaSpringFit": "Medium",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Bengaluru, Hyderabad, Pune, Madurai, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "HP Inc.",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.hp.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "HSBC",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.hsbc.com/careers"
+  ],
+  "sdeMinLPA": 11,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Hyderabad, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "IBM",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.ibm.com/careers"
+  ],
+  "sdeMinLPA": 7,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "Medium",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru, Pune, Hyderabad, Gurugram, Kochi, Kolkata, Chennai, Mumbai, Bhubaneswar",
+  "ats": null
+ },
+ {
+  "name": "Icertis",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.icertis.com/company/careers/"
+  ],
+  "sdeMinLPA": 8,
+  "sdeMaxLPA": 16,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune",
+  "ats": {
+   "type": "oracle",
+   "host": "iaaviz.fa.ocs.oraclecloud.com",
+   "site": "Jobs-at-Icertis",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Info Edge (Naukri)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.infoedge.com/",
+   "https://careers.infoedge.com/infoedge/"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 21,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Noida, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Infogain",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.infogain.com/careers/",
+   "https://www.tenarai.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Infosys",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.infosys.com/careers/"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9.5,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Mysuru, Pune, Hyderabad, Chennai, Bhubaneswar, Chandigarh, Mangaluru, Trivandrum, Jaipur, Nagpur",
+  "ats": null
+ },
+ {
+  "name": "InMobi",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.inmobi.com/company/careers"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Innovaccer",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://innovaccer.ai/careers"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Noida",
+  "ats": null
+ },
+ {
+  "name": "Intel",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.intel.com/",
+   "https://intel.wd1.myworkdayjobs.com/External/page/6042070b79e01001f04fa9b468070000"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 33,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": {
+   "type": "workday",
+   "tenant": "intel",
+   "dc": "wd1",
+   "site": "External",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Intuit",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.intuit.com/"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "IQVIA",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.iqvia.com/",
+   "https://jobs.iqvia.com/en"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "iqvia",
+   "dc": "wd1",
+   "site": "IQVIA",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "ixigo",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.ixigo.com/"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Jio Platforms",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.jio.com/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Navi Mumbai, Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "JioStar (JioHotstar)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jiostar.wd102.myworkdayjobs.com/JioStar"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 34,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru, Mumbai",
+  "ats": {
+   "type": "workday",
+   "tenant": "jiostar",
+   "dc": "wd102",
+   "site": "JioStar",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "John Deere",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.deere.com/",
+   "https://careers.deere.com/careers"
+  ],
+  "ats": {
+   "type": "eightfold",
+   "token": "app",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Johnson Controls",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.johnsoncontrols.com/"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "jci",
+   "dc": "wd5",
+   "site": "JCI",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "JPMorgan Chase",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.jpmorgan.com/",
+   "https://www.jpmorganchase.com/careers?redirect=careers_jpm"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Mumbai, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Jupiter",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jupiter.money/careers/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 35,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru, Pune",
+  "ats": null
+ },
+ {
+  "name": "Juspay",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://juspay.io/careers"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "Low",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Kellton",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.kellton.com/careers",
+   "https://www.kellton.com/life-at-kellton"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Knowlarity",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.knowlarity.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Kotak Mahindra Bank",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.kotak.com/en/about-us/careers.html",
+   "https://www.kotak.bank.in/en/about-us/careers.html"
+  ],
+  "ats": {
+   "type": "oracle",
+   "host": "hcbt.fa.em2.oraclecloud.com",
+   "site": "CX",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "KPIT Technologies",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.kpit.com/careers/"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "Low",
+  "category": "Engineering services (ER&D)",
+  "indiaHubs": "Pune, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "KPMG",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://kpmg.com/in/en/careers.html"
+  ],
+  "ats": {
+   "type": "oracle",
+   "host": "ejgk.fa.em2.oraclecloud.com",
+   "site": "CX_3",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Krutrim",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.olakrutrim.com/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Ksolves",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.ksolves.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "L&T Technology Services",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.ltts.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "Low",
+  "category": "Engineering services (ER&D)",
+  "indiaHubs": "Vadodara, Mysuru, Bengaluru, Chennai, Pune, Hyderabad, Mumbai, Noida",
+  "ats": null
+ },
+ {
+  "name": "LeadSquared",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.leadsquared.com/careers/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 17,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Leaguesol",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://leaguesol.com/careers",
+   "https://leaguesol.com/company-overview/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Lenskart",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://lenskartcareers.recruitee.com/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "LG Soft India",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://lgsihrms.darwinbox.in/ms/candidatev2/a6914476a29263/careers/home"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 11,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "darwinbox",
+   "token": "lgsihrms",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Linesight",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.linesight.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "LinkedIn",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.linkedin.com/"
+  ],
+  "sdeMinLPA": 46,
+  "sdeMaxLPA": 61,
+  "javaSpringFit": "High",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Lloyds Technology Centre",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.lloydsbankinggroup.com/careers.html"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad",
+  "ats": {
+   "type": "workday",
+   "tenant": "lbg",
+   "dc": "wd3",
+   "site": "LBG_Careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Lowe's",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://talent.lowes.com/",
+   "https://talent.lowes.com/us/en"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Retail / consumer GCC",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "LSEG",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.lseg.com/en/careers"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": {
+   "type": "workday",
+   "tenant": "lseg",
+   "dc": "wd3",
+   "site": "Careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "LTIMindtree",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.ltimindtree.com/careers/",
+   "https://www.ltm.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9.5,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Mumbai, Pune, Bengaluru, Chennai, Hyderabad, Kolkata, Bhubaneswar, Noida, Coimbatore",
+  "ats": null
+ },
+ {
+  "name": "Luxoft",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://career.luxoft.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Maersk",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.maersk.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "MakeMyTrip",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.makemytrip.com/"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram (HQ), Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Marsh McLennan",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.marshmclennan.com/",
+   "https://careers.marsh.com/global/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Mastek",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.mastek.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "Medium",
+  "category": "IT services / consulting",
+  "indiaHubs": "Navi Mumbai, Pune, Ahmedabad, Chennai, Noida",
+  "ats": null
+ },
+ {
+  "name": "Mastercard",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.mastercard.com/",
+   "https://careers.mastercard.com/us/en/",
+   "https://careers.mastercard.com/us/en"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune (main), Vadodara, Gurugram",
+  "ats": {
+   "type": "workday",
+   "tenant": "mastercard",
+   "dc": "wd1",
+   "site": "CorporateCareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "McKinsey & Company",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.mckinsey.com/careers",
+   "https://www.mckinsey.com/careers/home",
+   "https://www.mckinsey.com/careers/search-jobs"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Medium",
+  "category": "IT services / consulting",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Media.net",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.media.net/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Mumbai, Bengaluru, Pune",
+  "ats": null
+ },
+ {
+  "name": "Medtronic",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.medtronic.com/en-us/our-company/careers.html"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "medtronic",
+   "dc": "wd1",
+   "site": "MedtronicCareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Meesho",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.lever.co/meesho"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "lever",
+   "token": "meesho",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Mercedes-Benz R&D India",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.mercedes-benz.com/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "Medium",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Bengaluru, Pune",
+  "ats": null
+ },
+ {
+  "name": "Merfantz",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.merfantz.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Meta",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.metacareers.com/"
+  ],
+  "sdeMinLPA": 43,
+  "sdeMaxLPA": 81,
+  "javaSpringFit": "Low",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru (small eng team); Hyderabad, Gurugram, Mumbai mostly non-engineering",
+  "ats": null
+ },
+ {
+  "name": "MetLife",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.metlifecareers.com/en_US/ml"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Micron Technology",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.micron.com/",
+   "https://careers.micron.com/careers"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Hyderabad (main), Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "micron",
+   "dc": "wd1",
+   "site": "External",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Microsoft",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.microsoft.com/",
+   "https://careers.microsoft.com/v2/global/en/home.html"
+  ],
+  "sdeMinLPA": 33,
+  "sdeMaxLPA": 50,
+  "javaSpringFit": "Low",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Hyderabad (IDC), Bengaluru, Noida",
+  "ats": null
+ },
+ {
+  "name": "MindTickle",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.lever.co/mindtickle"
+  ],
+  "sdeMinLPA": 17,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune",
+  "ats": {
+   "type": "lever",
+   "token": "mindtickle",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Mirketa",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://mirketa.com/",
+   "https://www.mirketa.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "MobiKwik",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.mobikwik.com/careers"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "MoEngage",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.moengage.com/careers/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "MongoDB",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.mongodb.com/company/careers"
+  ],
+  "sdeMinLPA": 35,
+  "sdeMaxLPA": 56,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Gurugram (main), Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Moody's",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.moodys.com/",
+   "https://careers.moodys.com/en"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "successfactors",
+   "dc": "8",
+   "token": "MoodysProd",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Morgan Stanley",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.morganstanley.com/careers",
+   "https://www.morganstanley.com/people"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 33,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Mumbai, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Mphasis (Silverline)",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.mphasis.com/",
+   "https://careers.mphasis.com/home.html"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Pune, Chennai, Hyderabad, Mumbai, Noida, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "MPL (Mobile Premier League)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.mpl.live/"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "MSCI",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.msci.com/"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Mumbai, Pune",
+  "ats": null
+ },
+ {
+  "name": "MSD (Merck)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.msd.com/",
+   "https://jobs.msd.com/gb/en"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "msd",
+   "dc": "wd5",
+   "site": "SearchJobs",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Myntra",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.myntra.com/"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ, tech); Gurugram, Mumbai offices",
+  "ats": null
+ },
+ {
+  "name": "Nagarro",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.nagarro.com/en/careers"
+  ],
+  "sdeMinLPA": 8,
+  "sdeMaxLPA": 16,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Gurugram, Jaipur, Bengaluru, Hyderabad, Pune, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Nasdaq",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.nasdaq.com/about/careers"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "NatWest Group",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.natwestgroup.com/"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Gurugram, Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Navi",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://navi.com/careers"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "nCino",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.ncino.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "NetApp",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.netapp.com/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 35,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "eightfold",
+   "token": "netapp",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "NICE",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.nice.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Nokia",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.nokia.com/about-us/careers/",
+   "https://www.nokia.com/careers/"
+  ],
+  "sdeMinLPA": 11,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Chennai, Gurugram, Noida",
+  "ats": null
+ },
+ {
+  "name": "Northern Trust",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.northerntrust.com/",
+   "https://ntrs.wd1.myworkdayjobs.com/northerntrust"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "ntrs",
+   "dc": "wd1",
+   "site": "northerntrust",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Novartis",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.novartis.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Novo Nordisk",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.novonordisk.com/careers.html"
+  ],
+  "ats": null
+ },
+ {
+  "name": "NTT DATA",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.nttdata.com/global/en/careers",
+   "https://careers.nttdata.com/global/en"
+  ],
+  "sdeMinLPA": 6,
+  "sdeMaxLPA": 14,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Pune, Hyderabad, Chennai, Noida, Gurugram, Mumbai",
+  "ats": {
+   "type": "workday",
+   "tenant": "nttglobaldatacenters",
+   "dc": "wd501",
+   "site": "External",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Nutanix",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.nutanix.com/en/"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru, Pune",
+  "ats": null
+ },
+ {
+  "name": "NVIDIA",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.nvidia.com/en-us/about-nvidia/careers/"
+  ],
+  "sdeMinLPA": 28,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Hyderabad, Pune",
+  "ats": null
+ },
+ {
+  "name": "Nykaa",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.nykaa.com/"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Mumbai (HQ), Bengaluru, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Okta",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.okta.com/company/careers/"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 38,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Ola (ANI Technologies)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.olacabs.com/careers"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Ola Electric",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.olaelectric.com/careers"
+  ],
+  "sdeMinLPA": 11,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Optum (UnitedHealth Group)",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.unitedhealthgroup.com/",
+   "https://careers.unitedhealthgroup.com/search-jobs"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "High",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Hyderabad, Gurugram, Noida, Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Oracle (incl. OCI)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.oracle.com/careers/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "High",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru, Hyderabad, Noida, Pune, Chennai",
+  "ats": null
+ },
+ {
+  "name": "OSF Digital",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://osf.digital/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "OYO",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.oyorooms.com/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram (HQ), Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Ozonetel",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://ozonetel.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Palo Alto Networks",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.paloaltonetworks.com/",
+   "https://jobs.paloaltonetworks.com/en"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 39,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "PayPal",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.pypl.com/",
+   "https://careers.pypl.com/home/"
+  ],
+  "sdeMinLPA": 32,
+  "sdeMaxLPA": 65,
+  "javaSpringFit": "High",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Chennai, Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Paytm",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://paytm.com/careers/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Noida (HQ), Bengaluru",
+  "ats": {
+   "type": "lever",
+   "token": "paytm",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "PayU",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.payu.in/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Gurugram, Bengaluru, Mumbai",
+  "ats": null
+ },
+ {
+  "name": "PB Fintech (Policybazaar)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.policybazaar.com/careers/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Persistent Systems",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.persistent.com/",
+   "https://www.persistent.com/careers/"
+  ],
+  "sdeMinLPA": 5.5,
+  "sdeMaxLPA": 12,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Pune, Nagpur, Bengaluru, Hyderabad, Chennai, Goa, Indore",
+  "ats": null
+ },
+ {
+  "name": "Pfizer",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.pfizer.com/about/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "PharmEasy",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://pharmeasy.in/careers",
+   "https://pharmeasy.in/careers/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 21,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru, Mumbai",
+  "ats": {
+   "type": "darwinbox",
+   "token": "myhr",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Philips",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.careers.philips.com/",
+   "https://www.careers.philips.com/in/en"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Medium",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Bengaluru (Philips Innovation Campus), Pune",
+  "ats": null
+ },
+ {
+  "name": "PhonePe",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.phonepe.com/careers/"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 36,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": null
+ },
+ {
+  "name": "PhysicsWallah",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/home"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 26,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Noida, Bengaluru, Gurugram",
+  "ats": {
+   "type": "darwinbox",
+   "token": "pwhr",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Pine Labs",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.pinelabs.com/careers"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Noida, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Pocket FM",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.lever.co/pocketfm"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "lever",
+   "token": "pocketfm",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Postman",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.postman.com/company/careers/"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "postman",
+   "dc": "wd108",
+   "site": "careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Practo",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.practo.com/practo/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "PTC",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.ptc.com/en/about/careers",
+   "https://www.ptc.com/en/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "ptc",
+   "dc": "wd1",
+   "site": "PTC",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Publicis Sapient",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.publicissapient.com/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 17,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Gurugram, Noida, Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "PwC India",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.pwc.in/careers.html"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Quadeye",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.quadeye.com/careers",
+   "https://www.quadeye.com/jobs"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 80,
+  "javaSpringFit": "Low",
+  "category": "Trading / quant / HFT",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Qualcomm",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.qualcomm.com/careers"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Hyderabad, Bengaluru, Chennai, Noida",
+  "ats": {
+   "type": "eightfold",
+   "token": "vs-errors",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Quest Global",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.quest-global.com/careers/"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "Low",
+  "category": "Engineering services (ER&D)",
+  "indiaHubs": "Bengaluru, Thiruvananthapuram, Pune, Chennai, Belagavi",
+  "ats": null
+ },
+ {
+  "name": "R Systems",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.rsystems.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Rapido",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.rapido.bike/Careers"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": {
+   "type": "darwinbox",
+   "token": "rapido",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Razorpay",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://razorpay.com/careers/"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "greenhouse",
+   "token": "razorpaysoftwareprivatelimited",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Red Hat",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.redhat.com/en/jobs"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "redhat",
+   "dc": "wd5",
+   "site": "jobs",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Refold AI",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.refold.ai/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "RELX (LexisNexis, Elsevier)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.relx.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Rippling",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.rippling.com/careers"
+  ],
+  "sdeMinLPA": 42,
+  "sdeMaxLPA": 66,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Rubrik",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.rubrik.com/company/careers"
+  ],
+  "sdeMinLPA": 55,
+  "sdeMaxLPA": 95,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "S&P Global",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.spglobal.com/en/careers"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Medium",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad, Gurugram, Ahmedabad",
+  "ats": null
+ },
+ {
+  "name": "Salesforce",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.salesforce.com/",
+   "https://www.salesforce.com/company/careers/"
+  ],
+  "sdeMinLPA": 27,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Hyderabad, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Samsung R&D Institute India",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://sec.wd3.myworkdayjobs.com/Samsung_Careers"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru (SRI-B), Noida (SRI-N), Delhi (SRI-D)",
+  "ats": {
+   "type": "workday",
+   "tenant": "sec",
+   "dc": "wd3",
+   "site": "Samsung_Careers",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Sanofi",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.sanofi.com/en/careers",
+   "https://jobs.sanofi.com/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "SAP Labs India",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.sap.com/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru (main), Gurugram, Pune",
+  "ats": null
+ },
+ {
+  "name": "Schneider Electric",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.se.com/ww/en/about-us/careers/overview/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "ServiceNow",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.servicenow.com/"
+  ],
+  "sdeMinLPA": 30,
+  "sdeMaxLPA": 48,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Hyderabad (main), Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Setu",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://setu.co/careers"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "Low",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "ShareChat (Moj)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://sharechat.com/careers"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Shell",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.shell.com/careers.html"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Siemens",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.siemens.com/",
+   "https://jobs.siemens.com/en_US/externaljobs"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "Medium",
+  "category": "Industrial / healthcare / other GCC",
+  "indiaHubs": "Bengaluru, Pune, Noida, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "Siemens Healthineers",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://jobs.siemens-healthineers.com/",
+   "https://careers.siemens-healthineers.com/global/en"
+  ],
+  "ats": null
+ },
+ {
+  "name": "slice",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://slice.bank.in/careers"
+  ],
+  "sdeMinLPA": 24,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Medium",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Snowflake",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.snowflake.com/us/en"
+  ],
+  "sdeMinLPA": 27,
+  "sdeMaxLPA": 39,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune",
+  "ats": null
+ },
+ {
+  "name": "Societe Generale",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.societegenerale.com/en"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 23,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Sonata Software",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.sonata-software.com/careers"
+  ],
+  "sdeMinLPA": 5,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "Low",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Hyderabad, Pune, Chennai",
+  "ats": {
+   "type": "darwinbox",
+   "token": "sonataone",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Sony India Software Centre",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.sony.com/en/SonyInfo/Careers/"
+  ],
+  "sdeMinLPA": 9,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "Medium",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "sonyglobal",
+   "dc": "wd1",
+   "site": "Sony_Europe_Careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Spinny",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.spinny.com/careers/"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Sprinklr",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.sprinklr.com/careers/"
+  ],
+  "sdeMinLPA": 28,
+  "sdeMaxLPA": 44,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "sprinklr",
+   "dc": "wd1",
+   "site": "careers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Standard Chartered",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.sc.com/en/careers/",
+   "https://www.sc.com/en/global-careers/experienced-hire/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 26,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "State Street",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.statestreet.com/",
+   "https://careers.statestreet.com/global/en"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": {
+   "type": "workday",
+   "tenant": "statestreet",
+   "dc": "wd1",
+   "site": "Global",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Stripe",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://stripe.com/jobs",
+   "https://stripe.com/in/careers"
+  ],
+  "sdeMinLPA": 56,
+  "sdeMaxLPA": 99,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru (some roles Hyderabad or remote India)",
+  "ats": null
+ },
+ {
+  "name": "Swiggy",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.swiggy.in/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Swiss Re",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.swissre.com/careers.html"
+  ],
+  "ats": {
+   "type": "successfactors",
+   "dc": "2",
+   "token": "SwissRe",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Synchrony",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.synchronycareers.com/"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad, Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Synechron",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.synechron.com/careers"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "synechron",
+   "dc": "wd1",
+   "site": "SynechronCareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Synopsys",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.synopsys.com/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru, Noida, Hyderabad; Pune (via Ansys)",
+  "ats": null
+ },
+ {
+  "name": "Takeda",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.takedajobs.com/",
+   "https://jobs.takeda.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Target",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://corporate.target.com/careers"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "High",
+  "category": "Retail / consumer GCC",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "target",
+   "dc": "wd5",
+   "site": "targetcareers",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Tata 1mg",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.1mg.com/jobs"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram, Bengaluru",
+  "ats": {
+   "type": "darwinbox",
+   "token": "1mg",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Tata Consultancy Services",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.tcs.com/careers"
+  ],
+  "sdeMinLPA": 4,
+  "sdeMaxLPA": 10,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Mumbai, Pune, Bengaluru, Chennai, Hyderabad, Kolkata, Gurugram, Noida, Ahmedabad, Kochi, Bhubaneswar",
+  "ats": null
+ },
+ {
+  "name": "Tata Digital (Tata Neu)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.tatadigital.com/careers",
+   "https://www.tataneu.com/careers"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru, Mumbai",
+  "ats": null
+ },
+ {
+  "name": "Tata Elxsi",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.tataelxsi.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "Low",
+  "category": "Engineering services (ER&D)",
+  "indiaHubs": "Bengaluru, Chennai, Hyderabad, Mumbai, Pune, Thiruvananthapuram, Kozhikode",
+  "ats": null
+ },
+ {
+  "name": "Tech Mahindra",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.techmahindra.com/"
+  ],
+  "sdeMinLPA": 4,
+  "sdeMaxLPA": 8,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Pune, Hyderabad, Bengaluru, Noida, Chennai, Mumbai, Kolkata, Chandigarh, Bhubaneswar",
+  "ats": null
+ },
+ {
+  "name": "Tekion",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://tekion.com/careers"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 34,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Tesco",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.tesco-careers.com/",
+   "https://www.tesco.com/careers/en-GB",
+   "https://careers.tesco.com/",
+   "https://careers.tesco.com/en_GB/careers"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 35,
+  "javaSpringFit": "High",
+  "category": "Retail / consumer GCC",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Texas Instruments",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.ti.com/",
+   "https://careers.ti.com/en/sites/CX"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 32,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "The Home Depot",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.homedepot.com/",
+   "https://hdsupply.jobs/us/en/global-technology-center"
+  ],
+  "sdeMinLPA": 10,
+  "sdeMaxLPA": 20,
+  "javaSpringFit": "Medium",
+  "category": "Retail / consumer GCC",
+  "indiaHubs": "Chennai (HD Supply global technology center)",
+  "ats": null
+ },
+ {
+  "name": "Thomson Reuters",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.thomsonreuters.com/",
+   "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 25,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": {
+   "type": "workday",
+   "tenant": "thomsonreuters",
+   "dc": "wd5",
+   "site": "External_Career_Site",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "ThoughtSpot",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.thoughtspot.com/careers"
+  ],
+  "sdeMinLPA": 28,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru, Hyderabad, Thiruvananthapuram",
+  "ats": null
+ },
+ {
+  "name": "Thoughtworks",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.thoughtworks.com/careers"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Pune, Chennai, Hyderabad, Gurugram, Coimbatore",
+  "ats": null
+ },
+ {
+  "name": "Tower Research Capital",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.tower-research.com/open-positions",
+   "https://tower-research.com/open-positions/"
+  ],
+  "sdeMinLPA": 35,
+  "sdeMaxLPA": 60,
+  "javaSpringFit": "Low",
+  "category": "Trading / quant / HFT",
+  "indiaHubs": "Gurugram",
+  "ats": {
+   "type": "greenhouse",
+   "token": "towerresearchcapital",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "TransUnion",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.transunion.com/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Twilio",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.twilio.com/careers"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru; many India roles remote",
+  "ats": {
+   "type": "eightfold",
+   "token": "vs-errors",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Uber",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.uber.com/",
+   "https://www.uber.com/global/en/careers/"
+  ],
+  "sdeMinLPA": 34,
+  "sdeMaxLPA": 69,
+  "javaSpringFit": "Medium",
+  "category": "Big Tech / global product",
+  "indiaHubs": "Bengaluru, Hyderabad",
+  "ats": null
+ },
+ {
+  "name": "UBS",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.ubs.com/global/en/careers.html"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 24,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Pune, Hyderabad, Mumbai",
+  "ats": null
+ },
+ {
+  "name": "Udaan",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.udaan.com/"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 40,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Unacademy",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://unacademy.com/careers"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "darwinbox",
+   "token": "unacademy",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Unilever",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.unilever.com/",
+   "https://careers.unilever.com/en"
+  ],
+  "ats": {
+   "type": "workday",
+   "tenant": "unilever",
+   "dc": "wd3",
+   "site": "Unilever_Experienced_Professionals",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Uniphore",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.uniphore.com/careers/"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 21,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Chennai, Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "uniphore",
+   "dc": "wd503",
+   "site": "Uniphore",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "upGrad",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.upgrad.com/careers/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Mumbai, Bengaluru, Noida, Gurugram",
+  "ats": null
+ },
+ {
+  "name": "Urban Company",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.urbancompany.com/"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 35,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram (HQ), Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Veeva Systems",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.veeva.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Verizon",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://mycareer.verizon.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "VerSe Innovation (Dailyhunt, Josh)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://jobs.careerswith-us.com/verse"
+  ],
+  "sdeMinLPA": 13,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "High",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Virtusa",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.virtusa.com/careers"
+  ],
+  "sdeMinLPA": 5.5,
+  "sdeMaxLPA": 11,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Hyderabad, Chennai, Bengaluru, Pune",
+  "ats": null
+ },
+ {
+  "name": "Visa",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://corporate.visa.com/en/jobs/",
+   "https://visa.wd5.myworkdayjobs.com/Visa"
+  ],
+  "sdeMinLPA": 22,
+  "sdeMaxLPA": 38,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Bengaluru",
+  "ats": {
+   "type": "workday",
+   "tenant": "visa",
+   "dc": "wd5",
+   "site": "Visa",
+   "foundIn": "url"
+  }
+ },
+ {
+  "name": "Vodafone Intelligent Solutions (VOIS)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.vodafone.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Volvo Group",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.volvogroup.com/en/careers.html"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Vonage",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.vonage.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Walmart Global Tech",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.walmart.com/",
+   "https://careers.walmart.com/us/en/home"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 36,
+  "javaSpringFit": "High",
+  "category": "Retail / consumer GCC",
+  "indiaHubs": "Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Wayfair",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.wayfair.com/careers",
+   "https://www.aboutwayfair.com/careers"
+  ],
+  "sdeMinLPA": 25,
+  "sdeMaxLPA": 42,
+  "javaSpringFit": "High",
+  "category": "Retail / consumer GCC",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Webkul",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://webkul.com/careers/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Wells Fargo",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.wellsfargojobs.com/"
+  ],
+  "sdeMinLPA": 14,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "High",
+  "category": "Bank / financial services GCC",
+  "indiaHubs": "Hyderabad, Bengaluru, Chennai",
+  "ats": null
+ },
+ {
+  "name": "Western Digital",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.westerndigital.com/careers"
+  ],
+  "sdeMinLPA": 16,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Low",
+  "category": "Semiconductor / hardware / telecom R&D",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Whatfix",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://whatfix.com/careers/"
+  ],
+  "sdeMinLPA": 18,
+  "sdeMaxLPA": 30,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Wipro",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.wipro.com/"
+  ],
+  "sdeMinLPA": 4,
+  "sdeMaxLPA": 8.5,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Bengaluru, Hyderabad, Chennai, Pune, Kochi, Kolkata, Noida, Gurugram, Bhubaneswar, Coimbatore",
+  "ats": null
+ },
+ {
+  "name": "WNS",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://www.wns.com/careers",
+   "https://www.wns.com/about-us/careers"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Wolters Kluwer",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.wolterskluwer.com/"
+  ],
+  "sdeMinLPA": 9,
+  "sdeMaxLPA": 18,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune",
+  "ats": {
+   "type": "workday",
+   "tenant": "wk",
+   "dc": "wd3",
+   "site": "External",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Workday",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.workday.com/en-us/company/careers/overview.html"
+  ],
+  "sdeMinLPA": 27,
+  "sdeMaxLPA": 50,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Pune, Chennai",
+  "ats": {
+   "type": "workday",
+   "tenant": "workday",
+   "dc": "wd5",
+   "site": "Workday",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "WTW (Willis Towers Watson)",
+  "lists": [
+   "salesforce"
+  ],
+  "careersUrls": [
+   "https://careers.wtwco.com/"
+  ],
+  "ats": null
+ },
+ {
+  "name": "Yellow.ai",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://yellow.ai/careers",
+   "https://yellow.ai/career/"
+  ],
+  "sdeMinLPA": 15,
+  "sdeMaxLPA": 28,
+  "javaSpringFit": "Low",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Zensar Technologies",
+  "lists": [
+   "salesforce",
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.zensar.com/careers"
+  ],
+  "sdeMinLPA": 4.5,
+  "sdeMaxLPA": 9,
+  "javaSpringFit": "High",
+  "category": "IT services / consulting",
+  "indiaHubs": "Pune, Hyderabad, Bengaluru, Chennai",
+  "ats": {
+   "type": "oracle",
+   "host": "fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "foundIn": "page"
+  }
+ },
+ {
+  "name": "Zepto",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.zepto.com/s/careers"
+  ],
+  "sdeMinLPA": 28,
+  "sdeMaxLPA": 48,
+  "javaSpringFit": "Medium",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Bengaluru (tech), Mumbai (HQ)",
+  "ats": null
+ },
+ {
+  "name": "Zerodha",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://careers.zerodha.com/"
+  ],
+  "sdeMinLPA": 12,
+  "sdeMaxLPA": 22,
+  "javaSpringFit": "Low",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Zeta",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.zeta.tech/in/careers"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 38,
+  "javaSpringFit": "High",
+  "category": "Indian fintech",
+  "indiaHubs": "Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Zoho",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.zoho.com/careers/"
+  ],
+  "sdeMinLPA": 8,
+  "sdeMaxLPA": 14,
+  "javaSpringFit": "High",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Chennai, Tenkasi",
+  "ats": null
+ },
+ {
+  "name": "Zomato (Eternal)",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.eternal.com/careers",
+   "https://www.eternal.com/careers/"
+  ],
+  "sdeMinLPA": 26,
+  "sdeMaxLPA": 45,
+  "javaSpringFit": "Low",
+  "category": "Indian product / consumer internet",
+  "indiaHubs": "Gurugram (HQ), Bengaluru",
+  "ats": null
+ },
+ {
+  "name": "Zscaler",
+  "lists": [
+   "sde"
+  ],
+  "careersUrls": [
+   "https://www.zscaler.com/careers"
+  ],
+  "sdeMinLPA": 20,
+  "sdeMaxLPA": 36,
+  "javaSpringFit": "Medium",
+  "category": "SaaS / B2B product",
+  "indiaHubs": "Bengaluru, Mohali (Chandigarh), Pune",
+  "ats": null
+ }
+]

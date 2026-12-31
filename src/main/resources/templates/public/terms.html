@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--/* The terms of use in plain words. Signed in: inside the app frame; otherwise the public frame. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Terms of use')}"></head>
+<body th:replace="${signedIn} ? ~{layout :: page('terms', ~{::main}, ~{})} : ~{layout :: publicPage(~{::main})}">
+<main id="content" class="view active site-main legal">
+  <h1>Terms of use</h1>
+  <p class="lead">The few rules for using Job Hunter, in plain words.</p>
+
+  <h2>What Job Hunter is</h2>
+  <p>Job Hunter is a free tool that collects job openings from employers' public careers pages, public job boards and job-alert
+    e-mails, scores them for your skills and helps you track your applications. It is provided as it is, without a
+    guarantee that a job is still open or that the details are complete.</p>
+
+  <h2>Jobs and employers</h2>
+  <ul>
+    <li>Job Hunter is not the employer and does not hire anybody. You apply on the employer's own site.</li>
+    <li>Always check the official posting before you apply. A job may have closed or changed since it was read.</li>
+    <li><b>Never pay for a job.</b> Real employers do not ask for money; treat such requests and surprise offers as fraud.</li>
+  </ul>
+
+  <h2>Your account</h2>
+  <ul>
+    <li>One account per person. Keep your password to yourself and sign out on shared computers.</li>
+    <li>You are responsible for what you add: notes, contacts and suggestions for the HR directory.</li>
+    <li>Suggest only work contact details that people share professionally (a recruiter's work e-mail, a public LinkedIn page).</li>
+  </ul>
+
+  <h2>Fair use</h2>
+  <ul>
+    <li>Do not try to read other users' data, break the security or slow the app down.</li>
+    <li>Do not copy the job list in bulk or use Job Hunter for spam.</li>
+    <li>The admin may disable an account that breaks these rules.</li>
+  </ul>
+
+  <h2>Your data</h2>
+  <p>How your data is kept and who sees it is explained on the <a href="/privacy">Privacy</a> page. You can ask the admin to
+    delete your account at any time.</p>
+
+  <h2>Changes</h2>
+  <p>If these terms change, the new version is shown here. Last change: 24 December 2026.</p>
+</main>
+</body>
+</html>

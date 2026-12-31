@@ -1,0 +1,79 @@
+{
+ "requisitionList": [
+  {
+   "jobId": "4075848",
+   "contestNo": "2602528",
+   "column": [
+    "Technical Adviser (Agrometeorology)",
+    "[\"Cambodia-Phnom Penh\"]",
+    "30/Dec/2026, 4:29:00 AM"
+   ],
+   "linkedColumn": 0,
+   "locationsColumns": [
+    1
+   ]
+  },
+  {
+   "jobId": "3978413",
+   "contestNo": "2602295",
+   "column": [
+    "Fisheries Management and Assessment Support Specialist",
+    "[\"Various Locations-Various Locations\"]",
+    "05/Feb/2027, 4:29:00 AM"
+   ],
+   "linkedColumn": 0,
+   "locationsColumns": [
+    1
+   ]
+  },
+  {
+   "jobId": "4079207",
+   "contestNo": "2602536",
+   "column": [
+    "Senior Human Resources Officer (Organizational Design and Strategic Workforce Planning)",
+    "[\"Italy-Rome\"]",
+    "09/Jan/2027, 4:29:00 AM"
+   ],
+   "linkedColumn": 0,
+   "locationsColumns": [
+    1
+   ]
+  }
+ ],
+ "facetResults": [
+  {
+   "id": "LOCATION",
+   "facetValueResults": [
+    {
+     "id": "13605120163",
+     "text": "Italy",
+     "quantity": "15",
+     "level": 2
+    },
+    {
+     "id": "29505120163",
+     "text": "Rome",
+     "quantity": "15",
+     "level": 3
+    },
+    {
+     "id": "25005120163",
+     "text": "Various Locations",
+     "quantity": "6",
+     "level": 2
+    },
+    {
+     "id": "208105020205",
+     "text": "Home-Based",
+     "quantity": "4",
+     "level": 2
+    }
+   ]
+  }
+ ],
+ "pagingData": {
+  "currentPageNo": 1,
+  "pageSize": 25,
+  "totalCount": 44
+ }
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!--/* Profile & skills: "What jobs do you want?" (js/parts/preferences.js), the skills and the search profile
+     (js/pages/profile.js). Account details (name, e-mail, password) are on /account. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Profile and skills')}"></head>
+<body th:replace="~{layout :: page('profile', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1 th:text="${viewAsId != null} ? 'Skills of ' + ${viewAsName} : 'Profile & skills'">Profile &amp; skills</h1>
+      <p class="muted">Your skills drive the score of every job and the searches. <b>Core</b> skills also count as strong job-title words; <b>Search</b> skills become search terms like "Java developer". Your name, e-mail and password are under <a href="/account">My account</a>.</p>
+    </div>
+  </div>
+  <div id="prefsMount"></div>
+  <div th:replace="~{parts/skills :: skillsGrid}"></div>
+</main>
+<script src="/js/parts/preferences.js"></script>
+<script src="/js/pages/profile.js"></script>
+</body>
+</html>

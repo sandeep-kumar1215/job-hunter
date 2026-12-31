@@ -1,0 +1,134 @@
+/* The Admin tab (admin.js). Uses the variables and classes of app.css, so light and dark themes follow. */
+.ad-tabs { margin-bottom: 14px; }
+.ad-tabs button { padding: 6px 14px; font-size: 13px; }
+.ad-intro { max-width: 820px; margin-top: 0; }
+.ad-empty { text-align: center; padding: 26px 12px; color: var(--muted); }
+
+/* ---------------- Overview: one card per number */
+.ad-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.ad-card { display: flex; flex-direction: column; gap: 2px; text-align: left; font: inherit; color: var(--ink); min-width: 0;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); }
+.ad-card b { font-size: 24px; letter-spacing: -.02em; line-height: 1.2; overflow-wrap: anywhere; }
+.ad-card-label { font-size: 12px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.ad-card-detail { font-size: 12px; color: var(--muted); }
+.ad-card.link { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+a.ad-card.link, a.ad-card.link:hover { text-decoration: none; }        /* the Overview's cards are links to their pages */
+.ad-card.link:hover, .ad-card.link:focus-visible { border-color: var(--brand); box-shadow: var(--shadow-h); outline: none; }
+.ad-card.warn { border-color: color-mix(in srgb, var(--mid) 55%, var(--line)); box-shadow: inset 3px 0 0 var(--mid), var(--shadow); }
+.ad-card.warn b { color: var(--mid); }
+
+/* ---------------- Users and Search backlog tables */
+.ad-table select { font-size: 12.5px; padding: 4px 6px; }
+.ad-table .check { color: var(--ink); white-space: nowrap; }
+.ad-user { min-width: 130px; }            /* on a phone the table scrolls instead of breaking names letter by letter */
+.ad-sub { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.ad-email { overflow-wrap: anywhere; min-width: 140px; }
+.ad-num { text-align: right; white-space: nowrap; }
+.ad-query { display: inline-block; min-width: 150px; overflow-wrap: anywhere; }   /* a narrow screen scrolls the table instead */
+.ad-acts { display: flex; gap: 6px; flex-wrap: wrap; }
+.ad-table tr.ad-off td { color: var(--muted); }
+.pill.ad-st.WAITING { background: var(--mid-soft); color: var(--mid); }
+.pill.ad-st.FETCHED { background: var(--good-soft); color: var(--good); }
+.pill.ad-st.IGNORED { background: var(--soft); color: var(--muted); }
+.pill.ad-st.FAILED { background: var(--bad-soft); color: var(--bad); }       /* 3 failed attempts: Retry puts it back */
+
+/* ---------------- Settings */
+.ad-settings { display: flex; flex-direction: column; gap: 16px; max-width: 760px; }
+.ad-presets { margin-top: 0; }
+.ad-cron { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+.ad-schedule { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 13px; }
+.ad-cron-text { color: var(--ink); }
+.ad-unsaved { font-size: 11.5px; font-weight: 700; color: var(--mid); background: var(--mid-soft); border-radius: 999px; padding: 1px 8px; }
+.ad-runs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; list-style: none; }
+.ad-settings .row2 label { color: var(--muted); }
+.ad-settings .row2 input { width: 100%; }
+
+/* Who can create an account: one radio choice per sign-up mode, the chosen one framed */
+.ad-signup { margin-bottom: 16px; }
+.ad-choices { display: flex; flex-direction: column; gap: 8px; }
+.stack label.ad-choice { flex-direction: row; align-items: flex-start; gap: 10px; font-size: 13.5px; color: var(--ink); cursor: pointer;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-s); }
+.stack label.ad-choice:has(input:checked) { border-color: var(--brand); background: var(--brand-soft); }
+.ad-choice input { flex: none; margin: 3px 0 0; padding: 0; box-shadow: none; accent-color: var(--brand); }
+.ad-choice .ad-sub { display: block; margin-top: 2px; font-size: 12.5px; }
+.ad-save-row { display: flex; align-items: center; gap: 10px; }
+
+/* ---------------- Users: sign-up requests, paused accounts, invites, the status of an account */
+.ad-block { margin-bottom: 16px; }
+.ad-block > p { margin: 0; }
+.ad-h2 { margin: 6px 0 10px; }
+.pill.ad-acct.ACTIVE { background: var(--good-soft); color: var(--good); }
+.pill.ad-acct.PENDING { background: var(--mid-soft); color: var(--mid); }
+.pill.ad-acct.PAUSED { background: var(--info-soft); color: var(--info); }      /* wrong passwords: Unlock ends it */
+.pill.ad-acct.DISABLED { background: var(--bad-soft); color: var(--bad); }     /* locked or rejected: Unlock lets it in */
+.pill.ad-inv.OPEN { background: var(--good-soft); color: var(--good); }
+.pill.ad-inv.USED { background: var(--info-soft); color: var(--info); }
+.pill.ad-inv.REVOKED, .pill.ad-inv.EXPIRED { background: var(--soft); color: var(--muted); }
+.ad-note { min-width: 140px; overflow-wrap: anywhere; }
+.ad-invite-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; }
+.ad-invite-form label { flex: 1 1 260px; }
+.ad-invite-form input { width: 100%; }
+.ad-invite-link { flex: 1 1 100%; font-size: 13px; letter-spacing: 0; overflow-wrap: anywhere; }   /* the dialog of a new invite */
+.ad-warn { color: var(--mid); font-weight: 600; }
+
+/* Settings → Contact details (admin.js, buildSiteContact): the boxes two by two, each with its hint underneath */
+.ad-contact { margin-top: 16px; }
+.ad-contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px 16px; }
+.ad-contact-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ad-contact-field input { width: 100%; }
+
+/* Settings → Site texts, Suggestions for job seekers, Cities (js/pages/admin-site-settings.js): lists one per line */
+.ad-site-pane { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+.ad-site textarea { width: 100%; }
+.ad-site .ad-lines { min-height: 12em; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13px; line-height: 1.5; }
+.ad-site .ad-contact-field > .btn.small { align-self: flex-start; }
+
+/* Settings → Closed jobs (admin.js, buildClosedJobs): short number boxes, "Never delete" beside the last one */
+.ad-closed { margin-top: 16px; }
+.ad-closed input[type=number] { width: 110px; }
+.ad-closed-delete { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 18px; }
+.stack .ad-closed-delete label.check { padding-bottom: 8px; cursor: pointer; }
+.ad-closed-delete input[type=checkbox] { padding: 0; box-shadow: none; accent-color: var(--brand); }
+.ad-closed input:disabled { opacity: .55; }
+.ad-closed-warn { color: var(--mid); background: var(--mid-soft); font-weight: 600; }
+.ad-closed-rule { margin: 0; font-size: 13px; color: var(--ink); background: var(--good-soft); border-radius: var(--radius-s);
+  padding: 8px 10px; }
+
+@media (max-width: 520px) {
+  .ad-settings .row2 { grid-template-columns: 1fr; }
+  .ad-cards { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  .ad-card b { font-size: 20px; }
+}
+
+/* ---------------- Sources → All sources: each source's On/Off switch and terms note (admin-sources.js) */
+.src-switch { position: relative; }
+.src-switch input { display: block; position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }   /* hidden, still reached with Tab */
+.src-switch input:focus-visible + .track { outline: 2px solid var(--brand); outline-offset: 2px; }
+#sourcesTable tr.src-off td { color: var(--muted); }
+.src-terms { margin-top: 4px; max-width: 280px; font-size: 12px; color: var(--mid); }
+
+/* Admin → Companies: the import's preview, grouped rows and the choice for the missing ones (companies-admin.js) */
+.ad-groups { display: flex; flex-direction: column; gap: 4px; }
+.ad-group summary { cursor: pointer; font-size: 13px; }
+.ad-group ul { margin: 4px 0 6px; max-height: 220px; overflow: auto; font-size: 12.5px; overflow-wrap: anywhere; }
+.ad-group.warn summary { color: var(--mid); font-weight: 650; }
+.ad-missing { border-left: 3px solid var(--mid); padding-left: 10px; }
+.ad-missing select { max-width: 100%; }
+
+/* ---------------- Overview: the Health card (js/pages/admin-health.js): green PASS, amber WARN, red FAIL */
+.hc-card { margin-bottom: 14px; }
+.hc-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.hc-when { margin: 0; }
+.hc-badge { display: inline-block; padding: 3px 12px; border-radius: 999px; font-weight: 700; font-size: 13px;
+  background: var(--line); color: var(--ink); }
+.hc-badge.PASS, .hc-dot.PASS { background: var(--good-soft); color: var(--good); }
+.hc-badge.WARN, .hc-dot.WARN { background: var(--mid-soft); color: var(--mid); }
+.hc-badge.FAIL, .hc-dot.FAIL { background: var(--bad-soft); color: var(--bad); }
+.hc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.hc-check { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--line);
+  border-radius: var(--radius); }
+.hc-check.WARN { box-shadow: inset 3px 0 0 var(--mid); }
+.hc-check.FAIL { box-shadow: inset 3px 0 0 var(--bad); }
+.hc-dot { flex: none; min-width: 64px; text-align: center; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.hc-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.hc-history { margin: 0; }

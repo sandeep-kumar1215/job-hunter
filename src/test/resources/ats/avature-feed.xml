@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>careers</title>
+    <description>careers</description>
+    <link>https://jobs.lenovo.com/en_US/careers</link>
+    <atom:link href="https://jobs.lenovo.com/en_US/careers/SearchJobs/feed/?search=java&amp;jobRecordsPerPage=20" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Senior Engineer - SaaS Cloud]]></title>
+      <description><![CDATA[ - WD00088854]]></description>
+      <guid isPermaLink="true">https://jobs.lenovo.com/careers/JobDetail/Senior-Engineer-SaaS-Cloud/72626</guid>
+      <link>https://jobs.lenovo.com/careers/JobDetail/Senior-Engineer-SaaS-Cloud/72626</link>
+      <pubDate>Mon, 24 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Consulting Business Development and Operations Lead]]></title>
+      <description><![CDATA[ - WD00093445]]></description>
+      <guid isPermaLink="true">https://jobs.lenovo.com/careers/JobDetail/Consulting-Business-Development-and-Operations-Lead/73773</guid>
+      <link>https://jobs.lenovo.com/careers/JobDetail/Consulting-Business-Development-and-Operations-Lead/73773</link>
+      <pubDate>Mon, 05 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI Developer]]></title>
+      <description><![CDATA[ - WD00098161]]></description>
+      <guid isPermaLink="true">https://jobs.lenovo.com/careers/JobDetail/AI-Developer/76792</guid>
+      <link>https://jobs.lenovo.com/careers/JobDetail/AI-Developer/76792</link>
+      <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

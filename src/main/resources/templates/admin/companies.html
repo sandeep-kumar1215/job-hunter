@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!--/* The admin's Companies page: the workbook import, the search for job systems and the review of the workbook's HR
+     contacts (companies-admin.js, shown by admin.js as the section "companies"), then the technical company table with
+     "Add company" and the Read switches (js/pages/companies.js) and the company lists (js/parts/company-lists.js). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Companies')}"></head>
+<body th:replace="~{layout :: page('admin-companies', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Companies</h1>
+      <p class="muted">Import companies, find their job systems, review their HR contacts, and choose which companies Job Hunter reads.</p>
+    </div>
+  </div>
+  <div id="adminMount" data-section="companies"></div>
+  <h2 class="sub">Company directory</h2>
+  <form class="panel inline-form" id="companyForm" autocomplete="off">
+    <input name="careersUrl" type="url" placeholder="Careers page, e.g. https://jobs.lever.co/company" required autocomplete="off" aria-label="Careers page">
+    <input name="name" placeholder="Company name (optional)" autocomplete="off" aria-label="Company name">
+    <button class="btn primary">Add company</button>
+  </form>
+  <!--/* The technical table (js/pages/companies.js): job systems, last reads, their errors and notes. Only the admin
+       sees it; a job seeker's /companies has the plain directory (seeker/companies.html). */-->
+  <div class="filters"><input id="companyFilter" name="companyFilter" type="search" placeholder="Search companies, job systems or industries…" aria-label="Search companies"></div>
+  <div class="table-wrap panel"><table class="grid" id="companiesTable">
+    <thead><tr><th>Company</th><th>Job system</th><th>SDE pay (est.)</th><th>Java fit</th><th>Last read</th><th>Jobs</th><th>Note</th><th>Read</th></tr></thead><tbody></tbody>
+  </table></div>
+  <section th:replace="~{seeker/companies :: lists}"></section>
+</main>
+<script src="/companies-admin.js"></script>
+<script src="/admin.js"></script>
+<script src="/js/pages/companies.js"></script>
+<script src="/js/parts/company-lists.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!--/* The admin's Search page: the search backlog (admin.js, section "backlog") and his search words, the skills that
+     the scheduled refresh searches with (templates/parts/skills.html, js/pages/profile.js). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Search')}"></head>
+<body th:replace="~{layout :: page('admin-search', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Search</h1>
+      <p class="muted">What people search for and found few jobs for (the backlog), and the words the scheduled refresh searches the job sources with.</p>
+    </div>
+  </div>
+  <h2 class="sub">Search backlog</h2>
+  <div id="adminMount" data-section="backlog"></div>
+  <h2 class="sub">Search words</h2>
+  <p class="muted">The scheduled refresh searches the job sources with these words, plus the target roles and skills that most job seekers share.</p>
+  <div th:replace="~{parts/skills :: skillsGrid}"></div>
+</main>
+<script src="/admin.js"></script>
+<script src="/js/pages/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Used by PrivateConfigImportTest only: the same two imports as application.yml, with the old place in a test folder
+spring:
+  config:
+    import:
+      - optional:file:${jobhunter.test.old-folder}/local.yml
+      - optional:file:${jobhunter.home:${user.home}/.jobhunter}/local.yml

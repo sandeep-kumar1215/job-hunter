@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:tt="https://teamtailor.com/locations">
+  <channel>
+    <title>Teamtailor</title>
+    <description>Current job openings</description>
+    <link>https://career.teamtailor.com/jobs</link>
+    <item>
+      <title>Senior Designer</title>
+      <description>&lt;figure&gt;&lt;lite-youtube videoid="TWgAGrX66CY" title="Play: Video" posterquality="sddefault"&gt;&lt;/lite-youtube&gt;&lt;/figure&gt;&lt;p&gt;Used by more than 13,000 companies around the world, Teamtailor helps hiring teams attract, engage and hire the right people. That leaves more time for t</description>
+      <pubDate>Fri, 18 Dec 2026 10:07:01 +0100</pubDate>
+      <link>https://career.teamtailor.com/jobs/8909987-senior-designer</link>
+      <remoteStatus>hybrid</remoteStatus>
+      <guid>7bb98116-ac13-4759-8aae-a83fa0459006</guid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Stockholm</tt:name>
+          <tt:address>Östgötagatan 16</tt:address>
+          <tt:zip>116 21</tt:zip>
+          <tt:city>Stockholm</tt:city>
+          <tt:country>Sweden</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Marketing</tt:department>
+      <tt:role>Designer</tt:role>
+      <tt:division/>
+    </item>
+    <item>
+      <title>Designer</title>
+      <description>&lt;figure&gt;&lt;lite-youtube videoid="TWgAGrX66CY" title="Play: Video" posterquality="sddefault"&gt;&lt;/lite-youtube&gt;&lt;/figure&gt;&lt;p&gt;Used by more than 13,000 companies around the world, Teamtailor helps hiring teams attract, engage and hire the right people. That leaves more time for t</description>
+      <pubDate>Fri, 18 Dec 2026 09:54:22 +0100</pubDate>
+      <link>https://career.teamtailor.com/jobs/8909874-designer</link>
+      <remoteStatus>hybrid</remoteStatus>
+      <guid>0d154a65-91b8-411f-88a3-256eda557f16</guid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Stockholm</tt:name>
+          <tt:address>Östgötagatan 16</tt:address>
+          <tt:zip>116 21</tt:zip>
+          <tt:city>Stockholm</tt:city>
+          <tt:country>Sweden</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Marketing</tt:department>
+      <tt:role>Designer</tt:role>
+      <tt:division/>
+    </item>
+  </channel>
+</rss>

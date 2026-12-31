@@ -1,0 +1,40 @@
+/* Job Hunter: the account menu (top right), the My account page and the temporary-password window (account.js).
+   Uses the colours of app.css. */
+
+/* ---------------- the menu button (the user's name) */
+.user-chip { font: inherit; font-weight: 600; font-size: 13px; color: var(--ink); }
+.user-chip[aria-expanded="true"] { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+.user-chip:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* ---------------- the open menu */
+.user-pop { gap: 2px; padding: 8px; }
+.user-who { display: flex; flex-direction: column; padding: 6px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.user-items { display: flex; flex-direction: column; gap: 2px; }
+.user-items [role="menuitem"] { font: inherit; color: var(--ink); background: none; border: 0; border-radius: var(--radius-s);
+  text-align: left; cursor: pointer; padding: 9px 10px; min-height: 40px; }   /* 40 px: easy to hit on a phone */
+.user-items [role="menuitem"]:hover, .user-items [role="menuitem"]:focus { background: var(--soft); outline: none; }
+.user-items [role="menuitem"]:focus-visible { box-shadow: inset 0 0 0 2px var(--brand); }
+.user-items .user-logout { margin-top: 4px; border-top: 1px solid var(--line); border-radius: 0 0 var(--radius-s) var(--radius-s);
+  color: var(--bad); }
+
+/* ---------------- My account */
+.ac-facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 4px; font-size: 13px; }
+.ac-facts dt { color: var(--muted); }
+.ac-facts dd { margin: 0; overflow-wrap: anywhere; }
+.ac-status { margin: 0; font-size: 13px; min-height: 1.5em; color: var(--good); }
+.ac-status.err { color: var(--bad); }
+/* Only while the admin uses "View as" (app.js sets body.viewing-as) */
+body:not(.viewing-as) .ac-own-note { display: none; }
+.ac-own-note { margin-bottom: 14px; }
+
+/* ---------------- the temporary password (Admin -> Users -> Reset password) */
+.ac-dialog { width: min(460px, calc(100vw - 24px)); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px;
+  background: var(--panel); color: var(--ink); box-shadow: var(--shadow-h); }
+.ac-dialog::backdrop { background: rgba(16, 24, 40, .45); }
+.ac-secret-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; }
+.ac-secret { font-size: 17px; letter-spacing: .04em; padding: 8px 12px; user-select: all; }
+.ac-copied { font-size: 12.5px; color: var(--good); }
+.ac-dialog-actions { display: flex; justify-content: flex-end; margin-top: 8px; }
+
+/* Account & security (js/pages/account-security.js): the label in front of each field of the small forms */
+.ac-field-label { font-size: 13px; color: var(--muted); }

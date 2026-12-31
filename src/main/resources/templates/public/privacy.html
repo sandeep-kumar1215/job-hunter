@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--/* Privacy in plain words. Signed in: inside the app frame; otherwise the public frame. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Privacy')}"></head>
+<body th:replace="${signedIn} ? ~{layout :: page('privacy', ~{::main}, ~{})} : ~{layout :: publicPage(~{::main})}">
+<main id="content" class="view active site-main legal">
+  <h1>Privacy</h1>
+  <p class="lead">What Job Hunter keeps about you, who can see it, and how to have it deleted. In plain words.</p>
+
+  <h2>Who runs this Job Hunter</h2>
+  <p>Job Hunter is run by its admin: the person who installed it and created the first account. Your data is stored in
+    this Job Hunter's own database, on the computer or server where the admin runs it. It is not sent to other companies.</p>
+
+  <h2>What we keep</h2>
+  <ul>
+    <li><b>Your account:</b> your user name, the name you show, your e-mail address if you give one, a one-way hash of your
+      password (never the password itself), when you signed up and last signed in, and whether Google sign-in is linked.</li>
+    <li><b>Your skills and job preferences:</b> skills, target roles, experience, job types, education and words to avoid.
+      They are used only to score jobs for you.</li>
+    <li><b>Your applications:</b> the jobs you saved, hid or applied to, their stages and dates, your notes and the steps you add.</li>
+    <li><b>Your contacts:</b> the recruiters and HR people you add, with your notes and follow-up dates.</li>
+    <li><b>Your company-list statuses</b> ("Interested", "Applied", …) and the searches you type on the Jobs page. Searches
+      that find few jobs are counted, so the admin can fetch more jobs for them.</li>
+  </ul>
+
+  <h2>Who sees what</h2>
+  <ul>
+    <li><b>You</b> see and change your own data.</li>
+    <li><b>Other job seekers never see your data:</b> not your applications, notes, skills, preferences or contacts.</li>
+    <li><b>The admin</b> can see all data, to keep the app working and to help you ("View as", read only).</li>
+    <li><b>The HR directory</b> shows a contact only when you suggest it and the admin approves it, and then only its name,
+      role, company, e-mail, phone and LinkedIn link: never your notes or follow-ups.</li>
+  </ul>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>We never sell or rent your data, and we show no ads.</li>
+    <li>No tracking: no third-party scripts, no analytics, no advertising cookies.</li>
+    <li>No AI reads or rates you. The job score is a plain set of rules (see <a href="/help">Help</a>).</li>
+    <li>Job Hunter never looks people up online: a contact holds only what you type or what reached your own mailbox or bot.</li>
+  </ul>
+
+  <h2>Cookies</h2>
+  <p>Only the ones needed to sign you in and keep you safe: the session cookie (until you sign out or after 8 hours without
+    use), the "Keep me signed in" cookie (only if you tick it, for 30 days) and the security token cookie (XSRF-TOKEN) that
+    protects every change. Your browser may also remember, on your own device, a few choices such as desktop alerts.</p>
+
+  <h2>Deleting your account</h2>
+  <p>Ask the admin of this Job Hunter to delete your account. Your account, skills, preferences, applications, notes and
+    contacts are then removed. A contact you shared and the admin approved for the HR directory may stay in the directory
+    without your notes; ask the admin to remove it too.</p>
+
+  <h2>Changes</h2>
+  <p>If this page changes, the new version is shown here. Last change: 24 December 2026.</p>
+</main>
+</body>
+</html>

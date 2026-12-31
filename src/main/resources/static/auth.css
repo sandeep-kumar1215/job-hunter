@@ -1,0 +1,227 @@
+/* Job Hunter: the account pages (sign in, sign up, invite, waiting for approval, sign-up closed, first-start setup,
+   change password). Same colours as app.css, light and dark. No inline styles anywhere (Content-Security-Policy):
+   the pages switch classes and data-* attributes only. */
+:root {
+  --bg: #f4f6fb; --panel: #ffffff; --ink: #172033; --muted: #66718a; --line: #e2e7f0; --soft: #f0f3f9;
+  --brand: #4f46e5; --brand-2: #6d5ef5; --brand-soft: #eceafe; --on-brand: #ffffff;
+  --good: #15803d; --good-soft: #dcfce7; --mid: #b45309; --mid-soft: #fef3c7;
+  --bad: #b91c1c; --bad-soft: #fee2e2; --info: #0369a1; --info-soft: #e0f2fe;
+  --radius: 14px; --radius-s: 9px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 12px 32px rgba(16, 24, 40, .10);
+}
+/* Dark colours: chosen with the theme button (theme.js sets <html data-theme>), or by the computer while the
+   choice is System (no data-theme). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e131b; --panel: #151c28; --ink: #e6eaf2; --muted: #98a2b3; --line: #253045; --soft: #1b2433;
+    --brand: #8b85ff; --brand-2: #a59fff; --brand-soft: #262449; --on-brand: #0e131b;
+    --good: #4ade80; --good-soft: #14321f; --mid: #fbbf24; --mid-soft: #3a2c0b;
+    --bad: #f87171; --bad-soft: #3a1515; --info: #7dd3fc; --info-soft: #0c2a3b;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px rgba(0, 0, 0, .45);
+  }
+  :root:not([data-theme="light"]) { color-scheme: dark; }
+}
+:root[data-theme="dark"] {
+    --bg: #0e131b; --panel: #151c28; --ink: #e6eaf2; --muted: #98a2b3; --line: #253045; --soft: #1b2433;
+    --brand: #8b85ff; --brand-2: #a59fff; --brand-soft: #262449; --on-brand: #0e131b;
+    --good: #4ade80; --good-soft: #14321f; --mid: #fbbf24; --mid-soft: #3a2c0b;
+    --bad: #f87171; --bad-soft: #3a1515; --info: #7dd3fc; --info-soft: #0c2a3b;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px rgba(0, 0, 0, .45);
+  }
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink);
+  background: var(--bg);
+}
+a { color: var(--brand); text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+.hidden { display: none !important; }
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+/* ---------------- layout: a brand panel on the left (wide screens), the form on the right */
+.auth { min-height: 100vh; display: grid; grid-template-columns: minmax(320px, 440px) 1fr; }
+.side {
+  position: relative; overflow: hidden; color: #ffffff; padding: 48px 44px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 32px;
+  background: linear-gradient(160deg, #3730a3 0%, #4f46e5 55%, #6d5ef5 100%);
+}
+.side::after {
+  content: ""; position: absolute; inset: auto -120px -160px auto; width: 380px; height: 380px; border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+}
+.side-brand { display: flex; align-items: center; gap: 12px; font-weight: 750; font-size: 18px; }
+.side-brand .logo rect { fill: #ffffff; }
+.side-brand .logo path { stroke: #4f46e5; }
+.side h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 12px; }
+.side p { margin: 0; color: rgba(255, 255, 255, .85); font-size: 15px; }
+.promises { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; position: relative; z-index: 1; }
+.promises li { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: rgba(255, 255, 255, .92); }
+.promises svg { flex: none; width: 20px; height: 20px; margin-top: 1px; fill: none; stroke: #ffffff; stroke-width: 2; }
+.promises strong { display: block; color: #ffffff; }
+.side-foot { font-size: 12px; color: rgba(255, 255, 255, .7); position: relative; z-index: 1; }
+
+.main { display: grid; place-items: center; padding: 40px 20px; }
+.card {
+  width: 100%; max-width: 440px; background: var(--panel); border: 1px solid var(--line); border-radius: 20px;
+  box-shadow: var(--shadow); padding: 32px 32px 24px;
+}
+.brand { display: none; align-items: center; gap: 12px; margin-bottom: 22px; }
+.logo { width: 40px; height: 40px; flex: none; }
+.logo rect { fill: var(--brand); }
+.logo path { stroke: var(--on-brand); }
+.brand-name { font-weight: 750; font-size: 17px; letter-spacing: -.01em; }
+.brand-sub { font-size: 12px; color: var(--muted); }
+h1 { font-size: 24px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -.02em; }
+.lead { margin: 0 0 20px; color: var(--muted); }
+.badge {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: .05em;
+  text-transform: uppercase; color: var(--brand); background: var(--brand-soft); border-radius: 999px;
+  padding: 3px 10px; margin-bottom: 12px;
+}
+
+/* ---------------- form */
+form { display: flex; flex-direction: column; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field > span, .field-label { font-size: 12.5px; font-weight: 650; }
+.field small { font-size: 12px; color: var(--muted); font-weight: 400; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+input[type="text"], input[type="email"], input[type="password"] {
+  font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-s);
+  padding: 10px 12px; outline: none; transition: border-color .15s, box-shadow .15s; width: 100%; min-height: 42px;
+}
+input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+input[aria-invalid="true"] { border-color: var(--bad); }
+.hint { font-size: 12px; color: var(--muted); margin: 0; }
+.label-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.label-row a { font-size: 12px; font-weight: 600; }
+
+/* The password box: the field and its show / hide button side by side */
+.password-box { position: relative; display: flex; }
+.password-box input { padding-right: 70px; }
+.reveal {
+  all: unset; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); cursor: pointer;
+  font-size: 12px; font-weight: 650; color: var(--brand); padding: 6px 8px; border-radius: 6px;
+}
+.reveal:hover { background: var(--brand-soft); }
+.reveal:focus-visible { box-shadow: 0 0 0 3px var(--brand-soft); }
+.caps { margin: 0; font-size: 12px; font-weight: 600; color: var(--mid); display: flex; gap: 6px; align-items: center; }
+.caps::before { content: "⇪"; font-size: 13px; }
+
+/* The strength meter: four bars, coloured by data-strength (0 = nothing typed yet, 1 weak ... 4 strong) */
+.meter { display: grid; gap: 6px; }
+.meter-bars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.meter-bars i { height: 5px; border-radius: 3px; background: var(--line); transition: background .2s; }
+.meter[data-strength="1"] .meter-bars i:nth-child(-n+1) { background: var(--bad); }
+.meter[data-strength="2"] .meter-bars i:nth-child(-n+2) { background: var(--mid); }
+.meter[data-strength="3"] .meter-bars i:nth-child(-n+3) { background: var(--good); }
+.meter[data-strength="4"] .meter-bars i { background: var(--good); }
+.meter-text { margin: 0; font-size: 12px; color: var(--muted); min-height: 18px; }
+.meter[data-strength="1"] .meter-text { color: var(--bad); }
+
+.check { display: flex; align-items: flex-start; gap: 9px; color: var(--muted); font-size: 13px; cursor: pointer; }
+.check input { width: 16px; height: 16px; accent-color: var(--brand); margin: 2px 0 0; flex: none; }
+.check a { font-weight: 600; }
+
+/* The honeypot: off the screen, so people never see or reach it; form-filling bots still fill it in */
+.trap { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
+.btn {
+  all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 44px; padding: 11px 16px; border-radius: var(--radius-s); font-weight: 650; cursor: pointer;
+  transition: transform .05s, filter .15s, background .15s; text-align: center;
+}
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { box-shadow: 0 0 0 3px var(--brand-soft); }
+.btn.primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: var(--on-brand); margin-top: 4px; }
+.btn.primary:hover { filter: brightness(1.06); }
+.btn[disabled] { opacity: .7; cursor: wait; }
+.btn.secondary, #logoutForm .btn { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
+.btn.secondary:hover, #logoutForm .btn:hover { background: var(--soft); text-decoration: none; }
+.btn.google { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
+.btn.google:hover { background: var(--soft); text-decoration: none; }
+.btn.google svg { width: 18px; height: 18px; }
+/* The "working" state: a small spinner before the text; the button cannot be pressed twice */
+.btn.busy::before {
+  content: ""; width: 15px; height: 15px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent;
+  animation: spin .7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .btn.busy::before { animation-duration: 2s; } }
+#logoutForm { margin-top: 12px; }
+
+.divider { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 12px; margin: 18px 0; }
+.divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+/* ---------------- messages */
+.notice { border-radius: var(--radius-s); padding: 10px 12px; margin-bottom: 16px; font-size: 13px; line-height: 1.45; }
+.notice.error { background: var(--bad-soft); color: var(--bad); }
+.notice.info { background: var(--info-soft); color: var(--info); }
+.notice.ok { background: var(--good-soft); color: var(--good); }
+
+.switch { text-align: center; color: var(--muted); margin: 18px 0 0; font-size: 13px; }
+.fineprint { text-align: center; color: var(--muted); font-size: 12px; margin: 14px 0 0; }
+
+/* The trust line under every form: secure sign-in, privacy, and the Privacy / Terms links */
+.trust {
+  margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 6px;
+  font-size: 12px; color: var(--muted); text-align: center;
+}
+.trust-line { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-weight: 650; color: var(--good); }
+.trust-line svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; }
+.trust-links a { color: var(--muted); font-weight: 600; }
+.trust-links a:hover { color: var(--brand); }
+
+/* The admin's contact details at the foot of the card (auth.js / two-step.js fill #siteContact from /api/site/contact);
+   the icons come from /img/contact-icons.svg and take the text colour */
+.auth-contact { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 12px; margin-top: 8px;
+  font-size: 12px; color: var(--muted); }
+.auth-contact b { color: var(--ink); font-weight: 650; }
+.auth-contact a { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); font-weight: 600; overflow-wrap: anywhere; }
+.auth-contact a:hover, .auth-contact a:focus-visible { color: var(--brand); text-decoration: none; }
+.auth-contact a.icon-only { width: 28px; height: 28px; justify-content: center; border: 1px solid var(--line); border-radius: 50%; }
+.auth-contact a.icon-only:hover { border-color: var(--brand); background: var(--brand-soft); }
+.contact-icon { width: 15px; height: 15px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------------- status pages: waiting for approval, sign-up closed, invite not valid */
+.status-icon {
+  width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; margin-bottom: 16px;
+  background: var(--brand-soft); color: var(--brand);
+}
+.status-icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; }
+.status-icon.warn { background: var(--mid-soft); color: var(--mid); }
+.steps { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 12px; }
+.steps li { display: flex; gap: 12px; align-items: flex-start; color: var(--muted); }
+.steps li span {
+  flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px;
+  font-weight: 700; background: var(--soft); color: var(--muted); border: 1px solid var(--line);
+}
+.steps li.done span { background: var(--good-soft); color: var(--good); border-color: transparent; }
+.steps li.now span { background: var(--brand-soft); color: var(--brand); border-color: transparent; }
+.steps li strong { color: var(--ink); display: block; }
+.actions { display: grid; gap: 10px; }
+
+/* ---------------- narrow screens: no side panel, the small brand header comes back */
+@media (max-width: 900px) {
+  .auth { grid-template-columns: 1fr; }
+  .side { display: none; }
+  .brand { display: flex; }
+  .main { padding: 28px 16px; align-items: start; }
+}
+@media (max-width: 480px) {
+  .card { padding: 24px 18px 18px; border-radius: 16px; }
+  .field-row { grid-template-columns: 1fr; }
+  h1 { font-size: 22px; }
+}
+
+/* The theme button (theme.js): in the page header, or in a corner on the sign-in pages */
+.theme-toggle { font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--panel); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.theme-toggle:hover { border-color: var(--brand); }
+.theme-toggle:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.theme-corner { position: fixed; right: 14px; bottom: 14px; z-index: 50; box-shadow: var(--shadow); }

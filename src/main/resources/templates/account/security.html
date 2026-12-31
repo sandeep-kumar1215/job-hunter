@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!--/* Account & security: password, 2-step verification, devices, recent sign-ins and Google, for the signed-in user.
+     js/pages/account-security.js fills in the sections from the JSON APIs (/api/account/...). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Account & security')}"></head>
+<body th:replace="~{layout :: page('account-security', ~{::main}, ~{::script})}">
+<main id="content" class="view active account-security">
+  <div class="view-head">
+    <div>
+      <h1>Account &amp; security</h1>
+      <p class="muted">How you sign in, where you are signed in, and your recent sign-ins.</p>
+    </div>
+  </div>
+  <div class="stack">
+    <section class="panel" aria-labelledby="passwordTitle">
+      <h2 id="passwordTitle">Password</h2>
+      <p class="muted">Change your password in <a href="/account">My account</a>. A new password signs out every
+        other device.</p>
+    </section>
+    <section class="panel" aria-labelledby="twoStepTitle">
+      <h2 id="twoStepTitle">2-step verification</h2>
+      <div id="twoStepMount"><p class="muted">Loading…</p></div>
+    </section>
+    <section class="panel" aria-labelledby="devicesTitle">
+      <div class="view-head">
+        <h2 id="devicesTitle">Devices</h2>
+        <button class="btn small" type="button" id="signOutEverywhere">Sign out everywhere else</button>
+      </div>
+      <div id="devicesMount"><p class="muted">Loading…</p></div>
+    </section>
+    <section class="panel" aria-labelledby="historyTitle">
+      <h2 id="historyTitle">Recent sign-ins</h2>
+      <p class="muted">Not you? <a href="/account">Change your password now</a>, then sign out everywhere else.</p>
+      <div id="historyMount"><p class="muted">Loading…</p></div>
+    </section>
+    <section class="panel" aria-labelledby="googleTitle">
+      <h2 id="googleTitle">Google</h2>
+      <div id="googleMount"><p class="muted">Loading…</p></div>
+    </section>
+  </div>
+</main>
+<script src="/js/pages/account-security.js"></script>
+</body>
+</html>

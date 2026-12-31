@@ -1,0 +1,63 @@
+{
+  "data": [
+    {
+      "id": "rj-101",
+      "title": "Senior Java Developer",
+      "url": "https://remotejobs.org/jobs/rj-101-senior-java-developer",
+      "apply_url": "https://remotejobs.org/jobs/rj-101-senior-java-developer/apply",
+      "company": {"name": "Northwind Labs", "logo_url": null, "website": "https://northwind.example.com", "url": "https://remotejobs.org/companies/northwind-labs"},
+      "category": {"name": "Programming", "slug": "programming"},
+      "location": "Remote (US, Canada)",
+      "location_normalization": {"version": 3, "status": "resolved", "scope": "countries", "work_arrangement": "remote",
+        "allowed_countries": ["US", "CA"], "allowed_subdivisions": [], "excluded_countries": [], "timezones": [], "regions": []},
+      "salary_min": 120000, "salary_max": 150000, "salary_text": "$120k - $150k", "salary_currency": "USD", "salary_period": "year",
+      "type": "full-time", "employment_types": ["full-time"], "direct_apply": false,
+      "description": "<p>Java 21, Spring Boot and Kafka. 5+ years of experience.</p>",
+      "posted_at": "2026-12-22T10:15:00Z", "is_translated": false, "original_language": "en"
+    },
+    {
+      "id": "rj-102",
+      "title": "Backend Engineer (Java)",
+      "url": "https://remotejobs.org/jobs/rj-102-backend-engineer-java",
+      "apply_url": "https://remotejobs.org/jobs/rj-102-backend-engineer-java/apply",
+      "company": {"name": "Contoso Pay", "logo_url": null, "website": null, "url": "https://remotejobs.org/companies/contoso-pay"},
+      "category": {"name": "Programming", "slug": "programming"},
+      "location": "Remote (India, Singapore)",
+      "location_normalization": {"version": 3, "status": "resolved", "scope": "countries", "work_arrangement": "remote",
+        "allowed_countries": ["IN", "SG"], "allowed_subdivisions": [], "excluded_countries": [], "timezones": [], "regions": []},
+      "salary_min": null, "salary_max": null, "salary_text": null,
+      "type": "full-time", "employment_types": ["full-time"], "direct_apply": false,
+      "description": "<p>Java and Spring Boot microservices. 2-4 years.</p>",
+      "posted_at": "2026-12-23T08:00:00Z", "is_translated": false, "original_language": "en"
+    },
+    {
+      "id": "rj-103",
+      "title": "Java Developer",
+      "url": "https://remotejobs.org/jobs/rj-103-java-developer",
+      "apply_url": "https://remotejobs.org/jobs/rj-103-java-developer/apply",
+      "company": {"name": "Fabrikam", "logo_url": null, "website": null, "url": "https://remotejobs.org/companies/fabrikam"},
+      "category": {"name": "Programming", "slug": "programming"},
+      "location": "Remote (Worldwide)",
+      "location_normalization": {"version": 3, "status": "resolved", "scope": "worldwide", "work_arrangement": "remote",
+        "allowed_countries": [], "allowed_subdivisions": [], "excluded_countries": [], "timezones": [], "regions": []},
+      "salary_text": "",
+      "description": "<p>Java, Spring.</p>",
+      "posted_at": "2026-12-23T12:30:00Z"
+    },
+    {
+      "id": "rj-104",
+      "title": "Java Developer",
+      "url": "https://remotejobs.org/jobs/rj-104-java-developer-berlin",
+      "apply_url": "https://remotejobs.org/jobs/rj-104-java-developer-berlin/apply",
+      "company": {"name": "Tailspin GmbH", "logo_url": null, "website": null, "url": "https://remotejobs.org/companies/tailspin"},
+      "category": {"name": "Programming", "slug": "programming"},
+      "location": "Berlin, Germany",
+      "location_normalization": {"version": 3, "status": "resolved", "scope": "countries", "work_arrangement": "hybrid",
+        "allowed_countries": ["DE"], "allowed_subdivisions": [], "excluded_countries": [], "timezones": [], "regions": []},
+      "description": "<p>Hybrid, 2 days a week in our Berlin office.</p>",
+      "posted_at": "2026-12-21T09:00:00Z"
+    }
+  ],
+  "pagination": {"total": 4, "limit": 50, "offset": 0, "has_more": false},
+  "meta": {"powered_by": "RemoteJobs.org", "url": "https://remotejobs.org", "docs": "https://remotejobs.org/developers/api"}
+}

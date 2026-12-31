@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!--/* Admin -> Security: the security log (failed sign-ins, pauses, resets, 2-step changes, role changes, approvals,
+     "sign out everywhere"), newest first, with filters. js/pages/admin-security.js reads /api/admin/security-log. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Security')}"></head>
+<body th:replace="~{layout :: page('admin-security', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Security</h1>
+      <p class="muted">Who signed in or failed to, and every change to accounts: when, from where and by whom.</p>
+    </div>
+  </div>
+  <section class="panel">
+    <form id="logFilters" class="inline-form">
+      <select name="type" aria-label="Kind of event"><option value="">Every kind of event</option></select>
+      <input name="user" placeholder="Username" aria-label="Username">
+      <label class="muted">From <input type="date" name="from"></label>
+      <label class="muted">To <input type="date" name="to"></label>
+      <button class="btn small primary" type="submit">Show</button>
+    </form>
+    <div id="logMount"><p class="muted">Loading…</p></div>
+  </section>
+</main>
+<script src="/js/pages/admin-security.js"></script>
+</body>
+</html>

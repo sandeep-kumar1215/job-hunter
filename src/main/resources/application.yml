@@ -1,0 +1,312 @@
+spring:
+  application:
+    name: job-hunter
+  # Your private settings (database password, API keys, Google client secret) live in local.yml in your private
+  # folder, outside the app folder, so a copy or zip of the app folder never contains them:
+  # C:\Users\you\.jobhunter\local.yml (the environment variable JOBHUNTER_HOME chooses another folder).
+  # Template: config/local.example.yml. The old place, config/local.yml in the app folder, is still read (with a
+  # warning at start-up); where both set the same thing, the private one wins (the later import wins).
+  config:
+    import:
+      - optional:file:./config/local.yml
+      - optional:file:${jobhunter.home:${user.home}/.jobhunter}/local.yml
+  datasource:
+    url: jdbc:h2:file:./data/jobhunter
+    username: sa
+    password: ""
+    # The connection pool (HikariCP), sized for PostgreSQL on a PC with a few CPU cores; fine for H2 too.
+    hikari:
+      pool-name: jobhunter-db
+      # About 2 x CPU cores: more connections than the database can serve at once only make requests queue inside it
+      maximum-pool-size: 10
+      minimum-idle: 2
+      # Milliseconds a request waits for a free connection before it fails with a clear error (the default is 30 s)
+      connection-timeout: 10000
+      # Idle connections above minimum-idle close after 5 minutes; every connection is renewed after 30 minutes
+      idle-timeout: 300000
+      max-lifetime: 1800000
+      # At start-up, wait up to 60 s (milliseconds here) for the database instead of stopping at once, e.g. when
+      # PostgreSQL is still starting: the pool tries again every second. config/DatabaseStartupWait writes to the
+      # log that the app is waiting, and why; after 60 s without the database the app stops with the reason.
+      initialization-fail-timeout: 60000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        # saveAll() sends its UPDATEs 50 at a time, e.g. a re-score after a skill change updates thousands of scores.
+        # (INSERTs of rows with database-generated ids are still sent one by one.)
+        jdbc.batch_size: 50
+        order_updates: true
+  h2:
+    console:
+      enabled: false   # the database console stays off (it would allow running code)
+  web:
+    resources:
+      # The jar stamps every page file with the same date (1980), so dates cannot tell versions apart:
+      # always serve the current files, otherwise the browser keeps an old app.js after an update.
+      cache:
+        use-last-modified: false
+        cachecontrol:
+          no-cache: true
+
+server:
+  port: 8080
+  address: 127.0.0.1   # only reachable from this PC
+  # Answers are gzip-compressed for browsers that accept it (all do): a page of 30 jobs shrinks from about 26 KB of
+  # JSON to about 4 KB. Small answers such as /api/me are sent as they are, compressing them would gain nothing.
+  compression:
+    enabled: true
+    mime-types: application/json,application/javascript,text/javascript,text/css,text/html,text/plain,image/svg+xml
+    min-response-size: 2KB
+  servlet:
+    # Login sessions (security/SecurityConfig). "Keep me signed in" on the login page lasts 30 days on top of this.
+    session:
+      timeout: 8h
+      cookie:
+        http-only: true    # page scripts cannot read the session cookie
+        same-site: lax     # other websites cannot send it along with their requests
+        # secure: true     # turn on for an online deployment behind HTTPS
+
+logging:
+  file:
+    name: data/logs/job-hunter.log
+  logback:
+    rollingpolicy:
+      max-file-size: 5MB
+      max-history: 7
+  level:
+    com.jobhunter: INFO
+    org.hibernate.SQL: WARN
+
+jobhunter:
+  # Host names the app answers to besides localhost / 127.0.0.1 (web/LocalGuardFilter blocks all others).
+  # For an online deployment add its domain, e.g. [jobs.example.com]
+  allowed-hosts: []
+  # Automatic refresh: every 4 hours (second minute hour day month weekday)
+  refresh-cron: "0 15 */4 * * *"
+  refresh-on-startup: false
+  # At start-up, fetch at once when the last complete refresh is older than 4 hours or never finished
+  # (e.g. the very first start, or the app was closed in the middle of one); false = wait for the schedule
+  first-run-refresh: true
+  # Pause between requests to the same kind of site, to stay polite
+  polite-delay-ms: 800
+  # Search backlog (admin, Search backlog tab): a search on the Jobs page that finds fewer than min-results jobs is
+  # remembered, and each scheduled refresh fetches jobs for the per-refresh most searched of them.
+  backlog:
+    per-refresh: 5
+    min-results: 5
+  # Words used to search sites that need a search term (Workday, Oracle, Amazon, Adzuna, Jooble, ...)
+  search-terms:
+    - java developer
+    - spring boot
+    - salesforce developer
+    - software engineer
+  profile:
+    min-experience: 0
+    max-experience: 4
+    store-min-score: 20
+    remote-ok: true
+    title-include:
+      - software engineer
+      - software developer
+      - software development engineer
+      - sde
+      - backend
+      - back end
+      - back-end
+      - java
+      - spring
+      - salesforce
+      - sfdc
+      - full stack
+      - fullstack
+      - member of technical staff
+      - software dev engineer
+      - sdet
+      - application developer
+      - application engineer
+      - apex
+      - lwc
+      - microservices
+    # Generic words: a few points only (a "Customer Engineer" is not a software role)
+    title-generic:
+      - developer
+      - engineer
+      - programmer
+    title-exclude:
+      - support engineer
+      - customer engineer
+      - sales engineer
+      - solutions engineer
+      - field engineer
+      - network engineer
+      - hardware
+      - mechanical
+      - electrical
+      - civil engineer
+      - devrel
+      - developer advocate
+      - developer relations
+      - intern
+      - internship
+      - principal
+      - director
+      - vice president
+      - vp
+      - head of
+      - manager
+      - architect
+      - staff engineer
+      - staff software
+      - lead
+      - sales
+      - marketing
+      - recruiter
+      - talent acquisition
+      - accountant
+      - designer
+      - data scientist
+    # Skill -> points. Keys with spaces must stay in "[...]" (otherwise Spring drops the spaces).
+    skills:
+      java: 15
+      "[spring boot]": 12
+      spring: 10
+      microservices: 6
+      hibernate: 4
+      jpa: 3
+      "[rest api]": 3
+      sql: 3
+      docker: 3
+      kubernetes: 3
+      aws: 3
+      kafka: 3
+      salesforce: 12
+      apex: 10
+      lwc: 8
+      "[lightning web components]": 8
+      soql: 6
+      sfdc: 6
+      junit: 2
+      playwright: 2
+      selenium: 2
+    # A title naming one of these (and none of your core skills) loses 15 points, e.g. "Software Engineer (C++)"
+    other-languages:
+      - c++
+      - golang
+      - python
+      - ".net"
+      - c#
+      - ruby
+      - php
+      - react
+      - angular
+      - node
+      - nodejs
+      - ios
+      - flutter
+      - rust
+      - scala
+      - data scientist
+      - machine learning
+    core-skills:
+      - java
+      - spring
+      - salesforce
+      - apex
+      - sfdc
+      - lwc
+    india-places:
+      - india
+      - bengaluru
+      - bangalore
+      - hyderabad
+      - pune
+      - chennai
+      - mumbai
+      - navi mumbai
+      - thane
+      - gurugram
+      - gurgaon
+      - noida
+      - delhi
+      - new delhi
+      - ncr
+      - kolkata
+      - ahmedabad
+      - kochi
+      - jaipur
+      - chandigarh
+      - mohali
+      - indore
+      - coimbatore
+      - thiruvananthapuram
+      - trivandrum
+      - mysuru
+      - mysore
+      - nagpur
+      - bhubaneswar
+      - visakhapatnam
+      - vadodara
+      - secunderabad
+      - gandhinagar
+      - gift city
+      - mangaluru
+      - mangalore
+      - lucknow
+      - vizag
+      - bhopal
+      - surat
+      - nashik
+      - madurai
+      - vijayawada
+      - ghaziabad
+      - faridabad
+      - kozhikode
+      - calicut
+      - trichy
+      - tiruchirappalli
+      - hubli
+      - belgaum
+      - dehradun
+      - mohali
+      - panchkula
+      - greater noida
+      - karnataka
+      - telangana
+      - maharashtra
+      - tamil nadu
+      - kerala
+      - gujarat
+      - haryana
+      - uttar pradesh
+      - west bengal
+      - odisha
+      - rajasthan
+      - madhya pradesh
+      - andhra pradesh
+      - punjab
+      - goa
+      - ind
+    remote-anywhere-words:
+      - anywhere
+      - worldwide
+      - global
+      - apac
+      - asia
+      - india
+  # Filled in your private local.yml (all optional; a source without its key is skipped)
+  keys:
+    adzuna-app-id: ""
+    adzuna-app-key: ""
+    jooble-key: ""
+    careerjet-affid: ""
+  email:
+    enabled: false
+    host: imap.gmail.com
+    port: 993
+    username: ""
+    password: ""
+    folder: INBOX
+    days-back: 3

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!--/* The landing page "/" for people who are not signed in (PublicPages sends signed-in users to their start page).
+     Its headline and sub-line are the admin's (Admin → Settings → Site texts: site, from web/pages/PageModel). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head(${site.headline()})}"></head>
+<body th:replace="~{layout :: publicPage(~{::main})}">
+<main id="content" class="site-main landing">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Free · no AI · no spam</p>
+      <h1 th:text="${site.headline()}">Find jobs straight from the source</h1>
+      <p class="lead" th:text="${site.subline()}">Job Hunter collects openings from company careers pages, job boards and job-alert e-mails, scores every
+        job for your skills and keeps your applications, contacts and follow-ups in one place.</p>
+      <div class="hero-actions">
+        <a class="btn primary big" href="/register">Create your free account</a>
+        <a class="btn big" href="/login">Sign in</a>
+      </div>
+    </div>
+    <div class="hero-card panel" aria-hidden="true">
+      <div class="demo-job"><span class="demo-score good">86</span><div><b>Java Developer</b><span>Bengaluru · 2–4 yrs · Java, Spring Boot</span></div></div>
+      <div class="demo-job"><span class="demo-score mid">64</span><div><b>Salesforce Developer</b><span>Remote · Apex, LWC</span></div></div>
+      <div class="demo-job"><span class="demo-score">41</span><div><b>Software Engineer</b><span>Pune · 1–3 yrs · SQL</span></div></div>
+      <p class="muted">Every job gets a score for your skills: best match first.</p>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="howTitle">
+    <h2 id="howTitle">How it works</h2>
+    <ol class="steps">
+      <li><b>Create your account</b><span>A user name and a password, or "Continue with Google" where the admin turned it on.</span></li>
+      <li><b>Tell it what you want</b><span>Your skills, target roles, experience and the kind of job (full-time, internship…).</span></li>
+      <li><b>See the best matches first</b><span>Jobs from company careers systems, job boards and alerts, refreshed several times a day.</span></li>
+      <li><b>Track everything</b><span>Save jobs, mark applications, add the steps, keep recruiter contacts and follow-up dates.</span></li>
+    </ol>
+  </section>
+
+  <section class="features" aria-label="What you get">
+    <div class="panel"><h3>Jobs from the source</h3><p>Openings read from each company's own careers system and from public job boards, with a link to the official posting. You apply on the employer's site.</p></div>
+    <div class="panel"><h3>Ranked for you</h3><p>A clear score from 0 to 100 for your skills, roles and experience. No black box: the help page explains every point.</p></div>
+    <div class="panel"><h3>Your application tracker</h3><p>Applied, assessment, interview, offer: every step with its date, and a reminder when a follow-up is due.</p></div>
+    <div class="panel"><h3>HR contacts</h3><p>Keep your own recruiter contacts, and use the HR directory of contacts that users shared and the admin checked.</p></div>
+  </section>
+
+  <section class="protected panel" id="protected" aria-labelledby="protectedTitle">
+    <h2 id="protectedTitle">How your data is protected</h2>
+    <ul class="checks">
+      <li><b>Your password is never stored.</b> Only a one-way BCrypt hash of it is kept: nobody can read it, not even the admin.</li>
+      <li><b>Every page and every request checks who you are.</b> Other job seekers never see your applications, notes, skills or contacts.</li>
+      <li><b>Sessions end by themselves</b> after 8 hours without use. "Keep me signed in" is your choice, for 30 days on that device.</li>
+      <li><b>Protection against forged requests and injected code:</b> every change needs a security token, and a strict Content-Security-Policy lets the browser run only Job Hunter's own scripts.</li>
+      <li><b>No tracking, no ads, nothing sold.</b> No third-party scripts or cookies, and no AI reads your data.</li>
+      <li><b>You stay in control.</b> Change your name, e-mail and password any time; ask the admin to delete your account and its data.</li>
+    </ul>
+    <p class="muted">The admin who runs this Job Hunter can see all data, to keep the app working. Read the details in plain words: <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a>.</p>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to find your next job?</h2>
+    <a class="btn primary big" href="/register">Create your free account</a>
+    <p class="muted">Already have one? <a href="/login">Sign in</a></p>
+  </section>
+</main>
+</body>
+</html>

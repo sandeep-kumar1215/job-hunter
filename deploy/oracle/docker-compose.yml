@@ -1,0 +1,76 @@
+# Job Hunter on one server: PostgreSQL, the app, and Caddy in front (HTTPS with a free Let's Encrypt certificate).
+# Start:   docker compose up -d --build        Logs:  docker compose logs -f app
+# Stop:    docker compose down                 (the data stays in the volumes; "down -v" would DELETE it)
+# The values come from .env next to this file (copy .env.example to .env and fill it in; .env holds secrets).
+services:
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: jobhunter
+      POSTGRES_USER: jobhunter
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Put POSTGRES_PASSWORD in .env}
+      TZ: ${TZ:-Asia/Kolkata}
+    volumes:
+      # PostgreSQL 18 keeps its files under /var/lib/postgresql/18/docker: the volume holds the folder above it
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jobhunter -d jobhunter"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    # No "ports:": the database is reachable only by the app, never from the internet
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/jobhunter
+      SPRING_DATASOURCE_USERNAME: jobhunter
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
+      # Answer the other containers (Caddy), not only itself; this also makes /setup ask for the setup code
+      SERVER_ADDRESS: 0.0.0.0
+      # Behind Caddy: the visitor's real address and "https" come from Caddy's X-Forwarded-* headers
+      SERVER_FORWARD_HEADERS_STRATEGY: native
+      # Session cookies only over HTTPS
+      SERVER_SERVLET_SESSION_COOKIE_SECURE: "true"
+      # The app answers only to its own domain (web/LocalGuardFilter, jobhunter.allowed-hosts)
+      JOBHUNTER_ALLOWEDHOSTS: ${DOMAIN:?Put DOMAIN in .env}
+      JAVA_TOOL_OPTIONS: ${JAVA_MEMORY:--Xmx1536m}
+      TZ: ${TZ:-Asia/Kolkata}
+      # Optional free job-search keys (Admin -> Sources shows them as set up): fill them in .env
+      JOBHUNTER_KEYS_JOOBLEKEY: ${JOOBLE_KEY:-}
+      JOBHUNTER_KEYS_CAREERJETAFFID: ${CAREERJET_AFFID:-}
+      JOBHUNTER_KEYS_ADZUNAAPPID: ${ADZUNA_APP_ID:-}
+      JOBHUNTER_KEYS_ADZUNAAPPKEY: ${ADZUNA_APP_KEY:-}
+    volumes:
+      - app-data:/app/data
+      - app-private:/home/app/.jobhunter
+    expose:
+      - "8080"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  db-data:
+  app-data:
+  app-private:
+  caddy-data:
+  caddy-config:

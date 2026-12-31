@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!--/* The page for HTTP 500 (an error in the server). Spring Boot's error page handler renders it (templates/error/...), so it shows nothing about the user. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Something went wrong')}"></head>
+<body th:replace="~{layout :: plainPage(~{::main})}">
+<main id="content" class="site-main error-page">
+  <p class="error-code">500</p>
+  <h1>Something went wrong on our side</h1>
+  <p class="lead">It is not something you did. Try again in a minute; if it keeps happening, tell the admin of this Job Hunter.</p>
+  <div class="error-actions">
+    <a class="btn primary" href="/">Go to your start page</a>
+    <a class="btn" href="/help">Help</a>
+  </div>
+</main>
+</body>
+</html>

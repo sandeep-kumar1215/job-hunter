@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<!--/* The admin's job list: the same page as a job seeker's /jobs (templates/seeker/jobs.html), without the personal
+     actions (the admin does not apply) and with "Find jobs" on every source. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('All jobs')}"></head>
+<body th:replace="~{layout :: page('admin-jobs', ~{seeker/jobs :: main}, ~{seeker/jobs :: script})}">
+</body>
+</html>

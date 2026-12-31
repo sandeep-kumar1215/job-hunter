@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!--/* My contacts: recruiters and HR people, private to the user (js/parts/contacts.js fills #contactsMount). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('My contacts')}"></head>
+<body th:replace="~{layout :: page('contacts', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1 th:text="${viewAsId != null} ? 'Contacts of ' + ${viewAsName} : 'My contacts'">My contacts</h1>
+      <p class="muted">Recruiters and HR people for your jobs and companies, with notes and follow-up dates. Your contacts are private to you. Job Hunter never looks people up online.</p>
+    </div>
+    <div id="contactsActions"></div>
+  </div>
+  <div id="contactsMount"><p class="muted">Loading your contacts…</p></div>
+</main>
+<script src="/js/parts/contacts.js"></script>
+</body>
+</html>

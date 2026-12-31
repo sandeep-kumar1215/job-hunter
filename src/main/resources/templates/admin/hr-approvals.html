@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!--/* The admin's HR directory page: the suggestions waiting for approval (admin.js, section "approvals"), the
+     approved directory and the contacts Job Hunter picked up for the admin (js/parts/contacts.js). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('HR directory')}"></head>
+<body th:replace="~{layout :: page('admin-hr', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>HR directory</h1>
+      <p class="muted">Contacts that users suggested wait here for your decision. Approved: everyone sees the name, role, company, e-mail, phone and LinkedIn link, never notes or follow-ups.</p>
+    </div>
+  </div>
+  <div class="banner">
+    <span>Contacts imported from a companies workbook are reviewed company by company, next to each company.</span>
+    <a class="btn small" href="/admin/companies">Review them on Companies</a>
+  </div>
+  <h2 class="sub">Waiting for your approval</h2>
+  <div id="adminMount" data-section="approvals"></div>
+  <h2 class="sub">The HR directory</h2>
+  <div id="directoryMount"></div>
+  <h2 class="sub">Contacts found for you</h2>
+  <p class="muted">Recruiters in job posts you pasted or forwarded and in the e-mails of your mailboxes. Suggest one for the HR directory to share it.</p>
+  <div class="view-actions" id="contactsActions"></div>
+  <div id="contactsMount"></div>
+</main>
+<script src="/js/parts/contacts.js"></script>
+<script src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!--/* An admin page: admin.js builds its section (data-section) into #adminMount. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Admin overview')}"></head>
+<body th:replace="~{layout :: page('admin', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Overview</h1>
+      <p class="muted">Users, jobs and what waits for you. Each card opens the page where you act on it.</p>
+    </div>
+  </div>
+  <!--/* Health (the self-test: green / amber / red, one line per check): js/pages/admin-health.js builds it here */-->
+  <div id="healthMount"></div>
+  <div id="adminMount" data-section="overview"></div>
+</main>
+<script src="/admin.js"></script>
+<script src="/js/pages/admin-health.js"></script>
+</body>
+</html>

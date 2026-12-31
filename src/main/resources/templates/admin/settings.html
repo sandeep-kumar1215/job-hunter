@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!--/* An admin page: admin.js builds its section (data-section) into #adminMount. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Settings')}"></head>
+<body th:replace="~{layout :: page('admin-settings', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Settings</h1>
+      <p class="muted">Who can create an account, when Job Hunter reads every source by itself, how the search backlog works, when a job counts as closed and how long it is kept, the regions abroad of the Jobs page, the words a search finds for each other, the searches of the daily self-test, and the contact details every page shows in its footer.</p>
+    </div>
+  </div>
+  <div id="adminMount" data-section="settings"></div>
+  <!--/* Site texts, Suggestions for job seekers and Cities: js/pages/admin-site-settings.js builds them here */-->
+  <div id="siteSettingsMount"></div>
+  <!--/* Regions (Europe, USA, Middle East, Japan, ...): js/pages/admin-regions.js builds the card here */-->
+  <div id="regionsMount"></div>
+  <!--/* Search synonyms ("intern = internship, trainee"): js/pages/admin-search-synonyms.js builds the card here */-->
+  <div id="searchSynonymsMount"></div>
+  <!--/* Self-test searches ("java", "data analyst"): js/pages/admin-health-searches.js builds the card here */-->
+  <div id="healthSearchesMount"></div>
+</main>
+<script src="/admin.js"></script>
+<script src="/js/pages/admin-site-settings.js"></script>
+<script src="/js/pages/admin-regions.js"></script>
+<script src="/js/pages/admin-search-synonyms.js"></script>
+<script src="/js/pages/admin-health-searches.js"></script>
+</body>
+</html>

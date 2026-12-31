@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!--/* The page for HTTP 403 (a page this account may not open). Spring Boot's error page handler renders it (templates/error/...), so it shows nothing about the user. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Not allowed')}"></head>
+<body th:replace="~{layout :: plainPage(~{::main})}">
+<main id="content" class="site-main error-page">
+  <p class="error-code">403</p>
+  <h1>You may not open this page</h1>
+  <p class="lead">This page belongs to another kind of account, for example the admin&#39;s. If you think you should have access, ask the admin of this Job Hunter.</p>
+  <div class="error-actions">
+    <a class="btn primary" href="/">Go to your start page</a>
+    <a class="btn" href="/help">Help</a>
+  </div>
+</main>
+</body>
+</html>

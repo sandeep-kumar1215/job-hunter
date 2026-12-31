@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--/* The job list: a job seeker's /jobs, the admin's /admin/jobs (admin/jobs.html reuses this <main>) and "View as".
+     Its script js/pages/jobs.js keeps every filter in the address (/jobs?q=java&where=remote&page=2). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Jobs')}"></head>
+<body th:replace="~{layout :: page('jobs', ~{::main}, ~{::script})}">
+<main id="content" class="view active" th:with="adminsOwn=${isAdmin and viewAsId == null}">
+  <div class="view-head">
+    <div>
+      <h1 th:text="${adminsOwn} ? 'All jobs' : (${viewAsId != null} ? 'Jobs of ' + ${viewAsName} : 'Jobs')">Jobs</h1>
+      <p class="muted" id="jobsSubtitle"></p>
+    </div>
+    <div class="view-actions" th:unless="${adminsOwn}">
+      <label class="switch" title="ON: the jobs that match your skills. OFF: every job collected.">
+        <input type="checkbox" id="skillMode" name="skillMode"><span class="track"></span><span class="label">Match my skills</span>
+      </label>
+      <label class="check own-only"><input id="notify" name="notify" type="checkbox"> Desktop alerts</label>
+      <!--/* Saves the filters of the address (js/parts/save-search.js); Home then shows its new jobs. Job seekers only */-->
+      <button class="btn own-only" type="button" id="saveSearchBtn" th:unless="${isAdmin}"
+              aria-controls="saveSearchForm" aria-expanded="false">☆ Save this search</button>
+    </div>
+  </div>
+
+  <!--/* "Save this search": a name for the current filters (POST /api/saved-searches); hidden until the button is pressed */-->
+  <form class="panel inline-form save-search-form hidden own-only" id="saveSearchForm" th:unless="${isAdmin}" autocomplete="off">
+    <span class="muted save-search-what" id="saveSearchWhat"></span>
+    <label for="saveSearchName">Name</label>
+    <input id="saveSearchName" name="saveSearchName" maxlength="60" required placeholder="e.g. Java internships in Pune">
+    <button class="btn primary" type="submit">Save search</button>
+    <button class="btn" type="button" id="saveSearchCancel">Cancel</button>
+  </form>
+
+  <!--/* The admin: "Find jobs" searches every source on the internet for a role, now */-->
+  <form class="panel find-everywhere" id="findForm" autocomplete="off" role="search" th:if="${adminsOwn}">
+    <label for="findTerm"><b>Find new jobs on every source</b>
+      <span class="muted">searches the job sites for this role now (can take a few minutes)</span></label>
+    <div class="find">
+      <input id="findTerm" name="findTerm" type="search" maxlength="60"
+             placeholder="Any role or skill, e.g. Salesforce developer, DevOps, data analyst…">
+      <button class="btn primary" type="submit">Find jobs</button>
+    </div>
+  </form>
+
+  <!--/* First steps: shown while the user has no skills yet. "own-only": hidden during the admin's "View as". */-->
+  <div class="panel picker hidden own-only" id="skillPicker" th:unless="${isAdmin}">
+    <h2>Pick your skills to see matching jobs</h2>
+    <p class="muted">Every job gets a score for your skills, best match first. Choose a few (you can change them any time on your Profile page), or switch "Match my skills" off to see every job.</p>
+    <div class="pick-chips" id="pickChips"></div>
+    <form class="inline-form" id="ownSkillForm" autocomplete="off">
+      <input name="ownSkill" placeholder="Add your own, e.g. Kafka" maxlength="60" aria-label="Add your own skill">
+      <button class="btn" type="submit">Add</button>
+      <button class="btn primary" type="button" id="pickSave">Show my jobs</button>
+    </form>
+  </div>
+
+  <div class="filters">
+    <!--/* The search box: every word must be found, with its synonyms (userdata.SearchWords). jobs.js shows the jobs
+         once typing pauses, and counts the search for the backlog only when it is finished: Enter, Search, or a
+         longer pause (record=1) */-->
+    <form class="search-box" id="searchForm" role="search" autocomplete="off">
+      <input id="q" name="q" type="search" maxlength="60" placeholder="Search jobs: java internship, fresher, data analyst pune…" aria-label="Search jobs">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <!--/* Where: India (the default), remote, abroad or everything (GET /api/jobs?where=). jobs.js replaces these
+         buttons with the regions of GET /api/site/regions, India first; these stay when that list cannot be read */-->
+    <div class="seg" id="whereSeg" role="group" aria-label="Where">
+      <button type="button" data-w="india" class="on">India</button><button type="button" data-w="remote">Remote</button><button type="button" data-w="international">International</button><button type="button" data-w="all">All</button>
+    </div>
+    <!--/* Location: a city of the admin's list (Admin → Settings → Cities: jobCities, from web/pages/PageModel), found by
+         any of its names ("Bengaluru" also finds "Bangalore"), or another city typed in the box (GET /api/jobs?location=,
+         userdata.CityNames). Kept in the address as ?loc= */-->
+    <select id="loc" name="loc" title="Location" aria-label="Location">
+      <option value="">Any location</option>
+      <option th:each="city : ${jobCities}" th:text="${city}">Bengaluru</option>
+      <option value="*other">Another city…</option>
+    </select>
+    <input id="locOther" name="locOther" type="search" maxlength="60" class="hidden" placeholder="Type a city, e.g. Mysuru" aria-label="Another city">
+    <!--/* Experience and Job type (GET /api/jobs?exp= and ?type=, userdata.JobFilter): read from each posting when it
+         is stored (service.JobKind). A range keeps the jobs open to someone with those years; "Any" also shows the
+         jobs that do not say */-->
+    <select id="exp" name="exp" title="Experience" aria-label="Experience">
+      <option value="">Any experience</option><option value="intern">Internship</option>
+      <option value="0-1">Fresher (0–1 yr)</option><option value="1-3">1–3 years</option>
+      <option value="3-5">3–5 years</option><option value="5-7">5–7 years</option>
+    </select>
+    <select id="type" name="type" title="Job type" aria-label="Job type">
+      <option value="">Any job type</option><option value="internship">Internship</option>
+      <option value="full_time">Full-time</option><option value="contract">Contract</option>
+      <option value="part_time">Part-time</option>
+    </select>
+    <!--/* Saved, Hidden and the stages are the user's own lists: everything he put there, whatever the score and date filters say */-->
+    <div class="seg" id="statusSeg" role="group" aria-label="Which jobs">
+      <button type="button" data-s="ACTIVE" class="on">Active</button><button type="button" data-s="NEW" class="applicant-only">New</button><button type="button" data-s="SAVED" class="applicant-only">Saved</button><button type="button" data-s="APPLIED" class="applicant-only">Applied</button><button type="button" data-s="INTERVIEW" class="applicant-only">Interview</button><button type="button" data-s="HIDDEN" class="applicant-only">Hidden</button><button type="button" data-s="ALL">All</button>
+    </div>
+    <label class="range">Min score <input id="minScore" name="minScore" type="range" min="0" max="90" step="5" value="40"><output id="minScoreOut">40</output></label>
+    <select id="days" name="days" title="Found within" aria-label="Found within">
+      <option value="0">Any time</option><option value="1">Last 24 h</option><option value="3">Last 3 days</option>
+      <option value="7" selected>Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option>
+    </select>
+    <select id="source" name="source" title="Source" aria-label="Source"><option value="">All sources</option></select>
+    <select id="sort" name="sort" title="Sort" aria-label="Sort"><option value="score">Best match</option><option value="new">Newest</option></select>
+  </div>
+  <!--/* The filters in use as chips; the × of a chip sets that filter back to its default (jobs.js) */-->
+  <div class="active-filters" id="activeFilters" aria-label="Filters in use"></div>
+  <!--/* A search's note (jobs.js): "Showing every job for 'java'; your skills only sort them", and while the search
+       backlog looks for more ("searchStatus" of GET /api/jobs) that new jobs are coming */-->
+  <div class="search-note hidden" id="searchNote" role="status" aria-live="polite"></div>
+  <div class="banner hidden" id="foundBanner"></div>
+  <!--/* jobs.js puts the cards here and the pager under them */-->
+  <div id="jobs" class="cards"></div>
+
+  <details class="panel portals-box" th:unless="${isAdmin}">
+    <summary><b>Search on other portals</b> <span class="muted">LinkedIn, Naukri, Indeed and more, in your browser</span></summary>
+    <p class="muted">These portals do not allow automatic reading, so the links open their own searches (recent posts) for your
+      search words. For automatic coverage the admin connects job-alert e-mails.</p>
+    <div id="portals" class="portal-grid"></div>
+  </details>
+</main>
+<script src="/js/parts/contacts.js"></script>
+<script src="/js/parts/job-cards.js"></script>
+<script src="/js/pages/jobs.js"></script>
+<script src="/js/parts/save-search.js"></script>
+</body>
+</html>

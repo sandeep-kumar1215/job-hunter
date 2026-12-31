@@ -1,0 +1,10 @@
+/* Saved searches (js/parts/save-search.js on the Jobs page, js/pages/home.js on Home): the Jobs page's
+   "Save this search" form and the Home page's "Your saved searches" card. */
+.save-search-form { margin: 0 0 12px; }
+.save-search-form .save-search-what { flex-basis: 100%; }
+.save-search-form input { flex: 1; min-width: 200px; }
+.saved-searches { margin-bottom: 16px; }
+.saved-search .what a { font-weight: 650; color: var(--ink); }
+.saved-search .acts { align-items: center; }
+.saved-search form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.saved-search form input { flex: 1; min-width: 180px; }

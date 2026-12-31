@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!--/* A job seeker's Companies page (also the admin's "View as"): the company directory (js/pages/company-directory.js:
+     name, industry, open jobs, careers and LinkedIn pages; nothing about how Job Hunter reads a company) and the company
+     lists (js/parts/company-lists.js). The admin's technical table is admin/companies.html, which reuses "lists". */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Companies')}"></head>
+<body th:replace="~{layout :: page('companies', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Companies</h1>
+      <p class="muted">Companies and their open jobs right now. Every company links to its careers page and its LinkedIn page.</p>
+    </div>
+  </div>
+  <div class="filters">
+    <input id="directorySearch" name="directorySearch" type="search" maxlength="60" placeholder="Search companies or industries…" aria-label="Search companies">
+    <select id="directorySort" name="directorySort" title="Sort" aria-label="Sort companies">
+      <option value="name">Sort: name A–Z</option><option value="jobs">Sort: most open jobs</option>
+    </select>
+  </div>
+  <div class="table-wrap panel"><table class="grid company-directory" id="directoryTable">
+    <thead><tr><th>Company</th><th>Industry</th><th class="num">Open jobs</th><th>Links</th></tr></thead><tbody></tbody>
+  </table></div>
+  <section class="company-lists" th:fragment="lists" th:with="adminsOwn=${isAdmin and viewAsId == null}">
+    <h2 class="sub">Company lists</h2>
+    <p class="muted" th:if="${adminsOwn}">The company lists you manage on <a href="/admin/company-lists">Admin → Company lists</a>, with the jobs collected from each company right now. Where a list has pay, it is an estimate in ₹ lakh per year. Each user's "My status" is his own and is kept when a list is updated or the workbook is imported again.</p>
+    <p class="muted" th:unless="${adminsOwn}">Hand-picked company lists, each with its open jobs right now. Where a list has pay, it is an estimate in ₹ lakh per year. Mark each company with your own status: only you see it.</p>
+    <div id="companyListsMount"></div>
+  </section>
+</main>
+<script src="/js/pages/company-directory.js"></script>
+<script src="/js/parts/company-lists.js"></script>
+</body>
+</html>

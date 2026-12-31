@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!--/* An admin page: admin.js builds its section (data-section) into #adminMount. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Users')}"></head>
+<body th:replace="~{layout :: page('admin-users', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>Users</h1>
+      <p class="muted">Who may sign in: sign-up requests, paused and locked accounts, invite links, roles, temporary passwords and "View as".</p>
+    </div>
+  </div>
+  <div id="adminMount" data-section="users"></div>
+</main>
+<script src="/admin.js"></script>
+</body>
+</html>

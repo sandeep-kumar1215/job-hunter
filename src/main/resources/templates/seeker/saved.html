@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!--/* The saved jobs (js/pages/saved.js). Saving is separate from applying. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Saved jobs')}"></head>
+<body th:replace="~{layout :: page('saved', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1 th:text="${viewAsId != null} ? 'Saved by ' + ${viewAsName} : 'Saved jobs'">Saved jobs</h1>
+      <p class="muted" id="savedSubtitle"></p>
+    </div>
+    <select id="savedSort" name="savedSort" title="Sort" aria-label="Sort">
+      <option value="new">Newest first</option><option value="score">Best match</option>
+    </select>
+  </div>
+  <p class="muted">Jobs you keep for later. Saving does not change a job's stage: an application stays in Applications whether it is saved or not.</p>
+  <div id="savedJobs" class="cards"></div>
+</main>
+<script src="/js/parts/contacts.js"></script>
+<script src="/js/parts/job-cards.js"></script>
+<script src="/js/pages/saved.js"></script>
+</body>
+</html>

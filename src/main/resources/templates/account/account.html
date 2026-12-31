@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<!--/* My account: name, e-mail and password. static/account.js (loaded on every page) builds it into #accountMount. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('My account')}"></head>
+<body th:replace="~{layout :: page('account', ~{::main}, ~{})}">
+<main id="content" class="view active account-page">
+  <div id="accountMount"><p class="muted">Loading your account…</p></div>
+</main>
+</body>
+</html>

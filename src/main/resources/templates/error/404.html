@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!--/* The page for HTTP 404 (no such page). Spring Boot's error page handler renders it (templates/error/...), so it shows nothing about the user. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Page not found')}"></head>
+<body th:replace="~{layout :: plainPage(~{::main})}">
+<main id="content" class="site-main error-page">
+  <p class="error-code">404</p>
+  <h1>This page does not exist</h1>
+  <p class="lead">The address may be mistyped, or the page has moved. Every screen of Job Hunter has its own address now: start from your start page.</p>
+  <div class="error-actions">
+    <a class="btn primary" href="/">Go to your start page</a>
+    <a class="btn" href="/help">Help</a>
+  </div>
+</main>
+</body>
+</html>

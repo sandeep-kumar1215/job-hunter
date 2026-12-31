@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!--/* Help (the old "Setup & help" view). Everybody gets the job seeker's part; only the admin's browser receives the
+     admin's part (th:if, not CSS). Signed in: inside the app frame; otherwise the public frame. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Help')}"></head>
+<body th:replace="${signedIn} ? ~{layout :: page('help', ~{::main}, ~{})} : ~{layout :: publicPage(~{::main})}">
+<main id="content" class="view active site-main help-page">
+  <div class="view-head"><div><h1>Help</h1><p class="muted">How Job Hunter works, how the score is made and who sees your data.</p></div></div>
+
+  <div class="panel help" th:unless="${isAdmin}">
+    <h2>How Job Hunter works for you</h2>
+    <ol>
+      <li>The admin collects jobs from company careers pages, job boards, job-alert e-mails and channels; they are refreshed automatically several times a day.</li>
+      <li>Pick your skills (on the <b>Jobs</b> page the first time, later on <b>Profile &amp; skills</b>): every job gets a score for your skills (0–100), best match first. The <b>Match my skills</b> switch off shows every job.</li>
+      <li>Search and filter on the <b>Jobs</b> page: India, Remote, International, the date, the source. Every filter stays in the address, so you can bookmark a search.</li>
+      <li>Open a job to see its full description and why it matches you. Save it, hide it, add notes; <b>Apply</b> opens the official posting and asks whether you applied.</li>
+      <li><b>Saved</b> keeps jobs for later, <b>Applications</b> the steps of every application (test, interview, offer…), <b>My contacts</b> your recruiter and HR contacts with follow-up dates.</li>
+      <li><b>HR directory</b>: recruiter contacts shared by users and approved by the admin. Save one to your contacts, or offer one of yours with <b>Suggest for HR directory</b>.</li>
+    </ol>
+    <h2>Who sees your data</h2>
+    <p>Your applications, notes, saved jobs, skills and contacts are yours: other job seekers never see them. The admin who runs this Job Hunter can see all data, to keep the app working. A contact you suggest for the HR directory shows only its name, role, company, e-mail, phone and LinkedIn link, never your notes or follow-ups. More on the <a href="/privacy">Privacy</a> page.</p>
+    <h2>Your account</h2>
+    <p>Change your name, e-mail and password under <b>My account</b> (the menu with your name, top right). To delete your account, ask the admin.</p>
+  </div>
+
+  <div class="panel help" th:if="${isAdmin}">
+    <h2>Works right away</h2>
+    <p>Company careers feeds (≈170 companies, including Salesforce and Salesforce-ecosystem firms), Himalayas and 4dayweek.io (jobs open to India), Remotive, Remote OK, Jobicy, Working Nomads, Arbeitnow, Hacker News "Who is hiring", Find jobs, Paste and the portal searches. At start-up the app fetches everything by itself whenever the last complete refresh is more than 4 hours old or never finished (for example the very first start); while it runs it refreshes on its schedule: every 4 hours, unless you change it in <b>Settings</b>.</p>
+    <h2>Your pages</h2>
+    <p><b>Overview</b> of users, jobs and what waits for you · <b>Users</b>: roles, disable an account, temporary passwords, <b>View as</b> (a user's jobs, applications, contacts and company lists, read only) · <b>Jobs</b>: every job collected and <b>Find jobs</b> on every source · <b>Sources</b>: mailboxes, channels, all sources, Paste · <b>Companies</b>: workbook import, job systems, the companies Job Hunter reads · <b>HR directory</b>: approve or reject suggested contacts · <b>Search</b>: the search backlog and your search words · <b>Settings</b>: the refresh schedule and the backlog numbers, and the site's own words: its name and landing texts, the skills and roles suggested to job seekers and the cities of the Location filter.</p>
+    <h2>You run the platform, job seekers apply</h2>
+    <p>As the admin you collect, check and maintain the jobs. Save, Apply, Hide, the application stages and the Applications page are for job seeker accounts (the server refuses them for the admin, and a job seeker's page sends you back to your Overview). To apply yourself, sign up as a job seeker in another browser or a private window. <b>View as</b> still shows a job seeker's saved jobs and applications, read only. Your <b>Search words</b> (Search page) decide what the scheduled refresh searches for.</p>
+    <h2>Connect Gmail (best coverage of LinkedIn, Naukri, Indeed…)</h2>
+    <ol>
+      <li>On LinkedIn, Naukri, Indeed, Instahyre, foundit, Wellfound, Cutshort, Hirist, Remote Rocketship, Mason Frank, sForce Jobs, Salesforce Careers… create job alerts for your roles (India, 1–4 years).</li>
+      <li>In your Google account turn on <b>2-Step Verification</b>, then create an <b>App password</b> at myaccount.google.com/apppasswords.</li>
+      <li><b>Sources → Mailboxes</b> → Gmail → your address + the 16-letter app password → Connect &amp; test. Add more mailboxes the same way.</li>
+    </ol>
+    <h2>WhatsApp job posts</h2>
+    <p>WhatsApp does not allow apps to read chats or channels. Either copy posts into <b>Sources → Paste</b>, or create your own Telegram bot (<b>Sources → Channels</b>) and, on your phone, long-press a WhatsApp message → <b>Copy</b> and paste it into your bot's chat: the post arrives here within 2 minutes while Job Hunter runs.</p>
+    <h2>Telegram job channels</h2>
+    <p>Telegram's terms forbid apps from reading channels automatically, so Job Hunter never does. Forward the posts you want to your own bot (<b>Sources → Channels</b>): each one becomes a job here within 2 minutes, with a link back to the original post.</p>
+    <h2>Free job-search APIs (optional)</h2>
+    <p>Adzuna (developer.adzuna.com), Jooble (jooble.org/api/about), Careerjet (careerjet.com/partners): copy <code>config/local.example.yml</code> to <code>local.yml</code> in your private folder (<code>C:\Users\&lt;you&gt;\.jobhunter</code>, never the app folder), add the keys, restart.</p>
+    <h2>Privacy</h2>
+    <p>Everything stays on this PC (the database). Passwords are stored as BCrypt hashes; mailbox passwords and tokens are encrypted with a key kept in your private folder <code>.jobhunter</code> outside the app folder, readable only by your Windows account. Every user signs in; job seekers see only their own applications, notes and contacts, you (the admin) see everything.</p>
+  </div>
+
+  <div class="panel help">
+    <h2>How the score works (0–100, no AI)</h2>
+    <p>The title is a role you want (+30) · your skills found in the posting (up to +40) · the years it asks for fit your experience (+15) · India or remote-anywhere (+10) · posted in the last 3 days (+5). Lead / manager / intern roles and jobs outside India (unless remote-anywhere) are left out of skill mode, unless your preferences ask for them.</p>
+  </div>
+</main>
+</body>
+</html>

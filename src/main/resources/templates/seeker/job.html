@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!--/* One job's own page (js/pages/job.js reads GET /api/jobs/{id}); the id is in <main data-job-id>. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Job')}"></head>
+<body th:replace="~{layout :: page('jobs', ~{::main}, ~{::script})}">
+<main id="content" class="view active job-page" th:data-job-id="${jobId}">
+  <a class="back-link" href="/jobs">← All jobs</a>
+  <div id="jobPage"><p class="muted">Loading the job…</p></div>
+</main>
+<script src="/js/parts/contacts.js"></script>
+<script src="/js/parts/job-cards.js"></script>
+<script src="/js/pages/job.js"></script>
+</body>
+</html>

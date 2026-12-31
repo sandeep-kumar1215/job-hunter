@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!--/* The HR directory: contacts that users shared and the admin approved (js/parts/contacts.js fills #directoryMount). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('HR directory')}"></head>
+<body th:replace="~{layout :: page('hr-directory', ~{::main}, ~{::script})}">
+<main id="content" class="view active">
+  <div class="view-head">
+    <div>
+      <h1>HR directory</h1>
+      <p class="muted">Recruiter and HR contacts that Job Hunter users shared and the admin approved. Write to them, or save one to your contacts to keep your own notes and follow-ups. To share one of yours, press "Suggest for HR directory" on it in My contacts.</p>
+    </div>
+  </div>
+  <div id="directoryMount"><p class="muted">Loading the directory…</p></div>
+</main>
+<script src="/js/parts/contacts.js"></script>
+</body>
+</html>

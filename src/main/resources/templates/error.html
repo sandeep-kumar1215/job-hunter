@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!--/* Every other error (400, 405, ...): Spring Boot's error page handler uses this template when templates/error/ has
+     no page for the exact status. "status" and "error" come from Spring Boot (no details, no stack trace). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Error')}"></head>
+<body th:replace="~{layout :: plainPage(~{::main})}">
+<main id="content" class="site-main error-page">
+  <p class="error-code" th:text="${status}">Error</p>
+  <h1 th:text="${error} ?: 'Something went wrong'">Something went wrong</h1>
+  <p class="lead">The request could not be handled. Check the address, or start again from your start page.</p>
+  <div class="error-actions">
+    <a class="btn primary" href="/">Go to your start page</a>
+    <a class="btn" href="/help">Help</a>
+  </div>
+</main>
+</body>
+</html>

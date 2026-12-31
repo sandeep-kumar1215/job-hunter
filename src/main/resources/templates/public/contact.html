@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!--/* Contact: the admin's contact details, larger than in the footer (Admin → Settings → Contact details). Everybody
+     may open it, signed in or not, like Help: signed in it is inside the app frame, otherwise in the public frame.
+     siteContact comes from web/pages/PageModel: only the filled fields, every address checked by
+     admin/SiteContactService (mailto:, tel: or https:// only). */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Contact')}"></head>
+<body th:replace="${signedIn} ? ~{layout :: page('contact', ~{::main}, ~{})} : ~{layout :: publicPage(~{::main})}">
+<main id="content" class="view active site-main contact-page">
+  <div class="view-head"><div>
+    <h1>Contact</h1>
+    <p class="muted">Questions about Job Hunter, a job or your account? This is how to reach the person who runs it.</p>
+  </div></div>
+
+  <section class="panel contact-card" th:if="${siteContact.hasDetails()}">
+    <div class="contact-who" th:if="${siteContact.name() != null or siteContact.about() != null}">
+      <h2 th:if="${siteContact.name() != null}" th:text="${siteContact.name()}">Name</h2>
+      <p class="muted" th:if="${siteContact.about() != null}" th:text="${siteContact.about()}">About</p>
+    </div>
+    <ul class="contact-list" th:unless="${siteContact.links().isEmpty()}">
+      <li th:each="item : ${siteContact.links()}">
+        <a class="contact-item" th:href="${item.href()}"
+           th:target="${item.opensNewTab()} ? '_blank'" th:rel="${item.opensNewTab()} ? 'noopener noreferrer'">
+          <span class="contact-badge"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><use th:href="|/img/contact-icons.svg#${item.kind()}|"/></svg></span>
+          <span class="contact-words"><b th:text="${item.label()}">E-mail</b><span class="contact-text" th:text="${item.text()}">text</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="panel" th:unless="${siteContact.hasDetails()}">
+    <p class="muted">No contact details yet. The admin adds them under Admin → Settings → Contact details.</p>
+  </section>
+</main>
+</body>
+</html>

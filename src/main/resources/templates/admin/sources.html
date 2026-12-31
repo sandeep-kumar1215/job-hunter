@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!--/* The admin's Sources page (js/pages/admin-sources.js): mailboxes, channels (Telegram bot, RSS), every source with
+   its health and its On/Off switch (AdminSourcesController), and Paste. Each part keeps the markup of its old tab; the links at the top jump to them. */-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Sources')}"></head>
+<body th:replace="~{layout :: page('admin-sources', ~{::main}, ~{::script})}">
+<main id="content" class="view active sources-page">
+  <div class="view-head">
+  <div>
+    <h1>Sources</h1>
+    <p class="muted">Where the jobs come from: mailboxes with job alerts, your Telegram bot and RSS feeds, company feeds and job boards, and posts you paste.</p>
+  </div>
+  </div>
+  <nav class="page-links" aria-label="Parts of this page">
+  <a href="#mailboxes">Mailboxes</a><a href="#channels">Channels</a><a href="#all-sources">All sources</a><a href="#paste">Paste</a>
+  </nav>
+  <section class="source-part" id="mailboxes">
+    <div class="view-head">
+      <div><h2 class="part-title">Mailboxes</h2><p class="muted">Job alerts from LinkedIn, Naukri, Indeed and 50+ other platforms become jobs; application e-mails update your Applications. Read-only — nothing in your mailbox is changed.</p></div>
+      <button class="btn" id="mailCheck">Check all now</button>
+    </div>
+    <div class="grid2">
+      <div id="mailAccounts" class="list"></div>
+      <div class="panel">
+        <h2>Connect a mailbox</h2>
+        <form id="mailForm" class="stack" autocomplete="off">
+          <label>Provider <select name="provider" id="mailProvider"></select></label>
+          <p class="hint" id="mailHint"></p>
+          <label>E-mail address (or user name) <input name="username" type="text" required placeholder="you@gmail.com" autocomplete="email" inputmode="email"></label>
+          <label>Password <input name="password" type="password" required placeholder="App password (see the note above)" autocomplete="new-password"></label>
+          <div class="row2">
+            <label>IMAP server <input name="host" placeholder="imap.gmail.com"></label>
+            <label>Port <input name="port" type="number" value="993"></label>
+          </div>
+          <div class="row2">
+            <label>Folders <input name="folders" value="INBOX" title="Comma separated"></label>
+            <label>First check looks back (days) <input name="firstSyncDays" type="number" min="1" max="365" value="30"></label>
+          </div>
+          <!-- Only for providers with a spam folder (Gmail, Google Workspace): app.js shows it from the preset -->
+          <label class="check hidden" id="spamOption"><input name="readSpam" type="checkbox"> Also read Spam (<code id="spamFolderName"></code>): job alerts sometimes land there</label>
+          <label class="check"><input name="readAlerts" type="checkbox" checked> Read job alerts</label>
+          <label class="check"><input name="trackApplications" type="checkbox" checked> Track my applications</label>
+          <button class="btn primary">Connect &amp; test</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="source-part" id="channels">
+    <div class="view-head">
+      <div><h2 class="part-title">Channels</h2><p class="muted">Beyond e-mail: RSS / Atom feeds and your own Telegram bot inbox, for job posts you forward from Telegram channels or copy from WhatsApp.</p></div>
+    </div>
+    <div class="grid2">
+      <div class="col">
+      <div class="panel">
+        <h2>Telegram bot inbox <span class="tag">Telegram channels + WhatsApp</span></h2>
+        <div id="botBox"></div>
+      </div>
+      <div class="panel help">
+        <h2>Send job posts to your bot</h2>
+        <ol>
+          <li><b>From a Telegram channel:</b> tap the post → <b>Forward</b> → your bot (select several posts first to forward them at once). Each one becomes a job with a link back to the post (t.me/channel/123), so a post without its own link is kept too.</li>
+          <li><b>Your own channel (optional):</b> once your bot is linked to you, create a channel, add your bot as an administrator (channel info → Administrators → Add Admin) and forward or post jobs there. The bot reads only channels you created or made it an administrator of yourself.</li>
+          <li><b>From WhatsApp:</b> long-press the message → <b>Copy</b>, then paste it into your bot's chat in Telegram. Many messages at once: use <b>Paste</b> below.</li>
+          <li>A channel that blocks forwarding and copying: on the post choose <b>Copy Link</b> and send the link to your bot, with the job title if you like. The job then opens that post.</li>
+        </ol>
+        <p class="muted">Why not automatic? Telegram's terms allow access to channel posts only for ordinary use of Telegram as its user (Terms of Service for Content Licensing), and its Bot Developer Terms (4.3) name "scraping public group or channel contents" among the always prohibited uses. Your bot only sees what you send it. Telegram keeps unread messages for 24 hours, so run Job Hunter at least once a day.</p>
+      </div>
+      </div>
+      <div class="panel">
+        <h2>RSS / Atom feeds</h2>
+        <div id="rssList" class="list"></div>
+        <form class="inline-form" id="rssForm" autocomplete="off">
+          <input name="url" type="url" placeholder="https://… feed address" required autocomplete="off">
+          <input name="name" placeholder="Name (optional)" autocomplete="off">
+          <button class="btn primary">Add feed</button>
+        </form>
+        <h3>Suggestions</h3>
+        <div id="rssSuggest" class="list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="source-part" id="all-sources">
+    <div class="view-head"><div><h2 class="part-title">All sources</h2><p class="muted">What each source found last time, and its On/Off switch. A source that fails 3 times in a row rests for 6 hours (Run forces it).</p>
+      <p class="muted src-off-note">Switch a source off and it is not read at all, from the next run on: not by the refresh, "Find jobs", the search backlog or its Run button (the Telegram bot is not checked either). The jobs it found stay on the site and close by the usual closed-job rules once they are no longer seen. A note under a source's name says when its terms need your attention.</p></div>
+      <a class="btn" href="/api/export/jobs.csv">Export jobs CSV</a></div>
+    <div class="table-wrap panel"><table class="grid" id="sourcesTable">
+      <thead><tr><th>On</th><th>Source</th><th>What it reads</th><th>State</th><th>Last run</th><th>Fetched</th><th>Matched</th><th>New</th><th>Note</th><th></th></tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+
+  <section class="source-part" id="paste">
+    <div class="view-head"><div><h2 class="part-title">Paste job posts</h2><p class="muted">Copy one or many messages from a WhatsApp channel (or anywhere). Each post with a link or an e-mail address becomes a job. Nothing is sent anywhere.</p></div></div>
+    <div class="panel stack">
+      <input id="pasteFrom" name="pasteFrom" placeholder="Where is this from? e.g. WhatsApp: Java Jobs India" aria-label="Where the posts are from">
+      <textarea id="pasteText" name="pasteText" rows="12" placeholder="Paste messages here…" aria-label="Job posts"></textarea>
+      <div><button class="btn primary" id="pasteBtn">Add these jobs</button></div>
+    </div>
+    <div id="pasteResult" class="cards"></div>
+  </section>
+
+</main>
+<script src="/js/parts/contacts.js"></script>
+<script src="/js/parts/job-cards.js"></script>
+<script src="/js/pages/admin-sources.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!--/*
+  The shared frame of every page, as Thymeleaf fragments. A page template uses them like this:
+    <head th:replace="~{layout :: head('Jobs')}"></head>
+    <body th:replace="~{layout :: page('jobs', ~{::main}, ~{::script})}">
+      <main id="content" class="view active">...the page...</main>
+      <script src="/js/pages/jobs.js"></script>
+    </body>
+  Fragments:
+    head(title)                   the <head>: the title and every stylesheet
+    page(page, content, scripts)  a signed-in page: the header (logo, the navigation for the role, the account menu),
+                                  the page's <main>, the footer, the shared scripts, then the page's own scripts.
+                                  "page" marks the current navigation link and becomes <body data-page>.
+    publicPage(content)           a page for everybody (landing, Privacy, Terms, Help): a simple header with Sign in
+    plainPage(content)            the error pages: they show nothing about the user
+    siteFooter                    the admin's contact details (siteContact, when he filled some in), Privacy, Terms, Help, Contact
+  The model comes from web/pages/PageModel: signedIn, isAdmin, userId, userName, userRoleLabel, siteContact, site (the
+  app name, tagline and landing texts of Admin → Settings → Site texts: admin/SiteTexts), and for the admin's
+  "View as" viewAsId / viewAsName.
+  Strict Content-Security-Policy (web/LocalGuardFilter): no inline script, style or event handler anywhere. A page
+  passes values to its script in data-* attributes: <body data-page data-role data-user-id data-view-as-id ...>.
+*/-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="head(title)">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="${title} + ' · ' + ${site.appName()}">Job Hunter</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <!--/* Before the stylesheets apply: the chosen colour theme (System / Light / Dark), no flash of the wrong colours */-->
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/contacts.css">
+  <link rel="stylesheet" href="/css/research.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <link rel="stylesheet" href="/css/preferences.css">
+  <link rel="stylesheet" href="/css/saved-searches.css">
+  <link rel="stylesheet" href="/account.css">
+</head>
+
+<!--/* ================================================================== a signed-in page */-->
+<body th:fragment="page(page, content, scripts)"
+      th:class="${isAdmin} ? 'role-admin' : 'role-visitor'" th:classappend="${viewAsId != null} ? 'viewing-as'"
+      th:data-page="${page}" th:data-role="${isAdmin} ? 'ADMIN' : 'VISITOR'" th:data-user-id="${userId}"
+      th:data-view-as-id="${viewAsId}" th:data-view-as-name="${viewAsName}">
+<a class="skip-link" href="#content">Skip to the page</a>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Job Hunter: your start page" th:aria-label="|${site.appName()}: your start page|">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="18" rx="4"/><path d="M11 9V7a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v2" fill="none" stroke-width="2.4"/><path d="M3 17h26" fill="none" stroke-width="2.4"/></svg>
+      <span><span class="brand-name" th:text="${site.appName()}">Job Hunter</span><span class="brand-sub" th:text="${site.tagline()}">jobs from the source · no AI</span></span>
+    </a>
+    <!--/* The job seeker's navigation. The browser of a job seeker never receives the admin's links. */-->
+    <nav class="nav" aria-label="Main" th:unless="${isAdmin}">
+      <a href="/home" th:classappend="${page == 'home'} ? 'active'" th:aria-current="${page == 'home'} ? 'page'"><span>Home</span></a>
+      <a href="/jobs" th:classappend="${page == 'jobs'} ? 'active'" th:aria-current="${page == 'jobs'} ? 'page'"><span>Jobs</span></a>
+      <a href="/saved" th:classappend="${page == 'saved'} ? 'active'" th:aria-current="${page == 'saved'} ? 'page'"><span>Saved</span></a>
+      <!--/* The saved searches live on Home ("Your saved searches"); the badge: their new jobs together (frame.js) */-->
+      <a href="/home#savedSearches" id="navSavedSearches"><span>Saved searches</span><b id="navSearches" title="New jobs for your saved searches"></b></a>
+      <a href="/applications" th:classappend="${page == 'applications'} ? 'active'" th:aria-current="${page == 'applications'} ? 'page'"><span>Applications</span><b id="navApps" title="Active applications: applied, at a test or interview, or with an offer"></b></a>
+      <div class="nav-group">People</div>
+      <a href="/contacts" th:classappend="${page == 'contacts'} ? 'active'" th:aria-current="${page == 'contacts'} ? 'page'"><span>My contacts</span><b id="navContacts"></b></a>
+      <a href="/hr-directory" th:classappend="${page == 'hr-directory'} ? 'active'" th:aria-current="${page == 'hr-directory'} ? 'page'"><span>HR directory</span></a>
+      <div class="nav-group">You</div>
+      <a href="/companies" th:classappend="${page == 'companies'} ? 'active'" th:aria-current="${page == 'companies'} ? 'page'"><span>Companies</span></a>
+      <a href="/profile" th:classappend="${page == 'profile'} ? 'active'" th:aria-current="${page == 'profile'} ? 'page'"><span>Profile &amp; skills</span></a>
+      <a href="/help" th:classappend="${page == 'help'} ? 'active'" th:aria-current="${page == 'help'} ? 'page'"><span>Help</span></a>
+    </nav>
+    <!--/* The admin runs the platform and does not apply: his own navigation. */-->
+    <nav class="nav" aria-label="Admin" th:if="${isAdmin}">
+      <a href="/admin" th:classappend="${page == 'admin'} ? 'active'" th:aria-current="${page == 'admin'} ? 'page'"><span>Overview</span></a>
+      <a href="/admin/users" th:classappend="${page == 'admin-users'} ? 'active'" th:aria-current="${page == 'admin-users'} ? 'page'"><span>Users</span></a>
+      <a href="/admin/jobs" th:classappend="${page == 'admin-jobs'} ? 'active'" th:aria-current="${page == 'admin-jobs'} ? 'page'"><span>Jobs</span></a>
+      <a href="/admin/sources" th:classappend="${page == 'admin-sources'} ? 'active'" th:aria-current="${page == 'admin-sources'} ? 'page'"><span>Sources</span></a>
+      <a href="/admin/companies" th:classappend="${page == 'admin-companies'} ? 'active'" th:aria-current="${page == 'admin-companies'} ? 'page'"><span>Companies</span></a>
+      <a href="/admin/company-lists" th:classappend="${page == 'admin-company-lists'} ? 'active'" th:aria-current="${page == 'admin-company-lists'} ? 'page'"><span>Company lists</span></a>
+      <a href="/admin/hr-approvals" th:classappend="${page == 'admin-hr'} ? 'active'" th:aria-current="${page == 'admin-hr'} ? 'page'"><span>HR directory</span></a>
+      <a href="/admin/search" th:classappend="${page == 'admin-search'} ? 'active'" th:aria-current="${page == 'admin-search'} ? 'page'"><span>Search</span></a>
+      <a href="/admin/settings" th:classappend="${page == 'admin-settings'} ? 'active'" th:aria-current="${page == 'admin-settings'} ? 'page'"><span>Settings</span></a>
+      <a href="/admin/security" th:classappend="${page == 'admin-security'} ? 'active'" th:aria-current="${page == 'admin-security'} ? 'page'"><span>Security</span></a>
+      <a href="/help" th:classappend="${page == 'help'} ? 'active'" th:aria-current="${page == 'help'} ? 'page'"><span>Help</span></a>
+    </nav>
+    <div class="side-run" id="runState" th:if="${isAdmin}"></div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="btn" type="button" id="refreshBtn" th:if="${isAdmin}"
+              title="Read every source now (also runs by itself on the refresh schedule)">Refresh all</button>
+      <!--/* The account menu: the server fills in the name and role (PageModel); static/account.js opens and closes
+           it, runs its items and logs out. The admin's browser gets the Admin item, a job seeker's Job preferences. */-->
+      <span class="theme-slot" data-theme-slot></span>
+      <div class="user-menu" id="userMenu">
+        <button class="user-chip" type="button" id="userMenuButton" title="Your account"
+                aria-haspopup="menu" aria-expanded="false" aria-controls="userMenuList">
+          <span class="avatar" id="userAvatar" aria-hidden="true" th:text="${userInitials}"></span>
+          <span class="user-name" id="userName" th:text="${userName}"></span>
+          <span class="role-chip" id="userRole" th:classappend="${isAdmin} ? 'admin'" th:text="${userRoleLabel}"></span>
+        </button>
+        <div class="user-pop hidden" id="userPop">
+          <div class="user-who"><b id="userFullName" th:text="${userName}"></b><span class="muted" id="userLogin" th:text="${userLogin}"></span></div>
+          <div class="user-items" role="menu" id="userMenuList" aria-labelledby="userMenuButton">
+            <button type="button" role="menuitem" tabindex="-1" data-account-action="account">My account</button>
+            <button type="button" role="menuitem" tabindex="-1" data-account-action="security">Account &amp; security</button>
+            <button type="button" role="menuitem" tabindex="-1" data-account-action="preferences" th:unless="${isAdmin}">Job preferences</button>
+            <button type="button" role="menuitem" tabindex="-1" data-account-action="admin" th:if="${isAdmin}">Admin</button>
+            <button type="button" role="menuitem" tabindex="-1" data-account-action="help">Help</button>
+            <button type="button" role="menuitem" tabindex="-1" id="logoutBtn" class="user-logout">Log out</button>
+          </div>
+        </div>
+      </div>
+      <!--/* The admin's "View as": a job seeker's pages with his data, read only (web/pages/AdminPages) */-->
+      <div class="view-as" role="status" th:if="${viewAsId != null}">
+        <span>Viewing as <b th:text="${viewAsName}"></b> · read only</span>
+        <nav class="view-as-links" aria-label="Pages of this user">
+          <a th:href="@{/admin/view-as/{id}/jobs(id=${viewAsId})}" th:classappend="${page == 'jobs'} ? 'on'">Jobs</a>
+          <a th:href="@{/admin/view-as/{id}/saved(id=${viewAsId})}" th:classappend="${page == 'saved'} ? 'on'">Saved</a>
+          <a th:href="@{/admin/view-as/{id}/applications(id=${viewAsId})}" th:classappend="${page == 'applications'} ? 'on'">Applications</a>
+          <a th:href="@{/admin/view-as/{id}/contacts(id=${viewAsId})}" th:classappend="${page == 'contacts'} ? 'on'">Contacts</a>
+          <a th:href="@{/admin/view-as/{id}/companies(id=${viewAsId})}" th:classappend="${page == 'companies'} ? 'on'">Company lists</a>
+          <a th:href="@{/admin/view-as/{id}/profile(id=${viewAsId})}" th:classappend="${page == 'profile'} ? 'on'">Skills</a>
+        </nav>
+        <a class="btn small" href="/admin/users">Stop</a>
+      </div>
+    </header>
+    <th:block th:replace="${content}"></th:block>
+    <div th:replace="~{layout :: siteFooter}"></div>
+  </div>
+</div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<th:block th:replace="~{layout :: scripts}"></th:block>
+<th:block th:replace="${scripts}"></th:block>
+</body>
+
+<!--/* ================================================================== a page for everybody */-->
+<body th:fragment="publicPage(content)" class="public">
+<a class="skip-link" href="#content">Skip to the page</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Job Hunter: home" th:aria-label="|${site.appName()}: home|">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="18" rx="4"/><path d="M11 9V7a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v2" fill="none" stroke-width="2.4"/><path d="M3 17h26" fill="none" stroke-width="2.4"/></svg>
+    <span><span class="brand-name" th:text="${site.appName()}">Job Hunter</span><span class="brand-sub" th:text="${site.tagline()}">jobs from the source · no AI</span></span>
+  </a>
+  <span class="theme-slot" data-theme-slot></span>
+  <nav class="site-links" aria-label="Main">
+    <a href="/#how">How it works</a>
+    <a href="/#protected">Your data</a>
+    <a href="/help">Help</a>
+  </nav>
+  <div class="site-auth">
+    <a class="btn ghost" href="/login">Sign in</a>
+    <a class="btn primary" href="/register">Create account</a>
+  </div>
+</header>
+<th:block th:replace="${content}"></th:block>
+<div th:replace="~{layout :: siteFooter}"></div>
+</body>
+
+<!--/* ================================================================== an error page */-->
+<body th:fragment="plainPage(content)" class="public">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Job Hunter: your start page" th:aria-label="|${site.appName()}: your start page|">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="18" rx="4"/><path d="M11 9V7a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v2" fill="none" stroke-width="2.4"/><path d="M3 17h26" fill="none" stroke-width="2.4"/></svg>
+    <span><span class="brand-name" th:text="${site.appName()}">Job Hunter</span><span class="brand-sub" th:text="${site.tagline()}">jobs from the source · no AI</span></span>
+  </a>
+  <nav class="site-links" aria-label="Main"><a href="/help">Help</a></nav>
+</header>
+<th:block th:replace="${content}"></th:block>
+<div th:replace="~{layout :: siteFooter}"></div>
+</body>
+
+<!--/* ================================================================== shared parts */-->
+<!--/* The footer of every page. First the admin's contact details (Admin → Settings → Contact details), only the filled
+     ones and nothing at all before he fills one in: siteContact comes from web/pages/PageModel (ErrorPageModel on the
+     error pages), every address was checked by admin/SiteContactService (mailto:, tel: or https:// only).
+     The icons come from /img/contact-icons.svg; web addresses open in a new tab. */-->
+<footer th:fragment="siteFooter" class="site-footer">
+  <div class="site-contact" th:if="${siteContact != null and siteContact.hasDetails()}">
+    <p class="site-contact-who" th:if="${siteContact.name() != null or siteContact.about() != null}">
+      <b th:if="${siteContact.name() != null}" th:text="${siteContact.name()}">Name</b>
+      <span th:if="${siteContact.about() != null}" th:text="${siteContact.about()}">About</span>
+    </p>
+    <ul class="site-contact-links" aria-label="Contact" th:unless="${siteContact.links().isEmpty()}">
+      <li th:each="item : ${siteContact.links()}">
+        <a th:href="${item.href()}" th:classappend="${item.iconOnly()} ? 'icon-only'"
+           th:target="${item.opensNewTab()} ? '_blank'" th:rel="${item.opensNewTab()} ? 'noopener noreferrer'"
+           th:title="|${item.label()}: ${item.text()}|" th:aria-label="|${item.label()}: ${item.text()}|">
+          <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><use th:href="|/img/contact-icons.svg#${item.kind()}|"/></svg>
+          <span th:unless="${item.iconOnly()}" th:text="${item.text()}">text</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <nav aria-label="About Job Hunter" th:aria-label="|About ${site.appName()}|">
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+    <a href="/help">Help</a>
+    <a href="/contact" th:if="${siteContact != null and siteContact.hasDetails()}">Contact</a>
+  </nav>
+  <span th:text="|${site.appName()} · jobs read from their own sources · your data is never sold|">Job Hunter · jobs read from their own sources · your data is never sold</span>
+</footer>
+
+<!--/* Loaded on every signed-in page, before the page's own scripts (they use these helpers) */-->
+<th:block th:fragment="scripts">
+  <script src="/js/common/ui.js"></script>
+  <script src="/js/common/api.js"></script>
+  <script src="/js/common/pager.js"></script>
+  <script src="/js/common/frame.js"></script>
+  <script src="/account.js"></script>
+</th:block>
+</html>

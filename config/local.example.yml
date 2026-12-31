@@ -1,0 +1,56 @@
+# Copy this file to local.yml in your PRIVATE folder and fill in what you have:
+#   C:\Users\<you>\.jobhunter\local.yml   (Job Hunter makes that folder at its first start; only your account can open it.
+#                                          The environment variable JOBHUNTER_HOME chooses another folder.)
+# Never put passwords or keys into the app folder: a copy or zip of it would take them along. (config/local.yml in the
+# app folder is still read, but the app warns about it at every start.) README: "Your passwords and keys".
+# Every part is optional: a source with no key is simply skipped. This example stays empty: no real values in it.
+jobhunter:
+  keys:
+    # Free keys: https://developer.adzuna.com/ (sign up -> app_id + app_key)
+    adzuna-app-id: ""
+    adzuna-app-key: ""
+    # Free key: https://jooble.org/api/about (request a key by email form)
+    jooble-key: ""
+    # Free affiliate id: https://www.careerjet.com/partners/ (publisher sign-up)
+    careerjet-affid: ""
+  email:
+    # Reads YOUR job-alert emails (LinkedIn, Naukri, Indeed, Instahyre, Foundit, Glassdoor, ...).
+    # Gmail: turn on 2-Step Verification, then create an App password at
+    # https://myaccount.google.com/apppasswords and paste it below (not your normal password).
+    enabled: false
+    host: imap.gmail.com
+    port: 993
+    username: "you@gmail.com"
+    password: ""   # the 16-letter app password (easier: add the mailbox in the Mailboxes tab, which saves it encrypted)
+    folder: INBOX
+    days-back: 3
+  # Telegram: nothing to set here. Connect your own bot in the dashboard (Channels tab) and forward job posts to it.
+  # Public channels are not read automatically: Telegram's terms forbid it.
+  # Online deployment only: the domain names the app answers to (localhost always works)
+  # allowed-hosts: [jobs.example.com]
+
+# ---------------------------------------------------------------- optional: "Continue with Google"
+# Without this block the login page shows only username + password. Step by step: docs/GOOGLE-LOGIN-SETUP.md
+# 1. https://console.cloud.google.com/ -> new project -> Google Auth Platform -> Get started (Audience: External);
+#    Audience -> Test users: add the Google accounts that may try it (or "Publish app" so that anyone can sign in)
+# 2. Clients -> Create client -> Web application
+#    Authorized redirect URI: http://localhost:8080/login/oauth2/code/google
+# 3. Remove the "#" in front of the lines below and paste the client id and secret. Restart the app.
+#spring:
+#  security:
+#    oauth2:
+#      client:
+#        registration:
+#          google:
+#            client-id: "1234567890-abc.apps.googleusercontent.com"
+#            client-secret: ""   # paste the secret that starts with GOCSPX- here
+#            # scope is optional: the default "openid, profile, email" is what the app needs
+
+# ---------------------------------------------------------------- optional: PostgreSQL instead of the built-in H2 file
+# Needed for heavy load or an online deployment. Create the database first: CREATE DATABASE jobhunter;
+# (If you use the Google block above too, put "datasource:" under that same "spring:" line: a file may have only one.)
+#spring:
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/jobhunter
+#    username: jobhunter
+#    password: ""   # your database password
