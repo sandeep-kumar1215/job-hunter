@@ -10,14 +10,14 @@ a.brand { color: var(--ink); }
 a.brand:hover { text-decoration: none; }
 .brand-name, .brand-sub { display: block; }
 /* The navigation is made of links now (one page each); they look like the old buttons */
-.nav a { display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; border-radius: var(--radius-s);
-  color: var(--ink); font-weight: 520; text-decoration: none; }
+.nav a { display: flex; justify-content: space-between; align-items: center; padding: 8px 13px; border-radius: 999px;
+  color: var(--ink); font-weight: 550; text-decoration: none; }
 .nav a:hover { background: var(--soft); text-decoration: none; }
 .nav a:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
-.nav a.active { background: var(--brand-soft); color: var(--brand); font-weight: 650; }
+.nav a.active { background: var(--accent-fill); color: var(--on-accent); font-weight: 700; }
 .nav a b { font-size: 11.5px; font-weight: 650; background: var(--soft); color: var(--muted); border-radius: 999px; padding: 0 8px; }
 .nav a b:empty { display: none; }
-.nav a.active b { background: var(--brand); color: var(--on-brand); }
+.nav a.active b { background: var(--on-accent); color: var(--accent); }
 .nav a b.due { background: var(--mid-soft); color: var(--mid); }
 .topbar { justify-content: flex-end; min-height: 57px; }
 .view-as { order: 3; }
@@ -29,23 +29,33 @@ a.brand:hover { text-decoration: none; }
 .main > .view { flex: 1 0 auto; }
 
 /* ---------------- the footer of every page */
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 18px; padding: 18px 24px; margin-top: 24px;
-  border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
-.site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+/* A quiet card: the colours of the greeting on Home, but faded. Name and contact icons above the line, links and the
+   promise below it */
+.site-footer { display: grid; grid-template-columns: 1fr auto; align-items: center; row-gap: 18px; margin: 24px; padding: 24px 28px 18px;
+  border-radius: 26px; color: var(--muted); font-size: 13px;
+  background: linear-gradient(115deg, rgba(43, 47, 119, .16), rgba(138, 63, 160, .13) 58%, rgba(209, 74, 114, .13)); }
+.footer-brand { margin: 0; }
+.footer-brand b { display: block; font-size: 19px; font-weight: 750; line-height: 1.2; letter-spacing: -.03em; color: var(--ink); }
+.site-footer > nav, .site-footer > span { align-self: stretch; padding-top: 14px; border-top: 1px solid var(--line); }
+.site-footer > nav { grid-column: 1; }
+.site-footer > span { grid-column: 2; }
+.site-footer nav a { color: var(--muted); font-weight: 600; }
+.site-footer nav a:hover { color: var(--brand); }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 
 /* ---------------- the admin's contact details: in the footer of every page and on the Contact page (/contact).
    The icons come from /img/contact-icons.svg and take the text colour (stroke: currentColor). */
 .contact-icon { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2;
   stroke-linecap: round; stroke-linejoin: round; }
-.site-contact { flex: 1 0 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 18px;
-  padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.site-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 18px; }
 .site-contact-who { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
 .site-contact-who b { color: var(--ink); }
 .site-contact-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
 .site-contact-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-weight: 600; overflow-wrap: anywhere; }
 .site-contact-links a:hover, .site-contact-links a:focus-visible { color: var(--brand); text-decoration: none; }
-.site-contact-links a.icon-only { width: 32px; height: 32px; justify-content: center; border: 1px solid var(--line); border-radius: 50%; }
-.site-contact-links a.icon-only:hover, .site-contact-links a.icon-only:focus-visible { border-color: var(--brand); background: var(--brand-soft); }
+.site-contact-links a.icon-only { width: 36px; height: 36px; justify-content: center; border-radius: 50%; background: var(--panel);
+  transition: background .15s, color .15s; }
+.site-contact-links a.icon-only:hover, .site-contact-links a.icon-only:focus-visible { background: var(--brand-soft); color: var(--brand); }
 .contact-card { max-width: 820px; }
 .contact-who h2 { margin: 0 0 4px; font-size: 20px; }
 .contact-who p { margin: 0; }
@@ -72,16 +82,26 @@ body.public { display: flex; flex-direction: column; min-height: 100vh; }
 .lead { font-size: 16px; color: var(--muted); max-width: 720px; }
 .btn.big { padding: 11px 20px; font-size: 15px; }
 
-.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center; padding: 20px 0 36px; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center; padding: clamp(24px, 4vw, 48px);
+  border-radius: 30px; background: var(--dusk); color: #ffffff; }
+.hero .lead { color: #efe6fb; }
+.hero .eyebrow { color: #f3dcff; }
+/* On the bright card the main button is white: in its own colours it would disappear */
+.hero .btn.primary, .home .view-head .btn.primary { background: #ffffff; color: #3a1a56; }
+.hero .btn:not(.primary) { background: transparent; border-color: rgba(255, 255, 255, .5); color: #ffffff; }
+.hero .btn:not(.primary):hover { background: rgba(255, 255, 255, .12); }
 .eyebrow { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--brand); margin: 0 0 8px; }
-.hero h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1; letter-spacing: -.02em; margin-bottom: 14px; }
+.hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.04; letter-spacing: -.045em; margin-bottom: 14px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-.hero-card { display: flex; flex-direction: column; gap: 10px; }
+.hero-card { display: flex; flex-direction: column; gap: 10px; color: var(--ink); transform: rotate(1.2deg); }
 .demo-job { display: flex; gap: 12px; align-items: center; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius-s); }
 .demo-job b, .demo-job span { display: block; }
 .demo-job span { font-size: 12.5px; color: var(--muted); }
 .demo-score { flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-weight: 750;
   background: var(--soft); color: var(--ink); }
+.demo-job .demo-score { display: grid; font-size: 15px; color: var(--ink); }
+.demo-job .demo-score.good { color: var(--good); }
+.demo-job .demo-score.mid { color: var(--mid); }
 .demo-score.good { background: var(--good-soft); color: var(--good); }
 .demo-score.mid { background: var(--mid-soft); color: var(--mid); }
 .how, .features, .protected, .cta { margin-top: 36px; }
@@ -111,11 +131,23 @@ body.public { display: flex; flex-direction: column; min-height: 100vh; }
 .error-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 
 /* ---------------- Home */
+/* The greeting is the one bright card of the page, like the "Lock in" card of a phone app */
+.home .view-head { align-items: center; flex-wrap: wrap; padding: 24px 26px; border-radius: 26px; background: var(--dusk); color: #ffffff; }
+.home .view-head .muted { color: #efe6fb; margin: 0; }
+.home .view-head input { border-color: transparent; border-radius: 999px; padding-left: 16px; }
 .home-find { flex: 0 1 460px; }
 .home-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; align-items: start; }
 .home-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-.home-job .home-job-title { font-weight: 650; color: var(--ink); }
-.home-job .chips { margin: 0; }
+.home-job { flex-wrap: nowrap; justify-content: flex-start; gap: 14px; padding: 12px 14px; transition: border-color .15s, background .15s; }
+.home-job:hover { border-color: var(--brand); background: var(--soft); }
+.home-job .what { flex: 1; }
+.home-job .home-job-title { font-size: 15.5px; font-weight: 700; line-height: 1.3; letter-spacing: -.015em; color: var(--ink); }
+.home-job-where { display: flex; flex-wrap: wrap; gap: 0 10px; margin-top: 2px; font-size: 13px; color: var(--muted); }
+.home-job-where b { font-weight: 600; color: var(--brand); }
+.home-job-when { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.ring.small { flex: none; width: 42px; height: 42px; }
+.ring.small span { width: 33px; height: 33px; font-size: 13px; }
+.home-job .chips { margin: 0; align-items: center; justify-content: flex-end; }
 .home-pipeline { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); margin-bottom: 0; }
 a.kpi-link { color: var(--ink); text-decoration: none; }
 a.kpi-link:hover { border-color: var(--brand); text-decoration: none; }
@@ -156,7 +188,9 @@ a.kpi-link:hover { border-color: var(--brand); text-decoration: none; }
 @media (max-width: 520px) {
   .site-auth { width: 100%; }
   .site-auth .btn { flex: 1; justify-content: center; }
-  .site-footer { padding: 16px 12px; }
+  .site-footer { grid-template-columns: 1fr; margin: 16px 12px; padding: 20px 18px 16px; }
+  .site-footer > span { grid-column: 1; padding-top: 0; border-top: 0; }
+  .site-contact { justify-content: flex-start; }
 }
 
 /* The theme button's place in the headers (theme.js fills [data-theme-slot]): it takes the push to the right,

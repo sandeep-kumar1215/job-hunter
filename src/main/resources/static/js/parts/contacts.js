@@ -68,14 +68,21 @@
   }
 
   // ================================================================ ways to reach a person (my contacts and the directory)
-  /** E-mail, phone and LinkedIn as selectable text. */
+  /** E-mail, phone and LinkedIn as links: write, call, or open the profile. */
   function reachLine(c) {
     const linkedin = httpsHref(c.linkedinUrl);
     if (!c.email && !c.phone && !linkedin) return null;
     return el('div', { class: 'ct-reach' },
-      c.email ? el('span', { class: 'ct-sel', text: c.email, title: 'E-mail' }) : null,
-      c.phone ? el('span', { class: 'ct-sel', text: c.phone, title: 'Phone' }) : null,
-      linkedin ? el('span', { class: 'ct-sel', text: linkedin.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, ''), title: 'LinkedIn profile' }) : null);
+      reachLink(mailHref(c.mailtoUrl), c.email, 'Write an e-mail'),
+      reachLink(telHref(c.telUrl), c.phone, 'Call'),
+      reachLink(linkedin, linkedin && linkedin.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, ''), 'Open the LinkedIn profile (new tab)', true));
+  }
+
+  /** One of these links; plain text when the server made no safe address for it, and nothing without a text. */
+  function reachLink(href, text, tip, newTab) {
+    if (!text) return null;
+    if (!href) return el('span', { class: 'ct-sel', text });
+    return el('a', { class: 'ct-link', href, text, title: tip, target: newTab ? '_blank' : null, rel: newTab ? 'noopener noreferrer' : null });
   }
 
   /** One-click buttons: E-mail, Call, WhatsApp, LinkedIn (only the ones the contact has). */

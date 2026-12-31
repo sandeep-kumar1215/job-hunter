@@ -28,10 +28,14 @@
   background: var(--brand-soft); color: var(--brand); }
 .ct-body { min-width: 0; }
 .ct-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
-.ct-title b { font-size: 15px; overflow-wrap: anywhere; }
-.ct-role { color: var(--muted); font-size: 13px; }
+.ct-title b { font-size: 16px; font-weight: 700; letter-spacing: -.015em; overflow-wrap: anywhere; }
+.ct-role { color: var(--ink); font-size: 12px; font-weight: 600; padding: 1px 10px; border-radius: 999px; background: var(--soft); }
 .ct-who { color: var(--muted); font-size: 13px; margin-top: 2px; }
 .ct-who b { color: var(--ink); font-weight: 600; }
+.ct-dir { transition: border-color .15s, box-shadow .15s; }
+.ct-dir:hover { border-color: color-mix(in srgb, var(--brand) 45%, var(--line)); box-shadow: var(--shadow-h); }
+.ct-link { font-weight: 600; overflow-wrap: anywhere; }
+.ct-link:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
 .ct-jobst { margin-left: 6px; font-size: 11px; padding: 1px 8px; }
 .ct-jobst.NEW, .ct-jobst.SAVED, .ct-jobst.HIDDEN { background: var(--soft); color: var(--muted); }
 .ct-reach { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; margin-top: 4px; }

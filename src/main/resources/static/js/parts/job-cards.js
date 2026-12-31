@@ -53,15 +53,15 @@ function jobCard(j) {
     ...kindChips(j),
     j.salary ? el('span', { class: 'chip', text: j.salary }) : null,
     // The server sends the pay estimate only for jobs that are no internship, and the Java fit only to Java people
-    j.companyPay ? el('span', { class: 'chip pay', text: 'Pay estimate (company research): ' + j.companyPay,
+    j.companyPay ? el('span', { class: 'chip pay', text: 'Est. pay: ' + j.companyPay,
       title: 'An estimate from the company research, not the pay of this job' }) : null,
-    j.researchRank ? el('span', { class: 'chip info', text: 'Rank in company lists: ' + j.researchRank }) : null,
+    j.researchRank ? el('span', { class: 'chip info', text: 'Company rank: ' + j.researchRank }) : null,
     j.javaFit ? el('span', { class: 'chip fit-' + j.javaFit, text: 'Java fit: ' + j.javaFit }) : null,
     j.closed ? el('span', { class: 'chip closed', text: 'Closed', title: 'This job is closed: it stays in your own lists' }) : null,
     j.stale && !j.closed ? el('span', { class: 'chip warn', text: 'May be closed', title: 'The company feed stopped listing it' }) : null,
     // A job abroad is never counted as a match (it shows "Abroad"), so it is not called "outside your skills"
     !j.relevant && j.overseas !== true && !isAdminsOwnView() ? el('span', { class: 'chip', text: 'Outside your skills' }) : null,
-    j.foundBy ? el('span', { class: 'chip info', text: 'Found by "' + j.foundBy + '"' }) : null,
+    j.foundBy ? el('span', { class: 'chip info', text: 'From search "' + j.foundBy + '"' }) : null,
     ...(j.skills ? j.skills.split(', ').filter(Boolean).map(s => el('span', { class: 'chip skill', text: s })) : []));
   const meta = el('div', { class: 'meta' },
     'via ' + j.source + (j.sourceDetail ? ' · ' + j.sourceDetail : '') + (j.alsoSeenIn ? ' · also on ' + j.alsoSeenIn : ''),

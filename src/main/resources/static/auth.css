@@ -1,39 +1,44 @@
 /* Job Hunter: the account pages (sign in, sign up, invite, waiting for approval, sign-up closed, first-start setup,
    change password). Same colours as app.css, light and dark. No inline styles anywhere (Content-Security-Policy):
    the pages switch classes and data-* attributes only. */
+/* Bricolage Grotesque, SIL Open Font License 1.1 */
+@font-face { font-family: "Bricolage"; src: url("/css/fonts/bricolage.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
 :root {
-  --bg: #f4f6fb; --panel: #ffffff; --ink: #172033; --muted: #66718a; --line: #e2e7f0; --soft: #f0f3f9;
-  --brand: #4f46e5; --brand-2: #6d5ef5; --brand-soft: #eceafe; --on-brand: #ffffff;
-  --good: #15803d; --good-soft: #dcfce7; --mid: #b45309; --mid-soft: #fef3c7;
-  --bad: #b91c1c; --bad-soft: #fee2e2; --info: #0369a1; --info-soft: #e0f2fe;
-  --radius: 14px; --radius-s: 9px;
-  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 12px 32px rgba(16, 24, 40, .10);
+  --bg: #f6f3fb; --panel: #ffffff; --ink: #1d1636; --muted: #625c7d; --line: #e2dcf0; --soft: #ece7f7;
+  --brand: #7d3591; --brand-2: #c2456b; --brand-soft: #f4e4f3; --on-brand: #ffffff;
+  --good: #17714d; --good-soft: #d9f3e6; --mid: #9a452c; --mid-soft: #ffe5dc; --low: #a29cbd; --bad: #b3304b; --bad-soft: #fde1e6;
+  --info: #4549a5; --info-soft: #e6e7fb;
+  --radius: 20px; --radius-s: 13px;
+  --shadow: 0 1px 2px rgba(43, 18, 56, .05); --shadow-h: 0 10px 28px rgba(43, 18, 56, .13);
+  /* The same in both themes: the purple to pink of the main buttons, and the dusk colours of the big cards */
+  --accent: #c23c6d; --on-accent: #ffffff; --accent-fill: linear-gradient(115deg, #8a3fa0, #c23c6d); --dusk: linear-gradient(115deg, #2b2f77, #8a3fa0 58%, #d14a72);
+  --words: "Bricolage", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 }
 /* Dark colours: chosen with the theme button (theme.js sets <html data-theme>), or by the computer while the
    choice is System (no data-theme). */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0e131b; --panel: #151c28; --ink: #e6eaf2; --muted: #98a2b3; --line: #253045; --soft: #1b2433;
-    --brand: #8b85ff; --brand-2: #a59fff; --brand-soft: #262449; --on-brand: #0e131b;
-    --good: #4ade80; --good-soft: #14321f; --mid: #fbbf24; --mid-soft: #3a2c0b;
-    --bad: #f87171; --bad-soft: #3a1515; --info: #7dd3fc; --info-soft: #0c2a3b;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px rgba(0, 0, 0, .45);
+    --bg: #0f1126; --panel: #1a1d3b; --ink: #f4f1ff; --muted: #b7b6da; --line: #2b2f5c; --soft: #282c55;
+    --brand: #ff93a3; --brand-2: #d9609a; --brand-soft: #412a45; --on-brand: #2b1238;
+    --good: #5fd6ac; --good-soft: #17392f; --mid: #f0a6d6; --mid-soft: #432850; --low: #7476a6; --bad: #ff8f9d; --bad-soft: #4b2233;
+    --info: #b9bdff; --info-soft: #2a2f63;
+    --shadow: none; --shadow-h: 0 10px 28px rgba(0, 0, 0, .4);
   }
   :root:not([data-theme="light"]) { color-scheme: dark; }
 }
 :root[data-theme="dark"] {
-    --bg: #0e131b; --panel: #151c28; --ink: #e6eaf2; --muted: #98a2b3; --line: #253045; --soft: #1b2433;
-    --brand: #8b85ff; --brand-2: #a59fff; --brand-soft: #262449; --on-brand: #0e131b;
-    --good: #4ade80; --good-soft: #14321f; --mid: #fbbf24; --mid-soft: #3a2c0b;
-    --bad: #f87171; --bad-soft: #3a1515; --info: #7dd3fc; --info-soft: #0c2a3b;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px rgba(0, 0, 0, .45);
+    --bg: #0f1126; --panel: #1a1d3b; --ink: #f4f1ff; --muted: #b7b6da; --line: #2b2f5c; --soft: #282c55;
+    --brand: #ff93a3; --brand-2: #d9609a; --brand-soft: #412a45; --on-brand: #2b1238;
+    --good: #5fd6ac; --good-soft: #17392f; --mid: #f0a6d6; --mid-soft: #432850; --low: #7476a6; --bad: #ff8f9d; --bad-soft: #4b2233;
+    --info: #b9bdff; --info-soft: #2a2f63;
+    --shadow: none; --shadow-h: 0 10px 28px rgba(0, 0, 0, .4);
   }
 :root[data-theme="dark"] { color-scheme: dark; }
 :root[data-theme="light"] { color-scheme: light; }
 * { box-sizing: border-box; }
 html, body { margin: 0; min-height: 100%; }
 body {
-  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink);
+  font: 14px/1.5 var(--words); color: var(--ink);
   background: var(--bg);
 }
 a { color: var(--brand); text-decoration: none; font-weight: 600; }
@@ -48,16 +53,16 @@ a:hover { text-decoration: underline; }
 .side {
   position: relative; overflow: hidden; color: #ffffff; padding: 48px 44px;
   display: flex; flex-direction: column; justify-content: space-between; gap: 32px;
-  background: linear-gradient(160deg, #3730a3 0%, #4f46e5 55%, #6d5ef5 100%);
+  background: linear-gradient(165deg, #12163a, #4a2f86 48%, #a5427f 82%, #d9607a);
 }
 .side::after {
   content: ""; position: absolute; inset: auto -120px -160px auto; width: 380px; height: 380px; border-radius: 50%;
-  background: rgba(255, 255, 255, .08);
+  background: #ffffff; opacity: .1;
 }
 .side-brand { display: flex; align-items: center; gap: 12px; font-weight: 750; font-size: 18px; }
 .side-brand .logo rect { fill: #ffffff; }
-.side-brand .logo path { stroke: #4f46e5; }
-.side h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 12px; }
+.side-brand .logo path { stroke: #2b1238; }
+.side h2 { font-size: 32px; font-weight: 800; line-height: 1.1; letter-spacing: -.04em; margin: 0 0 12px; }
 .side p { margin: 0; color: rgba(255, 255, 255, .85); font-size: 15px; }
 .promises { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; position: relative; z-index: 1; }
 .promises li { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: rgba(255, 255, 255, .92); }
@@ -67,7 +72,7 @@ a:hover { text-decoration: underline; }
 
 .main { display: grid; place-items: center; padding: 40px 20px; }
 .card {
-  width: 100%; max-width: 440px; background: var(--panel); border: 1px solid var(--line); border-radius: 20px;
+  width: 100%; max-width: 440px; background: var(--panel); border: 1px solid var(--line); border-radius: 26px;
   box-shadow: var(--shadow); padding: 32px 32px 24px;
 }
 .brand { display: none; align-items: center; gap: 12px; margin-bottom: 22px; }
@@ -76,7 +81,7 @@ a:hover { text-decoration: underline; }
 .logo path { stroke: var(--on-brand); }
 .brand-name { font-weight: 750; font-size: 17px; letter-spacing: -.01em; }
 .brand-sub { font-size: 12px; color: var(--muted); }
-h1 { font-size: 24px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -.02em; }
+h1 { font-size: 27px; font-weight: 800; line-height: 1.15; margin: 0 0 6px; letter-spacing: -.035em; }
 .lead { margin: 0 0 20px; color: var(--muted); }
 .badge {
   display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: .05em;
@@ -132,12 +137,12 @@ input[aria-invalid="true"] { border-color: var(--bad); }
 
 .btn {
   all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px;
-  width: 100%; min-height: 44px; padding: 11px 16px; border-radius: var(--radius-s); font-weight: 650; cursor: pointer;
+  width: 100%; min-height: 44px; padding: 11px 16px; border-radius: 999px; font-weight: 650; cursor: pointer;
   transition: transform .05s, filter .15s, background .15s; text-align: center;
 }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { box-shadow: 0 0 0 3px var(--brand-soft); }
-.btn.primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: var(--on-brand); margin-top: 4px; }
+.btn.primary { background: var(--accent-fill); color: var(--on-accent); font-weight: 700; margin-top: 4px; }
 .btn.primary:hover { filter: brightness(1.06); }
 .btn[disabled] { opacity: .7; cursor: wait; }
 .btn.secondary, #logoutForm .btn { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }

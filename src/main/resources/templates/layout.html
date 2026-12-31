@@ -174,6 +174,7 @@
      error pages), every address was checked by admin/SiteContactService (mailto:, tel: or https:// only).
      The icons come from /img/contact-icons.svg; web addresses open in a new tab. */-->
 <footer th:fragment="siteFooter" class="site-footer">
+  <p class="footer-brand"><b th:text="${site.appName()}">Job Hunter</b><span>Find it. Save it. Apply.</span></p>
   <div class="site-contact" th:if="${siteContact != null and siteContact.hasDetails()}">
     <p class="site-contact-who" th:if="${siteContact.name() != null or siteContact.about() != null}">
       <b th:if="${siteContact.name() != null}" th:text="${siteContact.name()}">Name</b>

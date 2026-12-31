@@ -36,17 +36,26 @@
 
   function companyRow(c) {
     return el('tr', {},
-      el('td', {}, el('b', { text: c.name })),
-      el('td', { class: 'muted', text: c.industry || '' }),
+      el('td', {}, el('div', { class: 'company-name' },
+        el('span', { class: 'company-letter', 'aria-hidden': 'true', text: c.name.charAt(0).toUpperCase() }), el('b', { text: c.name }))),
+      el('td', {}, c.industry ? el('span', { class: 'chip industry', text: c.industry }) : el('span', { class: 'muted', text: '–' })),
       el('td', { class: 'num' }, openJobs(c)),
-      el('td', { class: 'nowrap' }, c.careersUrl ? link(c.careersUrl, 'Careers ↗') : null,
-        c.careersUrl && c.linkedinUrl ? ' · ' : null, c.linkedinUrl ? link(c.linkedinUrl, 'LinkedIn ↗') : null));
+      el('td', {}, el('div', { class: 'company-links' },
+        c.careersUrl ? linkButton(c.careersUrl, 'Careers ↗', 'careers') : null,
+        c.linkedinUrl ? linkButton(c.linkedinUrl, 'LinkedIn ↗', 'linkedin') : null)));
+  }
+
+  /** A link to another website that looks like a small button; "kind" gives it its colour and its place in the row. */
+  function linkButton(url, text, kind) {
+    const a = link(url, text);
+    a.classList.add('link-button', kind);
+    return a;
   }
 
   /** The open jobs as a link to them on the Jobs page, or "0". */
   function openJobs(c) {
-    if (!c.openJobs) return el('span', { class: 'muted', text: '0' });
-    return el('a', { href: jobsLink(c), text: String(c.openJobs), title: 'Show the open jobs at ' + c.name });
+    if (!c.openJobs) return el('span', { class: 'muted', title: 'No open jobs right now', text: '–' });
+    return el('a', { href: jobsLink(c), class: 'job-count', text: String(c.openJobs), title: 'Show the open jobs at ' + c.name });
   }
 
   /**

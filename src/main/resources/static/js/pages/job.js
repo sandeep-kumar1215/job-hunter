@@ -53,7 +53,7 @@
         el('div', { class: 'chips' },
           ...kindChips(j, 'years'),            // the years, the type, Remote and the region (parts/job-cards.js)
           j.salary ? el('span', { class: 'chip', text: j.salary }) : null,
-          j.companyPay ? el('span', { class: 'chip pay', text: 'Pay estimate (company research): ' + j.companyPay,
+          j.companyPay ? el('span', { class: 'chip pay', text: 'Est. pay: ' + j.companyPay,
             title: 'An estimate from the company research, not the pay of this job' }) : null,
           j.closed ? el('span', { class: 'chip closed', text: 'Closed', title: 'This job is closed: it stays in your own lists' }) : null,
           j.stale && !j.closed ? el('span', { class: 'chip warn', text: 'May be closed', title: 'The company feed stopped listing it' }) : null,

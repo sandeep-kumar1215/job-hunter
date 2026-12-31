@@ -58,11 +58,10 @@
           ...JOB_TYPES.map(([, label], i) => el('label', { class: 'check' }, typeBoxes[i], label))),
         el('fieldset', { class: 'pref-types' }, el('legend', { class: 'pref-label', text: 'Where I want to work' }),
           regionChoices),
-        el('p', { class: 'pref-note', text: 'India is always included. A job in a region you pick counts as one of '
-          + 'your matches when it fits your skills; every region has its own list on the Jobs page anyway.' })),
+        el('p', { class: 'pref-note', text: 'India is always on. Jobs from the regions you pick also count as your matches when they fit your skills.' })),
       el('div', { class: 'pref-field' },
         el('label', { class: 'pref-label' }, 'Education (optional)', education),
-        el('p', { class: 'pref-note', text: 'A job that asks for one of your degrees gets a few extra points; a missing one never costs any.' })),
+        el('p', { class: 'pref-note', text: 'A match adds a few points. A missing degree never costs any.' })),
       el('div', { class: 'pref-field' },
         el('span', { class: 'pref-label', text: 'Words to avoid in job titles' }),
         avoidChips,
@@ -74,8 +73,7 @@
 
   const card = el('div', { class: 'panel prefs', id: 'prefsCard' },
     el('h2', { text: 'What jobs do you want?' }),
-    el('p', { class: 'muted', text: 'Any field, any level: tell Job Hunter what you look for and every job is scored for you. '
-      + 'Saving re-scores your jobs in the background.' }),
+    el('p', { class: 'muted', text: 'Tell Job Hunter what you want, and every job gets a score for you. Saving updates the scores in the background.' }),
     form);
   mount.replaceWith(card);
 
@@ -139,7 +137,7 @@
 
   function showRange(d) {
     rangeNote.textContent = 'Your range now: ' + years(d.minExperience, d.maxExperience)
-      + '. Picking a level sets it to that level\'s years; fine-tune it under Search profile.';
+      + '. You can fine-tune it under Search profile.';
   }
 
   // ================================================================ where he wants to work

@@ -56,24 +56,29 @@
       const data = await api('/api/jobs?' + p);
       const isNew = j => !lastVisit || new Date(j.firstSeen) > lastVisit;
       const fresh = data.items.filter(isNew).length;
-      $('#homeMatchesNote').textContent = !lastVisit ? 'The newest jobs for you.'
+      $('#homeMatchesNote').textContent = !lastVisit ? 'Fresh picks for you.'
         : fresh ? fresh + (fresh === MATCHES_LOOKED_AT ? '+' : '') + ' new since your last visit (' + ago(lastVisit.toISOString()) + ').'
-          : 'Nothing new since your last visit (' + ago(lastVisit.toISOString()) + '): here are the latest.';
+          : 'You\'re all caught up. Here are the latest ones.';
       box.replaceChildren(...data.items.slice(0, MATCHES_SHOWN).map(j => matchRow(j, isNew(j) && !!lastVisit)));
       if (!data.items.length) box.append(empty('No matching jobs yet', 'Pick your skills, or widen your search on the Jobs page.'));
     } catch (err) { box.replaceChildren(el('p', { class: 'muted', text: 'Could not load the jobs: ' + err.message })); }
   }
 
+  /** One job: its score as a ring, the title over company and place, and on the right its labels and when it was found. */
   function matchRow(j, isNew) {
-    return el('div', { class: 'item home-job' },
+    const ring = el('div', { class: 'ring small ' + (j.score >= 70 ? 'good' : j.score >= 50 ? 'mid' : ''), title: 'Match score ' + j.score + ' of 100' },
+      el('span', { text: String(j.score) }));
+    ring.style.setProperty('--p', String(j.score));
+    return el('div', { class: 'item home-job' }, ring,
       el('div', { class: 'what' },
         el('a', { href: '/jobs/' + encodeURIComponent(j.id), class: 'home-job-title', text: j.title }),
-        el('div', { class: 'muted', text: [j.company, j.location].filter(Boolean).join(' · ') + ' · found ' + ago(j.firstSeen) })),
+        el('div', { class: 'home-job-where' }, el('b', { text: j.company || 'Company not named' }),
+          j.location ? el('span', { text: j.location }) : null)),
       el('div', { class: 'chips' },
         isNew ? el('span', { class: 'chip info', text: 'New' }) : null,
         j.remote ? el('span', { class: 'chip', text: 'Remote' }) : null,
         j.overseas ? el('span', { class: 'chip abroad', text: 'Abroad' }) : null,
-        el('span', { class: 'chip ' + (j.score >= 70 ? 'pay' : ''), text: 'Score ' + j.score })));
+        el('span', { class: 'home-job-when', text: ago(j.firstSeen) })));
   }
 
   // ================================================================ applications by stage
